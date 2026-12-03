@@ -226,7 +226,7 @@ Marvel Consultants offers professional support for property documentation, Khata
 
 ## Conclusion
 
-Converting your B Khata property to A Khata is one of the smartest steps you can take as a property owner in Bangalore. With the recent reduction in conversion charges to around 2% of guidance value and the convenience of the BBMP e-Aasthi online portal, the process is faster and more affordable than ever. By ensuring your documents are complete, your taxes are cleared and your property meets eligibility norms, you can secure full legal recognition, easier loans and higher resale value.
+Converting your B Khata property to A Khata is one of the smartest steps you can take as a property owner in Bangalore. The conversion fee is now 5% of guidance value (for applications submitted from 24 August 2026), and the online portal makes the process faster than before. By ensuring your documents are complete, your taxes are cleared and your property meets eligibility norms, you can secure full legal recognition, easier loans and higher resale value.
 
 For end-to-end assistance — from eligibility checks to final A Khata certificate issuance — Marvel Consultants is here to make the journey smooth and stress-free.
 

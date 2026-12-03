@@ -85,7 +85,7 @@ Keep these **BBMP e-Khata documents required** ready before you start the applic
 
 A **B-Khata** is issued to properties with pending approvals, deviations from sanctioned plans, or land that has not been formally regularised. While B-Khata lets you pay property tax, it is not accepted by banks for home loans and is not treated as a title deed during property sales.
 
-Under the Government of Karnataka's **November 2025 regularisation drive**, B-Khata holders can now apply online via the BBMP e-Aasthi portal to convert their record to a Final A-Khata. This **B-Khata to A-Khata conversion in Bengaluru** requires clearing outstanding property tax dues, paying applicable Betterment Charges (typically 0.5% to 1.5% of land value), and ensuring proper DC conversion is in place.
+Under the Government of Karnataka's **November 2025 regularisation drive**, B-Khata holders can now apply online via the BBMP e-Aasthi portal to convert their record to a Final A-Khata. This **B-Khata to A-Khata conversion in Bengaluru** requires clearing outstanding property tax dues, paying the conversion fee (5% of guidance value for applications submitted from 24 August 2026), and ensuring proper DC conversion is in place.
 
 Marvel Consultants handles the full **B-Khata e-Khata conversion** end-to-end — from Betterment Charge calculation to portal filing and ARO verification — so your property receives a clean, lendable A-Khata title.
 
