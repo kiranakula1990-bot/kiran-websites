@@ -46,7 +46,7 @@
 .pp-link:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
 
 /* the site file: the one memorable element */
-.pp-file{position:sticky;top:96px;background:var(--paper);border:1px solid var(--rule-dk);border-top:4px solid var(--ink);padding:1.1rem 1.2rem 1.2rem;box-shadow:var(--shadow)}
+.pp-file{position:sticky;top:calc(96px + var(--tbh,0px));background:var(--paper);border:1px solid var(--rule-dk);border-top:4px solid var(--ink);padding:1.1rem 1.2rem 1.2rem;box-shadow:var(--shadow)}
 .pp-file h3{font-size:1.15rem;margin:0 0 .2rem}
 .pp-file .pp-file-sub{font-size:.86rem;color:var(--muted);margin:0 0 .8rem}
 .pp-sketch{display:block;width:100%;height:auto;max-height:340px;background:

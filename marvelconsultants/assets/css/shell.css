@@ -170,3 +170,15 @@
   .topbar .tb-refund{display:inline-block;margin:0;font-size:.72rem;line-height:1.3;padding:.12rem .55rem}
   .topbar .tb-r{gap:1.1rem;flex:0 0 auto}
 }
+/* Blue top bar stays visible while scrolling (client request 2026-12-03); header sits directly under it. */
+:root{--tbh:36px}
+@media (max-width:720px){:root{--tbh:40px}}
+.topbar{position:sticky!important;top:0;z-index:51}
+.topbar{height:var(--tbh);box-sizing:border-box;overflow:hidden;padding-top:0!important;padding-bottom:0!important}
+.topbar .wrap{height:100%;min-height:0!important;padding-top:0!important;padding-bottom:0!important;align-items:center}
+.site-header{top:var(--tbh)!important}
+.sticky-aside{top:calc(96px + var(--tbh))}
+html{scroll-padding-top:calc(90px + var(--tbh))}
+.topbar .tb-l,.topbar .tb-r{white-space:nowrap}
+@media (min-width:721px) and (max-width:1180px){.topbar .tb-l{display:flex;align-items:center;gap:.6rem;min-width:0;overflow:hidden}.topbar .tb-refund{order:-1;flex:none}.topbar .tb-r{flex:none}}
+@media (max-width:400px){.topbar .tb-r{gap:.75rem!important}.topbar a{font-size:.76rem!important;letter-spacing:0}.topbar .tb-refund{font-size:.62rem;padding:.2rem .4rem}}
