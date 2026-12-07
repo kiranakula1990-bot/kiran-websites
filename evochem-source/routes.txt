@@ -145,6 +145,8 @@
 /resources/cleanroom-disinfectant-validation-guide
 /resources/industrial-floor-cleaner-chemicals-guide
 /resources/open-plant-cleaning-opc-buyers-guide
+/resources/what-food-safe-cleaning-chemicals-means-for-industrial-buyers
+/resources/food-factory-hygiene-chemicals-buyers-guide
 /resources/liquid-detergent-manufacturers-india
 /resources/healthcare-cleaning-protocols
 /resources/deep-cleaning-reset-protocols

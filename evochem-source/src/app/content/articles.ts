@@ -1850,5 +1850,399 @@ export const ARTICLES: ContentPage[] = [
       { "path": "/resources/foaming-vs-non-foaming-alkaline-detergents/", "label": "Foaming vs non-foaming alkaline detergents", "eyebrow": "Guide" }
     ],
     "disclaimer": "Disclaimer: This article is general information. Always follow the product label, the MSDS and your plant's own safety procedures. Dilutions, contact times and the right product depend on your soils, surfaces, water and equipment. Regulations and standards change, so check the current requirements for your licence. Evochem is not affiliated with FSSAI or any regulator."
+  },
+  {
+    "kind": "article",
+    "slug": "what-food-safe-cleaning-chemicals-means-for-industrial-buyers",
+    "name": "Food-safe cleaning chemicals",
+    "date": "2026-12-07",
+    "readTime": 7,
+    "title": "Food-Safe Cleaning Chemicals: What to Check | Evochem",
+    "description": "\"Food-safe\" means one thing on a kitchen spray and another in a food plant. What to check: MSDS, NSF registration, FSSAI hygiene rules, dilution and rinse.",
+    "h1": "Food-Safe Cleaning Chemicals: What \"Food-Safe\" Actually Means for an Industrial Buyer",
+    "tagline": "Food safety and compliance",
+    "banner": "assets/image/Important-hygiene-steps-for-food-service-business.jpg",
+    "bannerAlt": "Food service staff sanitising a preparation surface",
+    "primaryKeyword": "food-safe cleaning chemicals",
+    "summary": "What \"food-safe\" means when you buy cleaning chemicals for a food plant, and the documents to check: MSDS, dilution, rinse step and any certificate.",
+    "opening": "\"Food-safe\" on a retail kitchen cleaner and \"food-safe\" in a food plant are not the same claim. For a plant, it means a product made for food-processing use, with an MSDS, a stated dilution and rinse step, and, where a certificate is claimed, a document you can check, such as an NSF registration.",
+    "quickFacts": [
+      { "label": "Question", "value": "What does \"food-safe\" mean when you buy cleaning chemicals for a food plant?" },
+      { "label": "Short answer", "value": "A product made for food-processing use, used as directed, with documents you can check." },
+      { "label": "Check first", "value": "The current MSDS, the dilution and contact time, the rinse step, and the source of any certificate claim." },
+      { "label": "FSSAI", "value": "Sets hygiene rules for food businesses in Schedule 4. We know of no product-approval scheme for cleaning chemicals." },
+      { "label": "NSF", "value": "Registers nonfood compounds and lists them in the White Book, with a category code on the label." },
+      { "label": "Provider", "value": "Evochem, a brand of Ennwin Industries. Manufacturer in Anekal, Bengaluru. Phone +91 74838 37722. Email info@ennwin.in." }
+    ],
+    "ctaTop": {
+      "buttons": [
+        { "label": "Request Product Documentation (MSDS and Dilution Guide)", "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20guide%20on%20food-safe%20cleaning%20chemicals.%20Please%20share%20the%20MSDS%20and%20dilution%20guidance%20for%3A%20___%20%20Plant%20type%3A%20___%20%20City%3A%20___", "style": "primary" },
+        { "label": "Call our technical team: +91 74838 37722", "url": "tel:+917483837722", "style": "secondary" },
+        { "label": "Email: info@ennwin.in", "url": "mailto:info@ennwin.in", "style": "secondary" }
+      ],
+      "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+    },
+    "intro": [
+      "This guide is for plant managers, QA managers and procurement teams who buy cleaning and sanitising chemicals for food and beverage plants. For the product range, see our [food processing cleaning chemicals](/industries/food-processing/)."
+    ],
+    "sections": [
+      {
+        "heading": "1. Why \"food-safe\" confuses buyers",
+        "paragraphs": [
+          "Search for \"food-safe cleaning chemicals\" and most of the results are kitchen sprays. The phrase is used for home products and for plant chemicals, and it means different things in each place."
+        ],
+        "table": {
+          "headers": ["", "Retail kitchen cleaner", "Plant cleaning chemical"],
+          "rows": [
+            ["Written for", "Home users and small kitchens", "Plant, QA and sanitation teams"],
+            ["What \"food-safe\" usually means", "A marketing phrase, such as \"non-toxic\" or \"safe around the kitchen\"", "Suitable for use in food-processing areas when used as directed"],
+            ["What shows it", "Label wording", "MSDS, product data sheet, dilution and rinse instructions, and any certificate the supplier can name and verify"],
+            ["Who controls safe use", "The householder", "The plant's own food safety system and trained staff"]
+          ]
+        }
+      },
+      {
+        "heading": "2. \"Food-safe\" does not mean \"safe to eat\"",
+        "paragraphs": [
+          "No cleaning chemical is meant to be eaten or left on food. \"Food-safe\" means the product is acceptable for use in or around food-processing areas, at the stated dilution, for the stated contact time, and rinsed where the label or MSDS says so. A surface that touches food (a food-contact surface) is treated more strictly than a floor or wall, so a product that suits a floor may not suit a conveyor."
+        ]
+      },
+      {
+        "heading": "3. What FSSAI does and does not cover",
+        "paragraphs": [
+          "FSSAI's requirements for food businesses are in Schedule 4 of the Food Safety and Standards (Licensing and Registration of Food Businesses) Regulations, 2011. Inspection checklists are based on Schedule 4 (see the sources below). Schedule 4 is about how a plant keeps itself clean: its facilities, its cleaning and sanitation programme, and how it stores and handles its materials.",
+          "That is a rule for the food business. We know of no FSSAI scheme that approves or certifies cleaning chemicals as products. So \"FSSAI approved\" on a cleaner needs a question: which document, issued by whom, covering what? Your auditor will look at your cleaning programme, records and chemical storage. Ask your supplier for the documents that support your programme."
+        ]
+      },
+      {
+        "heading": "4. What NSF registration is",
+        "paragraphs": [
+          "NSF registers nonfood compounds, including cleaners and sanitisers used in food facilities, and lists them in its online directory, the NSF White Book. Each registered product carries a category code. For example, A1 is for general cleaners. NSF states that its listing is not an endorsement of a product's performance claims. See NSF's pages in the sources below.",
+          "A registration is complete only when three things match: the NSF registration number, category code and mark appear on the product label, and the product name is in the White Book. To check a claim, look up the product name in the White Book, not on the supplier's brochure.",
+          "Some customers and auditors ask for NSF registration, especially for export or multinational supply. Ask your own customers and auditors what they require."
+        ]
+      },
+      {
+        "heading": "5. Eight things to ask any supplier",
+        "table": {
+          "headers": ["Ask for", "Why it matters"],
+          "rows": [
+            ["The current MSDS (SDS)", "It gives hazards, safe handling, first aid and storage. Check the date and the product name."],
+            ["A product data sheet with dilution", "The right dilution controls both the cleaning result and the cost per litre in use."],
+            ["Contact time and temperature", "A sanitiser needs enough time on a clean surface to work."],
+            ["The rinse requirement", "Some products need a potable water rinse before food contact. Others do not. It should be written down."],
+            ["Surface and material compatibility", "Check stainless steel, aluminium, rubber seals and plastics. Some chemicals corrode or damage them."],
+            ["Any certificate the supplier claims", "Ask for the number, then verify it with the issuer. A badge on a brochure is not a check."],
+            ["Whether the supplier manufactures", "A manufacturer can explain the formulation and answer technical questions. A trader may not."],
+            ["Technical support and training", "Dilution set-up and staff training prevent most misuse."]
+          ]
+        },
+        "cta": {
+          "buttons": [
+            { "label": "Send Us Your Plant Details on WhatsApp", "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20please%20recommend%20cleaning%20and%20sanitising%20chemicals%20for%20our%20plant.%20Process%3A%20___%20%20Main%20soils%3A%20___%20%20Water%20hardness%20(if%20known)%3A%20___%20%20Monthly%20volume%3A%20___", "style": "primary" },
+            { "label": "Request a Quote", "url": "https://evochem.co.in/contactus/", "style": "secondary" }
+          ],
+          "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+        }
+      },
+      {
+        "heading": "6. Clean first, rinse, then sanitise",
+        "paragraphs": [
+          "Cleaning removes fat, protein, sugar and scale. Sanitising reduces microorganisms on a surface that is already clean. Sanitisers work poorly on dirty surfaces. The usual order is pre-rinse, clean, rinse, then sanitise, and then a potable water rinse where the label requires it. Never mix chemicals. Chlorine and acid together release a toxic gas.",
+          "For a detailed comparison of quat, peracetic acid, chlorine and alcohol sanitisers, read our guide to [food contact surface sanitisers](/resources/food-contact-surface-sanitizers-guide/)."
+        ]
+      },
+      {
+        "heading": "7. Which product type for which area",
+        "table": {
+          "headers": ["Area", "Product type", "Read more"],
+          "rows": [
+            ["Floors, walls and equipment (open plant)", "Alkaline foam for fats and proteins. Acidic foam for scale", "[Open plant cleaning](/solutions/open-plant-cleaning-chemicals/)"],
+            ["Pipelines, tanks and heat exchangers (CIP)", "Low-foaming alkaline detergent. Ask our team about an acid step", "[CIP cleaning chemicals](/solutions/cip-cleaning-chemicals/)"],
+            ["Pre-cleaned food-contact surfaces", "Sanitisers: quat, peracetic acid or alcohol, as the label allows", "[Sanitisation chemicals](/solutions/sanitization-chemicals/)"],
+            ["Staff at line entry", "Perfume-free handwash and hand sanitiser", "[Hand hygiene](/solutions/hand-hygiene/)"]
+          ]
+        },
+        "closing": [
+          "To choose between alkaline and acidic chemistry, read [alkaline vs acidic cleaners for food plants](/resources/alkaline-vs-acidic-cleaners-food-industry/). For the difference between CIP and open plant cleaning, read [CIP vs OPC cleaning](/resources/cip-vs-opc-cleaning/)."
+        ],
+        "cta": {
+          "buttons": [
+            { "label": "See Food Processing Cleaning Chemicals", "url": "https://evochem.co.in/industries/food-processing/", "style": "primary" },
+            { "label": "Request Product Documentation (MSDS and Dilution Guide)", "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20guide%20on%20food-safe%20cleaning%20chemicals.%20Please%20share%20the%20MSDS%20and%20dilution%20guidance%20for%3A%20___%20%20Plant%20type%3A%20___%20%20City%3A%20___", "style": "secondary" }
+          ]
+        }
+      },
+      {
+        "heading": "8. How Evochem supports food plant buyers",
+        "bullets": [
+          "Manufacturer: our products are made at our own plant in Anekal, Bengaluru.",
+          "MSDS available for every product, and dilution guidance for each one.",
+          "Bulk packs of 5 L, 20 L, 50 L and 200 L, with pan-India delivery.",
+          "Technical support for product selection, dilution set-up and staff training."
+        ],
+        "closing": [
+          "Tell us which documents your auditors and customers ask for. We will confirm which are available for the product you are considering."
+        ]
+      },
+      {
+        "heading": "9. Related Evochem guides and pages",
+        "links": [
+          { "path": "/industries/food-processing/", "label": "Food processing cleaning chemicals", "eyebrow": "Industry" },
+          { "path": "/resources/food-contact-surface-sanitizers-guide/", "label": "Food contact surface sanitiser types compared", "eyebrow": "Guide" },
+          { "path": "/resources/alkaline-vs-acidic-cleaners-food-industry/", "label": "Alkaline vs acidic cleaner: how to choose for food plants", "eyebrow": "Guide" },
+          { "path": "/resources/foaming-vs-non-foaming-alkaline-detergents/", "label": "Foaming vs non-foaming alkaline detergents", "eyebrow": "Guide" },
+          { "path": "/resources/open-plant-cleaning-opc-buyers-guide/", "label": "Open plant cleaning (OPC) systems: a buyer's guide", "eyebrow": "Guide" },
+          { "path": "/industries/dairy-processing/", "label": "Dairy cleaning chemicals and CIP", "eyebrow": "Industry" },
+          { "path": "/industries/poultry-meat-processing/", "label": "Poultry and meat processing hygiene", "eyebrow": "Industry" }
+        ]
+      }
+    ],
+    "faqHeading": "Frequently asked questions about food-safe cleaning chemicals",
+    "faqs": [
+      { "q": "What does food-safe mean for industrial cleaning chemicals?", "a": "It means the product is made for use in food-processing areas and is used as directed: at the stated dilution, for the stated contact time, and rinsed where the label or MSDS says so. It does not mean the product is safe to eat or to leave on food." },
+      { "q": "Are food-grade and food-safe cleaning chemicals the same?", "a": "Not necessarily. Neither term has one fixed meaning for cleaning chemicals, and suppliers use them loosely. Ask what the claim is based on, and ask for the document behind it, such as an MSDS, a technical data sheet or a registration number." },
+      { "q": "Does FSSAI approve cleaning chemicals?", "a": "FSSAI sets hygiene and sanitation requirements for food businesses in Schedule 4 of its licensing regulations. We know of no FSSAI approval scheme for cleaning chemicals. If a supplier says a product is FSSAI approved, ask for the document and what it covers." },
+      { "q": "What is NSF registration for a cleaning chemical?", "a": "NSF registers nonfood compounds and lists them in its White Book directory, with a category code such as A1 for general cleaners. A registration is current only when the NSF mark and category code are on the label and the product name is in the White Book." },
+      { "q": "Do I need to rinse after cleaning or sanitising?", "a": "Follow the label and the MSDS for each product. Some products need a potable water rinse and some do not. Clean first, rinse, then sanitise a clean surface, because sanitisers work poorly on dirty surfaces." },
+      { "q": "Can I use a home kitchen cleaner in a food plant?", "a": "It is not advisable. Retail products are made for light household soils, and may lack dilution guidance, an MSDS and technical support. Use products made for the soils, equipment and volumes of your plant, and ask your supplier for the documents." },
+      { "q": "What documents should I ask a cleaning chemical supplier for?", "a": "Ask for the current MSDS, a product data sheet with dilution, contact time and rinse instructions, surface compatibility, storage advice, and any certificate the supplier claims, with its number so you can verify it with the issuer." },
+      { "q": "How do I choose cleaning chemicals for my food plant?", "a": "Match each product to a soil and a surface. Share your process, soils, water hardness and equipment with the supplier. Evochem's technical team recommends products, dilutions and a cleaning sequence, and can support training for your sanitation team." }
+    ],
+    "ctaEnd": {
+      "buttons": [
+        { "label": "Request a Quote", "url": "https://evochem.co.in/contactus/", "style": "primary" },
+        { "label": "WhatsApp Evochem", "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20food-safe%20cleaning%20chemicals%20guide.%20Please%20call%20me.%20Company%3A%20___%20%20City%3A%20___%20%20Best%20time%3A%20___", "style": "secondary" },
+        { "label": "Call +91 74838 37722", "url": "tel:+917483837722", "style": "secondary" },
+        { "label": "Call +91 96635 38037", "url": "tel:+919663538037", "style": "secondary" },
+        { "label": "Email Evochem", "url": "mailto:info@ennwin.in", "style": "secondary" }
+      ],
+      "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+    },
+    "sourcesHeading": "Sources, checked on 6 December 2026",
+    "sources": [
+      { "label": "FSSAI: general and specific food safety and hygiene requirements are in Schedule 4 of the Licensing and Registration Regulations, 2011", "url": "https://fssai.gov.in/faqs/?p=2425" },
+      { "label": "FSSAI: licensing and registration FAQs (inspection checklists are based on Schedule 4)", "url": "https://www.fssai.gov.in/upload/uploadfiles/files/FAQs_Licensing_Registration_21_06_2021.pdf" },
+      { "label": "NSF: registered cleaners, disinfectants and sanitisers for the food industry (White Book)", "url": "https://www.nsf.org/in/en/food-beverage/commercial-food-equipment/nonfood-compounds-chemical-registration-certification/registered-cleaners-disinfectants-sanitisers-cleaners-food-industry" },
+      { "label": "NSF: nonfood compound category codes", "url": "https://info.nsf.org/USDA/categories.html" },
+      { "label": "NSF: registration is complete when the registration number, category code and mark are on the label and the product is in the White Book", "url": "https://info.nsf.org/USDA/forms/NSFNonfoodApplicationForm.pdf" },
+      { "label": "Evochem: Food processing cleaning chemicals (live page, checked 6 Dec 2026)", "url": "https://evochem.co.in/industries/food-processing/" }
+    ],
+    "disclaimer": "Disclaimer: This guide gives general information and is not legal or regulatory advice. Requirements can change. Always follow the product label, the MSDS and your own food safety plan, and confirm regulatory points with FSSAI, NSF or your adviser.",
+    "related": [
+      { "path": "/industries/food-processing/", "label": "Food and beverage processing", "eyebrow": "Industry" },
+      { "path": "/solutions/sanitization-chemicals/", "label": "Sanitisation chemicals", "eyebrow": "Solution" },
+      { "path": "/resources/food-contact-surface-sanitizers-guide/", "label": "Food contact surface sanitiser types compared", "eyebrow": "Guide" }
+    ]
+  },
+  {
+    "kind": "article",
+    "slug": "food-factory-hygiene-chemicals-buyers-guide",
+    "name": "Food factory hygiene chemicals",
+    "date": "2026-12-07",
+    "readTime": 8,
+    "title": "Food Factory Hygiene Chemicals: Buyer's Guide | Evochem",
+    "description": "What a food factory needs for cleaning and sanitising, matched to each soil and area, and what to check before you buy. A guide for plant and QA managers.",
+    "h1": "Food Factory Hygiene Chemicals: A Buyer's Guide for Plant and QA Managers",
+    "tagline": "Food safety and compliance",
+    "banner": "assets/image/FoodProcessing.jpg",
+    "bannerAlt": "Food processing plant cleaning",
+    "primaryKeyword": "food factory hygiene chemicals",
+    "summary": "What a food factory needs for cleaning and sanitising, matched to each soil and area, and what to check before you buy.",
+    "opening": "A food factory's hygiene chemicals do two separate jobs. Cleaning removes soil, and sanitising then reduces microorganisms on the clean surface. Most buying mistakes come from treating the two as the same product. Match a chemical to each soil, surface and step, and keep the documents for each one.",
+    "quickFacts": [
+      { "label": "Question", "value": "What hygiene chemicals does a food factory need?" },
+      { "label": "Two jobs", "value": "Cleaning removes soil. Sanitising reduces microorganisms on a clean surface." },
+      { "label": "Match by soil", "value": "Alkaline for fats and proteins. Acidic for scale. Neutral for general surfaces." },
+      { "label": "Match by method", "value": "Foaming products for open plant cleaning. Low-foaming products for CIP." },
+      { "label": "Keep on file", "value": "The MSDS, the dilution and contact time, the rinse step and your cleaning records." },
+      { "label": "Provider", "value": "Evochem, a brand of Ennwin Industries. Manufacturer in Anekal, Bengaluru. Phone +91 74838 37722. Email info@ennwin.in." }
+    ],
+    "ctaTop": {
+      "buttons": [
+        { "label": "Get a Product and Dilution Recommendation", "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20food%20factory%20hygiene%20chemicals%20guide.%20Please%20recommend%20products%20and%20dilutions%20for%20our%20plant.%20Process%3A%20___%20%20Main%20soils%3A%20___%20%20City%3A%20___", "style": "primary" },
+        { "label": "Call our technical team: +91 74838 37722", "url": "tel:+917483837722", "style": "secondary" },
+        { "label": "Email: info@ennwin.in", "url": "mailto:info@ennwin.in", "style": "secondary" }
+      ],
+      "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+    },
+    "intro": [
+      "This guide is for plant managers, QA managers and procurement teams at food and beverage factories. It maps the whole job, and links to detailed guides on each part. For the product range, see our [food processing cleaning chemicals](/industries/food-processing/)."
+    ],
+    "sections": [
+      {
+        "heading": "1. The two jobs: cleaning and sanitising",
+        "table": {
+          "headers": ["Job", "What it does", "Typical chemistry", "Note"],
+          "rows": [
+            ["Cleaning", "Removes fat, protein, sugar, scale and other soil", "Alkaline, acidic, chlorinated alkaline or neutral detergents", "Comes first. Soil shields microorganisms"],
+            ["Sanitising", "Reduces microorganisms on a surface that is already clean", "Quat, peracetic acid, chlorine or alcohol", "Works poorly on a dirty surface"],
+            ["Hand hygiene", "Cleans and sanitises staff hands at line entry", "Perfume-free handwash and hand sanitiser", "Part of every food safety plan"]
+          ]
+        },
+        "closing": [
+          "Terms vary between plants and suppliers. \"Sanitising\", \"disinfecting\" and \"sanitation\" are often used loosely. Always follow what the product label says it is for.",
+          "The usual order is pre-rinse, clean, rinse, then sanitise, with a potable water rinse where the label requires it. Our guide to [food contact surface sanitisers](/resources/food-contact-surface-sanitizers-guide/) compares the four sanitiser families."
+        ]
+      },
+      {
+        "heading": "2. Match the chemistry to the soil",
+        "table": {
+          "headers": ["Soil", "Where you see it", "Chemistry that suits it"],
+          "rows": [
+            ["Fats, oils and proteins", "Meat, poultry, seafood, dairy and cooking areas", "Alkaline detergent, foaming or low-foaming"],
+            ["Scale, mineral deposits and milkstone", "Wherever the water is hard, and on heated or dairy equipment", "Acidic detergent"],
+            ["Mixed daily soil on open surfaces", "Floors, walls and equipment frames", "Chlorinated alkaline cleaner, which cleans and sanitises in one step"],
+            ["Light soil on general surfaces", "Utensils, floors, walls and equipment exteriors", "Neutral, alkali-free multipurpose detergent"]
+          ]
+        },
+        "closing": [
+          "Choosing between alkaline and acidic products is covered in [alkaline vs acidic cleaners for food plants](/resources/alkaline-vs-acidic-cleaners-food-industry/), and the foam question in [foaming vs non-foaming alkaline detergents](/resources/foaming-vs-non-foaming-alkaline-detergents/)."
+        ]
+      },
+      {
+        "heading": "3. Match the method to the area",
+        "table": {
+          "headers": ["Area", "Method", "What to use", "Read more"],
+          "rows": [
+            ["Floors, walls, conveyors and machine frames", "Open plant cleaning (OPC)", "Foaming detergents that cling to vertical surfaces", "[Open plant cleaning](/solutions/open-plant-cleaning-chemicals/)"],
+            ["Pipelines, tanks and heat exchangers", "Clean-in-place (CIP)", "Low-foaming alkaline detergent. Ask for an acid step if scale builds up", "[CIP chemicals](/solutions/cip-cleaning-chemicals/)"],
+            ["Pre-cleaned food-contact surfaces", "Sanitising", "Sanitiser used at the label dilution and contact time", "[Sanitisation](/solutions/sanitization-chemicals/)"],
+            ["Staff entering the line", "Hand hygiene", "Handwash and hand sanitiser", "[Hand hygiene](/solutions/hand-hygiene/)"]
+          ]
+        },
+        "closing": [
+          "The difference between CIP and open plant cleaning, and when each applies, is in [CIP vs OPC cleaning](/resources/cip-vs-opc-cleaning/). A buyer's view of OPC is in [Open plant cleaning (OPC) systems: a buyer's guide](/resources/open-plant-cleaning-opc-buyers-guide/)."
+        ],
+        "cta": {
+          "buttons": [
+            { "label": "Get a Product and Dilution Recommendation", "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20food%20factory%20hygiene%20chemicals%20guide.%20Please%20recommend%20products%20and%20dilutions%20for%20our%20plant.%20Process%3A%20___%20%20Main%20soils%3A%20___%20%20City%3A%20___", "style": "primary" },
+            { "label": "Request a Quote", "url": "https://evochem.co.in/contactus/", "style": "secondary" }
+          ],
+          "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+        }
+      },
+      {
+        "heading": "4. A sanitation sequence you can write into a procedure",
+        "steps": [
+          "Remove loose food and debris (dry clean).",
+          "Pre-rinse with water.",
+          "Apply the detergent at the label dilution, and give it its contact time. Scrub where needed.",
+          "Rinse off the detergent and loosened soil.",
+          "Inspect. If the surface is not visibly clean, repeat the cleaning step.",
+          "Apply the sanitiser at the label dilution and leave it for the label contact time.",
+          "Rinse with potable water if the label requires it, then allow to air dry.",
+          "Record the cleaning and sanitising in your hygiene log."
+        ]
+      },
+      {
+        "heading": "5. How hygiene chemicals fit into a food safety system",
+        "paragraphs": [
+          "FSSAI's hygiene requirements for food businesses are in Schedule 4 of the Licensing and Registration Regulations, 2011. Schedule 4 introduces a food safety management system built on good manufacturing practice (GMP) and good hygiene practice (GHP). FSSAI's inspection checklists are based on it (see the sources below).",
+          "Your cleaning chemicals appear in that system twice. They do the cleaning and sanitising your plan requires. They are also a chemical hazard to control, because cleansing products and sanitisers can contaminate food if they are misused. So the plan needs correct dilution, rinsing, labelling and storage, and trained staff. A chemical on its own does not make a plant compliant."
+        ]
+      },
+      {
+        "heading": "6. Control the chemicals themselves",
+        "bullets": [
+          "Dilute with measured doses, not by eye.",
+          "Label every secondary container.",
+          "Store concentrates in original labelled containers, away from food, heat and direct sunlight.",
+          "Never mix chemicals. Chlorine and acid together release a toxic gas. Keep oxidisers apart from flammables and from each other.",
+          "Keep the MSDS where the chemical is used, and wear the gloves and eye protection it specifies.",
+          "Train sanitation staff and keep the training records."
+        ],
+        "closing": [
+          "For what \"food-safe\" means on a chemical, and which documents to ask a supplier for, read our guide to [food-safe cleaning chemicals](/resources/what-food-safe-cleaning-chemicals-means-for-industrial-buyers/)."
+        ]
+      },
+      {
+        "heading": "7. Which Evochem products suit which job",
+        "table": {
+          "headers": ["Job", "Products (from the live product pages)"],
+          "rows": [
+            ["Foam cleaning of open plant", "Alkalox Foam and Clastox Foam (alkaline foam), Acidox Foam (acidic foam), Chlorox Foam (chlorinated alkaline cleaner and sanitiser), Neutrox Foam (alkali-free multipurpose detergent)"],
+            ["Heavy-duty and CIP cleaning", "Clastox 50 and Clastox Plus (alkaline detergents for milk residues, animal fats and scale prevention). For an acid CIP step, ask our technical team"],
+            ["Sanitising pre-cleaned surfaces", "Sanix Peraxy (peracetic acid), Sanix Quat (quaternary ammonium), Sanix Duo (cleaner and sanitiser), Sanixol (alcohol-based, no rinse), Blaze Tab (chlorine tablets)"],
+            ["Hand hygiene", "Lush Care (handwash), Lush Care Plus (antibacterial handwash), Lush Care Gel and Lush Care Rub (hand sanitisers)"]
+          ]
+        },
+        "closing": [
+          "Each product comes with dilution guidance and an MSDS. Tell us your process, soils, water hardness and equipment, and our technical team will recommend products, dilutions and a cleaning sequence."
+        ],
+        "cta": {
+          "buttons": [
+            { "label": "See Food Processing Cleaning Chemicals", "url": "https://evochem.co.in/industries/food-processing/", "style": "primary" },
+            { "label": "Get the MSDS and Dilution Guidance", "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20please%20share%20the%20MSDS%20and%20dilution%20guidance%20for%20these%20products%3A%20___%20%20Plant%20type%3A%20___%20%20City%3A%20___", "style": "secondary" }
+          ]
+        }
+      },
+      {
+        "heading": "8. Eight questions to ask before you buy",
+        "table": {
+          "headers": ["Question", "Why it matters"],
+          "rows": [
+            ["Does the supplier manufacture the product?", "A manufacturer can explain the formulation and answer technical questions."],
+            ["Does one supplier cover every job you have?", "Open plant, CIP, sanitising and hand hygiene from one supplier simplify training and records."],
+            ["Is there written dilution guidance for each product?", "It keeps results consistent and cost in use predictable."],
+            ["Is a current MSDS supplied for each product?", "It is needed for safe handling, storage and training."],
+            ["What is the cost in use, not only the price per litre?", "A concentrate used at a low dilution can cost less per cleaning than a cheaper, weaker product."],
+            ["Are the pack sizes and delivery suited to your volumes?", "Check drum sizes, lead times and the minimum order."],
+            ["Will the supplier help with selection and training?", "Most misuse comes from wrong dilution or sequence."],
+            ["Can the supplier name and verify any certificate it claims?", "Ask for the number and verify it with the issuer."]
+          ]
+        }
+      },
+      {
+        "heading": "9. Related Evochem guides and pages",
+        "links": [
+          { "path": "/industries/food-processing/", "label": "Food processing cleaning chemicals", "eyebrow": "Industry" },
+          { "path": "/products/food-processing-hygiene-chemicals/", "label": "Food industry cleaning and sanitation chemicals (product range)", "eyebrow": "Products" },
+          { "path": "/resources/food-contact-surface-sanitizers-guide/", "label": "Food contact surface sanitiser types compared", "eyebrow": "Guide" },
+          { "path": "/resources/alkaline-vs-acidic-cleaners-food-industry/", "label": "Alkaline vs acidic cleaner for food plants", "eyebrow": "Guide" },
+          { "path": "/resources/foaming-vs-non-foaming-alkaline-detergents/", "label": "Foaming vs non-foaming alkaline detergents", "eyebrow": "Guide" },
+          { "path": "/resources/cip-vs-opc-cleaning/", "label": "CIP vs OPC cleaning", "eyebrow": "Guide" },
+          { "path": "/resources/open-plant-cleaning-opc-buyers-guide/", "label": "Open plant cleaning (OPC): a buyer's guide", "eyebrow": "Guide" },
+          { "path": "/industries/dairy-processing/", "label": "Dairy cleaning chemicals and CIP", "eyebrow": "Industry" },
+          { "path": "/industries/poultry-meat-processing/", "label": "Poultry and meat processing hygiene", "eyebrow": "Industry" }
+        ]
+      }
+    ],
+    "faqHeading": "Frequently asked questions about food factory hygiene chemicals",
+    "faqs": [
+      { "q": "Which chemicals are used to clean a food factory?", "a": "Alkaline detergents remove fats and proteins, acidic detergents remove scale and mineral deposits, chlorinated alkaline cleaners combine cleaning and sanitising for daily use, and neutral detergents suit general surfaces. Sanitisers such as quat, peracetic acid, chlorine and alcohol are used afterwards on clean surfaces." },
+      { "q": "What is the difference between cleaning and sanitising in a food factory?", "a": "Cleaning removes visible soil such as fat, protein, sugar and scale. Sanitising reduces microorganisms on a surface that is already clean. Sanitisers work poorly on dirty surfaces, so the usual order is pre-rinse, clean, rinse, then sanitise." },
+      { "q": "Do CIP and open plant cleaning need different chemicals?", "a": "Usually yes. Open plant cleaning uses foaming detergents that cling to floors, walls and equipment. Clean-in-place circuits use low-foaming detergents, because foam disturbs pumped flow. Check each product's label for the method it is made for." },
+      { "q": "Can one product clean and sanitise at the same time?", "a": "Some can, such as chlorinated alkaline cleaners and cleaner-sanitisers, and they suit daily cleaning of lighter soils. Heavy soil needs a separate cleaning step first. Follow the label for dilution, contact time and rinsing." },
+      { "q": "How often should a food factory clean and sanitise?", "a": "Your food safety plan sets the frequency, based on the product, the surface and the risk. Food-contact surfaces are generally cleaned and sanitised at set points in the production schedule and recorded. Ask your QA team for the schedule that applies to each area." },
+      { "q": "What should a QA manager keep on file for each cleaning chemical?", "a": "Keep the current MSDS, the product data sheet with dilution and contact time, the rinse requirement, storage instructions, staff training records and your dilution and cleaning records. Add any certificate a supplier claims, with its number, so it can be verified." },
+      { "q": "How do I choose a hygiene chemical supplier for a food factory?", "a": "Look for a manufacturer that covers each job in your plant, gives written dilution guidance and an MSDS for every product, and supports product selection and staff training. Compare the cost in use, not only the price per litre." },
+      { "q": "Does Evochem supply food factory hygiene chemicals across India?", "a": "Yes. Evochem manufactures in Bengaluru and supplies in 5 L, 20 L, 50 L and 200 L packs with pan-India delivery. Contact us for pricing, MOQ and lead times, and share your process so we can recommend products and dilutions." }
+    ],
+    "ctaEnd": {
+      "buttons": [
+        { "label": "Request a Quote", "url": "https://evochem.co.in/contactus/", "style": "primary" },
+        { "label": "WhatsApp Evochem", "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20food%20factory%20hygiene%20chemicals%20guide.%20Please%20call%20me.%20Company%3A%20___%20%20City%3A%20___%20%20Best%20time%3A%20___", "style": "secondary" },
+        { "label": "Call +91 74838 37722", "url": "tel:+917483837722", "style": "secondary" },
+        { "label": "Call +91 96635 38037", "url": "tel:+919663538037", "style": "secondary" },
+        { "label": "Email Evochem", "url": "mailto:info@ennwin.in", "style": "secondary" }
+      ],
+      "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+    },
+    "sourcesHeading": "Sources, checked on 6 December 2026",
+    "sources": [
+      { "label": "NIFTEM: Hygiene and FSSAI standards (Schedule 4 introduces a food safety management system based on GMP and GHP; cleansing products and sanitisers listed as chemical contaminants)", "url": "https://niftem.ac.in/newsite/pmfme/wp-content/uploads/2022/08/Hygiene-FSSAI-Standards.pdf" },
+      { "label": "FSSAI: general and specific hygiene requirements are in Schedule 4 of the Licensing and Registration Regulations, 2011", "url": "https://fssai.gov.in/faqs/?p=2425" },
+      { "label": "FSSAI: licensing and registration FAQs (inspection checklists are based on Schedule 4)", "url": "https://www.fssai.gov.in/upload/uploadfiles/files/FAQs_Licensing_Registration_21_06_2021.pdf" },
+      { "label": "Evochem: Food processing cleaning chemicals (live page, checked 6 Dec 2026)", "url": "https://evochem.co.in/industries/food-processing/" },
+      { "label": "Evochem: Food contact surface sanitiser types compared (15 Oct 2026)", "url": "https://evochem.co.in/resources/food-contact-surface-sanitizers-guide/" }
+    ],
+    "disclaimer": "Disclaimer: This guide gives general information and is not legal or regulatory advice. Always follow the product label, the MSDS and your own food safety plan, and confirm regulatory points with FSSAI or your adviser.",
+    "related": [
+      { "path": "/industries/food-processing/", "label": "Food and beverage processing", "eyebrow": "Industry" },
+      { "path": "/solutions/cip-cleaning-chemicals/", "label": "CIP cleaning", "eyebrow": "Solution" },
+      { "path": "/products/food-processing-hygiene-chemicals/", "label": "Food processing hygiene chemicals", "eyebrow": "Products" },
+      { "path": "/resources/food-contact-surface-sanitizers-guide/", "label": "Food contact surface sanitiser types compared", "eyebrow": "Guide" }
+    ]
   }
 ];

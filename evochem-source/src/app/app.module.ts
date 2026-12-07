@@ -17,6 +17,7 @@ import { BlogsComponent } from './components/blogs/blogs.component';
 import { LandingComponent } from './components/landing/landing.component';
 import { ContentPageComponent } from './components/content-page/content-page.component';
 import { IndexPageComponent } from './components/index-page/index-page.component';
+import { LinkSegmentsPipe } from './content/link-segments.pipe';
 import { UrlSerializer } from '@angular/router';
 import { TrailingSlashUrlSerializer } from './trailing-slash';
 
@@ -31,7 +32,8 @@ import { TrailingSlashUrlSerializer } from './trailing-slash';
     BlogsComponent,
     LandingComponent,
     ContentPageComponent,
-    IndexPageComponent
+    IndexPageComponent,
+    LinkSegmentsPipe
 
   ],
   imports: [
