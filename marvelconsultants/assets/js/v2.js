@@ -24,6 +24,11 @@
     var li = btn.parentElement;
     btn.addEventListener('click', function (e) {
       e.stopPropagation();
+      // Phones: tapping "Services" in the always-visible link row opens the full menu with Services expanded.
+      if (toggle && nav && !nav.classList.contains('open') && window.matchMedia('(max-width:980px)').matches) {
+        nav.classList.add('open'); toggle.setAttribute('aria-expanded', 'true'); toggle.textContent = 'Close';
+        li.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); return;
+      }
       var open = li.classList.toggle('open');
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
       document.querySelectorAll('.has-menu.open').forEach(function (o) { if (o !== li) { o.classList.remove('open'); o.querySelector('button').setAttribute('aria-expanded', 'false'); } });
