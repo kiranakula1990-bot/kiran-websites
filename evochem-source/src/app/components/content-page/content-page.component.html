@@ -28,7 +28,20 @@
           <p *ngIf="page.note" class="cp-note" role="note">{{ page.note }}</p>
           <p *ngIf="page.opening" class="p2-text"><strong>{{ page.opening }}</strong></p>
 
-          <p class="p2-text" *ngFor="let para of page.intro">{{ para }}</p>
+          <!-- Pages with a top CTA: Quick Facts box and CTA come straight after the opening, before the intro -->
+          <ng-container *ngIf="page.ctaTop">
+            <section *ngIf="page.quickFacts?.length" class="cp-note">
+              <h2 class="h2-heading">Quick facts</h2>
+              <ul class="cp-list">
+                <li *ngFor="let fact of page.quickFacts">
+                  <p class="p2-text"><strong>{{ fact.label }}:</strong> {{ fact.value }}</p>
+                </li>
+              </ul>
+            </section>
+            <ng-container *ngTemplateOutlet="ctaBlock; context: { $implicit: page.ctaTop }"></ng-container>
+          </ng-container>
+
+          <p class="p2-text" *ngFor="let para of page.intro"><ng-container *ngTemplateOutlet="rich; context: { $implicit: para }"></ng-container></p>
 
           <ol *ngIf="page.decisionSteps?.length" class="cp-steps n004-decision-steps">
             <li *ngFor="let step of page.decisionSteps"><p class="p2-text">{{ step }}</p></li>
@@ -44,7 +57,7 @@
                  data-cta-block="1" (click)="trackCta(button.url, 1)">{{ button.label }}</a>
             </div>
           </section>
-          <section [ngClass]="isN005 ? 'cp-note' : null" *ngIf="page.quickFacts?.length">
+          <section [ngClass]="isN005 ? 'cp-note' : null" *ngIf="!page.ctaTop && page.quickFacts?.length">
             <h2 class="h2-heading">{{ isN005 ? 'OPC at a glance' : 'Quick facts' }}</h2>
             <ul class="cp-list">
               <li *ngFor="let fact of page.quickFacts">
@@ -98,7 +111,7 @@
 
           <ng-container *ngFor="let section of page.sections">
             <h2 class="h2-heading">{{ section.heading }}</h2>
-            <p class="p2-text" *ngFor="let para of section.paragraphs">{{ para }}</p>
+            <p class="p2-text" *ngFor="let para of section.paragraphs"><ng-container *ngTemplateOutlet="rich; context: { $implicit: para }"></ng-container></p>
             <div *ngIf="section.table as table" class="table-responsive cp-table-wrap">
               <table class="table table-bordered cp-table">
                 <thead>
@@ -106,7 +119,7 @@
                 </thead>
                 <tbody>
                   <tr *ngFor="let row of table.rows">
-                    <td *ngFor="let cell of row">{{ cell }}</td>
+                    <td *ngFor="let cell of row"><ng-container *ngTemplateOutlet="rich; context: { $implicit: cell }"></ng-container></td>
                   </tr>
                 </tbody>
               </table>
@@ -180,6 +193,13 @@
                 </li>
               </ng-container>
             </ul>
+            <ul *ngIf="section.links?.length" class="cp-list">
+              <li *ngFor="let link of section.links"><a [routerLink]="link.path">{{ link.label }}</a></li>
+            </ul>
+            <p class="p2-text" *ngFor="let para of section.closing"><ng-container *ngTemplateOutlet="rich; context: { $implicit: para }"></ng-container></p>
+            <ng-container *ngIf="section.cta">
+              <ng-container *ngTemplateOutlet="ctaBlock; context: { $implicit: section.cta }"></ng-container>
+            </ng-container>
           </ng-container>
 
           <div *ngIf="page.inlineLinks?.length">
@@ -190,6 +210,14 @@
               </li>
             </ul>
           </div>
+          <ng-container *ngIf="page.sources?.length">
+            <h3 class="cp-sources-title">{{ page.sourcesHeading || 'Sources' }}</h3>
+            <ul class="cp-list cp-sources">
+              <li *ngFor="let source of page.sources">
+                <a [href]="source.url" target="_blank" rel="noopener">{{ source.label }}</a>
+              </li>
+            </ul>
+          </ng-container>
           <p *ngIf="page.disclaimer" class="p2-text"><small>{{ page.disclaimer }}</small></p>
 <ng-container *ngIf="!isN003 && !isN004 && !isN005">
           <h2 class="h2-heading">{{ page.slug === "healthcare" ? "Request a Healthcare Sample & SDS" : page.slug === "dairy-processing" ? "Request a Dairy Hygiene Consultation" : "Talk to our technical team" }}</h2>
@@ -215,12 +243,16 @@
 
     <div *ngIf="page.faqs.length > 0" class="container pb-5">
       <div class="faq-section">
-        <h2 class="faq-section-title">Frequently asked questions</h2>
+        <h2 class="faq-section-title">{{ page.faqHeading || 'Frequently asked questions' }}</h2>
         <details *ngFor="let faq of page.faqs" class="faq-item">
           <summary>{{ faq.q }}</summary>
           <div class="faq-answer"><p>{{ faq.a }}</p></div>
         </details>
       </div>
+    </div>
+
+    <div *ngIf="page.ctaEnd" class="container pb-5">
+      <ng-container *ngTemplateOutlet="ctaBlock; context: { $implicit: page.ctaEnd }"></ng-container>
     </div>
 
     <div *ngIf="isN005 && n005CtaGroup4 as group" class="blog-section">
@@ -318,5 +350,22 @@
 
 
 </ng-container>
+
+<!-- Reusable CTA block for pages that set ctaTop, section.cta or ctaEnd -->
+<ng-template #ctaBlock let-group>
+  <section class="n003-cta" aria-label="Contact options">
+    <h2 *ngIf="group.heading">{{ group.heading }}</h2>
+    <div class="n003-cta__buttons">
+      <a *ngFor="let button of group.buttons" [href]="button.url"
+         [ngClass]="'n003-cta__button n003-cta__button--' + button.style"
+         [attr.target]="button.url.startsWith('https://wa.me/') ? '_blank' : null"
+         [attr.rel]="button.url.startsWith('https://wa.me/') ? 'noopener' : null">{{ button.label }}</a>
+    </div>
+    <p *ngIf="group.note" class="cp-cta-note">{{ group.note }}</p>
+  </section>
+</ng-template>
+
+<!-- Content text with optional inline links written as [label](/path/) -->
+<ng-template #rich let-text><ng-container *ngFor="let seg of text | linkSegments"><a *ngIf="seg.path" [routerLink]="seg.path">{{ seg.text }}</a><ng-container *ngIf="!seg.path">{{ seg.text }}</ng-container></ng-container></ng-template>
 
 <app-footer/>

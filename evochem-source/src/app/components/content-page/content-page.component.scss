@@ -308,6 +308,9 @@
   border-color: #25d366;
 }
 .n003-sticky-cta { display: none; }
+.cp-cta-note { margin: .85rem 0 0; font-size: .95rem; color: #1f3a5f; }
+.cp-sources-title { margin: 1.75rem 0 .5rem; font-size: 1.1rem; }
+.cp-sources a { overflow-wrap: anywhere; }
 
 @media (max-width: 767px) {
   .n003-cta__buttons { flex-direction: column; }

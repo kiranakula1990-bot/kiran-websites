@@ -22,6 +22,12 @@ export interface ContentSection {
   steps?: string[];
   /** Product slugs, rendered as linked product cards. */
   products?: string[];
+  /** Internal links listed under the section. */
+  links?: ContentLink[];
+  /** Paragraphs shown after the table, lists and links (before the section CTA). */
+  closing?: string[];
+  /** Call-to-action block shown at the end of the section. */
+  cta?: ContentCtaGroup;
 }
 
 export interface ContentFaq { q: string; a: string; }
@@ -39,6 +45,13 @@ export interface ContentCta {
 export interface ContentCtaGroup {
   heading?: string;
   buttons: ContentCta[];
+  /** Short trust line shown under the buttons. */
+  note?: string;
+}
+
+export interface ContentSource {
+  label: string;
+  url: string;
 }
 
 export interface ContentLink {
@@ -83,4 +96,13 @@ export interface ContentPage {
   ctaGroups?: ContentCtaGroup[];
   disclaimer?: string;
   inlineLinks?: ContentLink[];
+  /** CTA block shown under the opening and Quick Facts; the intro then follows it. */
+  ctaTop?: ContentCtaGroup;
+  /** CTA block shown after the FAQs. */
+  ctaEnd?: ContentCtaGroup;
+  /** External sources listed (with links) before the disclaimer. */
+  sources?: ContentSource[];
+  sourcesHeading?: string;
+  /** Overrides the default "Frequently asked questions" heading. */
+  faqHeading?: string;
 }
