@@ -17,8 +17,27 @@
       var open = nav.classList.toggle('open');
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
       toggle.textContent = open ? 'Close' : 'Menu';
+      syncPhoneMenu(open);
     });
   }
+  // Phones: the open menu is a sheet under the header; Services groups fold open one at a time.
+  function syncPhoneMenu(open) {
+    var hdr = document.querySelector('.site-header');
+    if (hdr) document.documentElement.style.setProperty('--mnav-top', Math.round(hdr.getBoundingClientRect().bottom) + 'px');
+    document.body.classList.toggle('mnav-on', !!open && window.matchMedia('(max-width:980px)').matches);
+  }
+  document.querySelectorAll('.nav .menu > div > h4').forEach(function (h) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'gx'; b.setAttribute('aria-label', 'Show ' + h.textContent.trim()); b.setAttribute('aria-expanded', 'false');
+    b.addEventListener('click', function (e) { e.stopPropagation(); var g = h.parentElement, on = g.classList.toggle('gopen'); b.setAttribute('aria-expanded', on ? 'true' : 'false'); });
+    h.appendChild(b);
+  });
+  // a second h4 inside the same group ("By situation") gets its own fold
+  document.querySelectorAll('.nav .menu > div').forEach(function (g) {
+    var hs = g.querySelectorAll(':scope > h4'); if (hs.length < 2) return;
+    var nd = document.createElement('div'); var node = hs[1];
+    g.parentNode.insertBefore(nd, g.nextSibling);
+    while (node) { var nx = node.nextSibling; nd.appendChild(node); node = nx; }
+  });
   // dropdowns
   document.querySelectorAll('.has-menu > button').forEach(function (btn) {
     var li = btn.parentElement;
@@ -26,7 +45,7 @@
       e.stopPropagation();
       // Phones: tapping "Services" in the always-visible link row opens the full menu with Services expanded.
       if (toggle && nav && !nav.classList.contains('open') && window.matchMedia('(max-width:980px)').matches) {
-        nav.classList.add('open'); toggle.setAttribute('aria-expanded', 'true'); toggle.textContent = 'Close';
+        nav.classList.add('open'); toggle.setAttribute('aria-expanded', 'true'); toggle.textContent = 'Close'; syncPhoneMenu(true);
         li.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); return;
       }
       var open = li.classList.toggle('open');

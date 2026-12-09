@@ -7,7 +7,7 @@
 body{background:var(--paper);margin:0}
 .legacy-page{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--slate);background:var(--paper);overflow-x:hidden}
 .legacy-page *{box-sizing:border-box}
-.legacy-page .container{max-width:var(--w,1140px);width:100%;margin:0 auto;padding:0 20px}
+.legacy-page .container{max-width:var(--w,min(1600px,92vw));width:100%;margin:0 auto;padding:0 20px}
 
 /* type */
 .legacy-page h1,.legacy-page h2,.legacy-page h3{font-family:var(--serif);color:var(--ink);font-weight:400;line-height:1.2;letter-spacing:-.01em;text-transform:none}
@@ -164,10 +164,10 @@ body{background:var(--paper);margin:0}
 .legacy-page .accordion-content{padding:0 0 1rem;background:none}
 
 /* about / static pages */
-.legacy-page .about-servicesdetails .container{max-width:var(--w,1140px)}
+.legacy-page .about-servicesdetails .container{max-width:var(--w,min(1600px,92vw))}
 .legacy-page .class-section{margin:0 0 2rem}
 .legacy-page .div-aboutinfo{max-width:72ch}
-.legacy-page .container-fluid{max-width:var(--w,1140px);margin:0 auto;padding:0 20px}
+.legacy-page .container-fluid{max-width:var(--w,min(1600px,92vw));margin:0 auto;padding:0 20px}
 .legacy-page .left-contavinfo{padding-right:1.5rem}
 .legacy-page .image-in-to-iid{margin-top:1.25rem}
 .legacy-page .title-headingone,.legacy-page .title-headingtwo{font-family:var(--serif);font-weight:400;color:var(--ink);font-size:clamp(1.5rem,2.4vw,2rem);border:0;padding:0;margin:2rem 0 .8rem;line-height:1.2}

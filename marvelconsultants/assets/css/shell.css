@@ -6,10 +6,10 @@
   --serif:"Libre Caslon Text",Georgia,"Times New Roman",serif;
   --sans:"Source Sans 3","IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
-  --w:1140px; --r:6px; --shadow:0 1px 2px rgba(15,30,60,.06),0 8px 24px rgba(15,30,60,.08);
+  --w:min(1600px,92vw); --r:6px; --shadow:0 1px 2px rgba(15,30,60,.06),0 8px 24px rgba(15,30,60,.08);
 }
 :focus-visible{outline:3px solid var(--brass);outline-offset:2px}
-.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+.wrap{width:100%;box-sizing:border-box;max-width:var(--w);margin:0 auto;padding:0 clamp(20px,3vw,40px)}
 .eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--plum);margin:0 0 .75rem}
 .eyebrow::before{content:"";display:inline-block;width:18px;height:2px;background:var(--brass);vertical-align:middle;margin-right:.6rem}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
