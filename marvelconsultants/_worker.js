@@ -62,6 +62,7 @@ const REDIRECTS = {
   '/bda-khata-transfer-guide.html': '/blog/bda-khata-transfer-guide.html',
   '/gst-late-filing-fee.html': '/blog/gst-late-filing-fee.html',
   '/e-khata-online-bangalore-karnataka-complete-guide.html': '/blog/e-khata-online-bangalore-karnataka-complete-guide.html',
+  '/blog/e-khata-consultants-bangalore/': '/bbmp-e-khata-services.html',
 };
 
 export default {
