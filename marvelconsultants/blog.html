@@ -193,7 +193,17 @@
     transform: translateX(5px);
 }
 
-     </style>
+     
+.blog-topics{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0 0 28px}
+.blog-topics a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid rgba(98,23,85,.22);border-radius:999px;color:#5b1650;font-weight:600;font-size:.95rem;text-decoration:none;background:#fff}
+.blog-topics a span{font-weight:500;color:rgba(15,30,60,.55);font-size:.85rem}
+.blog-topics a:hover,.blog-topics a:focus-visible{background:#faf3f8;border-color:#5b1650;outline:none}
+.blog-topic{margin:0 0 48px;scroll-margin-top:110px}
+.blog-topic-head{margin:0 0 20px;padding-bottom:10px;border-bottom:1px solid rgba(15,30,60,.1)}
+.blog-topic-head h2{margin:0 0 4px;font-size:1.6rem;line-height:1.25;color:#0F1E3C}
+.blog-topic-head p{margin:0;color:rgba(15,30,60,.65);max-width:640px}
+@media (max-width:640px){.blog-topics{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px 22px;padding:0 16px 4px;scrollbar-width:none}.blog-topics a{flex:none}.blog-topic-head h2{font-size:1.3rem}.blog-topic{margin-bottom:36px}}
+</style>
     <!-- v1-theme-off <link rel="stylesheet" href="assets/css/redesign.css"> -->
 
 <!-- legacy-head-end -->
@@ -244,7 +254,20 @@
 
         <section class="blogs-detailcontain">
             <div class="container">
-                <div class="blog-grid">
+                <nav class="blog-topics" aria-label="Blog topics"><a href="#approvals">Building plan approval, CC/OC and land conversion <span>9</span></a><a href="#e-khata">e-Khata and B Khata to A Khata <span>9</span></a><a href="#khata-transfer">Khata transfer <span>9</span></a><a href="#gst">GST <span>1</span></a></nav>
+<section class="blog-topic" id="approvals" aria-labelledby="approvals-h">
+  <header class="blog-topic-head"><h2 id="approvals-h">Building plan approval, CC/OC and land conversion</h2><p>Which authority approves your plan, what it costs, the certificates before and after you build, and converting land for a new use.</p></header>
+  <div class="blog-grid">
+<div class="blog-card">
+    <div class="blog-card-image">
+        <span class="blog-category">Property and Land-use Guides</span>
+        <img src="assets/image/dc-conversion-agricultural-to-non-agricultural-bangalore.webp" alt="Change of land use in Karnataka from agricultural to residential, commercial or industrial" width="1200" height="630" loading="lazy">
+    </div>
+    <div class="blog-card-content">
+        <h3 class="blog-card-title"><a href="blog/change-of-land-use-karnataka/">Change of Land Use in Karnataka: Agricultural to Residential, Commercial or Industrial</a></h3>
+        <a href="blog/change-of-land-use-karnataka/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+    </div>
+</div>
 <div class="blog-card">
     <div class="blog-card-image">
         <span class="blog-category">Property and Land-use Guides</span>
@@ -265,8 +288,7 @@
         <a href="blog/bmrda-plan-approval-bangalore-process-documents/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
     </div>
 </div>
-
-                    <div class="blog-card">
+<div class="blog-card">
                         <div class="blog-card-image">
                             <span class="blog-category">BUILDING APPROVALS</span>
                             <img src="images/which-authority-approves-building-plan-bangalore.jpg" alt="Which authority approves your building plan in Bangalore: a three-question flowchart" width="1500" height="1000">
@@ -276,7 +298,6 @@
                             <a href="blog/which-authority-approves-building-plan-bangalore/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
                         </div>
                     </div>
-
 <div class="blog-card">
     <div class="blog-card-image">
         <span class="blog-category">Building Approvals</span>
@@ -287,68 +308,6 @@
         <a href="blog/plan-approval-fees-bbmp-bda-bmrda-bangalore/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
     </div>
 </div>
-
-<div class="blog-card">
-    <div class="blog-card-image">
-        <span class="blog-category">E-Khata Guide</span>
-        <img src="assets/image/e-khata-consultants-bangalore.jpg"
-             alt="E-Khata consultants in Bangalore helping a property owner with the e-Aasthi portal"
-             width="1200" height="630" loading="lazy">
-    </div>
-    <div class="blog-card-content">
-        <h3 class="blog-card-title"><a href="blog/e-khata-consultants-bangalore/">E Khata Consultants in Bangalore: What They Do and When to Hire One</a></h3>
-        <a href="blog/e-khata-consultants-bangalore/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-    </div>
-</div>
-
-<div class="blog-card">
-    <div class="blog-card-image">
-        <span class="blog-category">Property and Khata Guides</span>
-        <img src="assets/image/khata-transfer-consultants-bangalore-bbmp-panchayat-bda.webp" alt="Khata transfer consultants across BBMP, Panchayat and BDA jurisdictions">
-    </div>
-    <div class="blog-card-content">
-        <h3 class="blog-card-title"><a href="blog/khata-transfer-consultants-bangalore-bbmp-panchayat-bda/">Khata Transfer Consultants in Bangalore — BBMP, Panchayat & BDA</a></h3>
-        <a href="blog/khata-transfer-consultants-bangalore-bbmp-panchayat-bda/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-    </div>
-</div>
-
-<div class="blog-card">
-    <div class="blog-card-image">
-        <span class="blog-category">Property and Khata Guides</span>
-        <img src="assets/image/bbmp-khata-documentation-checklist-verification.png"
-             alt="BBMP khata documentation checklist and verification">
-    </div>
-    <div class="blog-card-content">
-
-        <h3 class="blog-card-title"><a href="blog/bbmp-khata-documentation-consultants-bangalore/">BBMP Khata Documentation Consultants in Bangalore: Documents Checklist and Verification</a></h3>
-        <a href="blog/bbmp-khata-documentation-consultants-bangalore/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-    </div>
-</div>
-
-    <div class="blog-card">
-    <div class="blog-card-image">
-        <span class="blog-category">Khata Guide</span>
-        <img src="assets/image/khata-transfer-after-death-bangalore.webp" alt="Khata transfer after the owner's death in Bangalore">
-    </div>
-    <div class="blog-card-content">
-
-        <h3 class="blog-card-title"><a href="blog/khata-transfer-after-death-bangalore.html">Khata Transfer After Death in Bangalore: Documents and Steps</a></h3>
-        <a href="blog/khata-transfer-after-death-bangalore.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-    </div>
-</div>
-
-<div class="blog-card">
-  <div class="blog-card-image">
-    <span class="blog-category">Khata Guide</span>
-    <img src="assets/image/khata-transfer-after-release-deed-bangalore.webp" alt="Khata transfer after a release deed in Bangalore">
-  </div>
-  <div class="blog-card-content">
-
-    <h3 class="blog-card-title"><a href="blog/khata-transfer-after-release-deed-bangalore.html">Khata Transfer After Release Deed in Bangalore: Documents, Steps and Common Problems</a></h3>
-    <a href="blog/khata-transfer-after-release-deed-bangalore.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-  </div>
-</div>
-
 <div class="blog-card">
     <div class="blog-card-image">
         <span class="blog-category">Land Conversion</span>
@@ -360,8 +319,6 @@
         <a href="blog/dc-conversion-land-use-change-consultants-bangalore/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
     </div>
 </div>
-
-
 <div class="blog-card">
     <div class="blog-card-image">
         <span class="blog-category">Building Approvals</span>
@@ -374,8 +331,6 @@
         <a href="blog/plan-approval-consultants-bangalore-bbmp-bda-bmrda/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
     </div>
 </div>
-
-
 <div class="blog-card">
     <div class="blog-card-image">
         <img src="assets/image/occupancy-certificate-consultants-bangalore.jpeg" alt="Occupancy Certificate consultants in Bangalore - Marvel Consultants" width="1500" height="1000" loading="lazy">
@@ -386,7 +341,6 @@
         <a href="blog/occupancy-certificate-consultants-bangalore/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
     </div>
 </div>
-
 <div class="blog-card">
         <div class="blog-card-image">
             <span class="blog-category">Building Approvals</span>
@@ -398,9 +352,161 @@
             <a href="blog/bbmp-commencement-certificate-occupancy-certificate-bangalore-guide/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
         </div>
     </div>
+  </div>
+</section>
+<section class="blog-topic" id="e-khata" aria-labelledby="e-khata-h">
+  <header class="blog-topic-head"><h2 id="e-khata-h">e-Khata and B Khata to A Khata</h2><p>Getting your e-Khata, fixing errors, and moving from B Khata to A Khata.</p></header>
+  <div class="blog-grid">
+<div class="blog-card">
+    <div class="blog-card-image">
+        <span class="blog-category">E-Khata Guide</span>
+        <img src="assets/image/e-khata-consultants-bangalore.jpg"
+             alt="E-Khata consultants in Bangalore helping a property owner with the e-Aasthi portal"
+             width="1200" height="630" loading="lazy">
+    </div>
+    <div class="blog-card-content">
+        <h3 class="blog-card-title"><a href="blog/e-khata-consultants-bangalore/">E Khata Consultants in Bangalore: What They Do and When to Hire One</a></h3>
+        <a href="blog/e-khata-consultants-bangalore/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+    </div>
+</div>
+<div class="blog-card">
+                        <div class="blog-card-image">
+                            <span class="blog-category">E-Khata Guide</span>
+                            <img src="assets/image/bbmp-eaasthi-portal-bengaluru.jpg" alt="How to Apply for BBMP E Khata Online in Bangalore — Step-by-Step Guide for Property Owners - Marvel Consultants Blog">
+                        </div>
+                        <div class="blog-card-content">
 
+                            <h3 class="blog-card-title"><a href="blog/e-khata-online-in-bangalore.html">How to Apply for BBMP E Khata Online in Bangalore — Step-by-Step Guide for Property Owners</a></h3>
+                             <a href="blog/e-khata-online-in-bangalore.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+<div class="blog-card">
+                        <div class="blog-card-image">
+                            <span class="blog-category">E-Khata Guide</span>
+                            <img src="assets/image/bbmp-ekhata-documents-required.jpg" alt="BBMP E Khata: Complete Guide to E Aasthi, A Khata, B Khata &amp; Conversion - Marvel Consultants Blog">
+                        </div>
+                        <div class="blog-card-content">
 
-    <div class="blog-card">
+                            <h3 class="blog-card-title"><a href="blog/e-aasthi-a-khata-b-khata-conversion.html">BBMP E Khata: Complete Guide to E Aasthi, A Khata, B Khata &amp; Conversion</a></h3>
+                             <a href="blog/e-aasthi-a-khata-b-khata-conversion.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+<div class="blog-card">
+                        <div class="blog-card-image">
+                            <span class="blog-category">Business Compliance</span>
+                            <img src="assets/image/ekhata-property-documents.jpg" alt="e-Khata Errors That Delay Business Transactions - Marvel Consultants Blog">
+                        </div>
+                        <div class="blog-card-content">
+
+                            <h3 class="blog-card-title"><a href="blog/e-khata-errors-that-delay-business-transactions.html">e-Khata Errors That Delay Business Transactions</a></h3>
+                             <a href="blog/e-khata-errors-that-delay-business-transactions.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+<div class="blog-card">
+                        <div class="blog-card-image">
+                            <span class="blog-category">Business Compliance</span>
+                            <img src="assets/image/ekhata-home-keys.jpg" alt="Why Businesses Should Outsource e-Khata Compliance to Experts - Marvel Consultants Blog">
+                        </div>
+                        <div class="blog-card-content">
+
+                            <h3 class="blog-card-title"><a href="blog/why-businesses-should-outsource-e-khata.html">Why Businesses Should Outsource e-Khata Compliance to Experts</a></h3>
+                             <a href="blog/why-businesses-should-outsource-e-khata.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+<div class="blog-card">
+                        <div class="blog-card-image">
+                            <span class="blog-category">Khata Guide</span>
+                            <img src="assets/image/panchayat-khata-vs-e-khata-comparison.webp" alt="Panchayat Khata vs E-Khata comparison for Bangalore properties - Marvel Consultants Blog">
+                        </div>
+                        <div class="blog-card-content">
+
+                            <h3 class="blog-card-title"><a href="blog/panchayat-khata-vs-e-khata.html">Panchayat Khata vs E-Khata: Which One Do You Need?</a></h3>
+                             <a href="blog/panchayat-khata-vs-e-khata.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+<div class="blog-card">
+                        <div class="blog-card-image">
+                            <span class="blog-category">Khata Conversion</span>
+                            <img src="assets/image/b-khata-to-a-khata-conversion.jpg" alt="BBMP B-Khata to A-Khata Conversion Bangalore 2026 - Marvel Consultants Blog">
+                        </div>
+                        <div class="blog-card-content">
+
+                            <h3 class="blog-card-title"><a href="blog/bbmp-b-khata-to-a-khata-conversion-bangalore-2026.html">BBMP B-Khata to A-Khata Conversion in Bangalore: 2026 Complete Guide</a></h3>
+                             <a href="blog/bbmp-b-khata-to-a-khata-conversion-bangalore-2026.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+<div class="blog-card">
+                        <div class="blog-card-image">
+                            <span class="blog-category">Khata Conversion</span>
+                            <img src="assets/image/b-khata-to-a-khata-conversion.jpg" alt="B Khata to A Khata Conversion in Bangalore - Marvel Consultants Blog">
+                        </div>
+                        <div class="blog-card-content">
+
+                            <h3 class="blog-card-title"><a href="blog/b-khata-to-a-khata-conversion-bangalore-fees-documents-process.html">How to Convert B Khata to A Khata in Bangalore: Fees, Documents &amp; Complete Process (2026)</a></h3>
+                             <a href="blog/b-khata-to-a-khata-conversion-bangalore-fees-documents-process.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+<div class="blog-card">
+                        <div class="blog-card-image">
+                            <span class="blog-category">E-Khata</span>
+                            <img src="assets/image/Blogimg5.jpg" alt="E-Khata Online Bangalore Karnataka Guide - Marvel Consultants Blog">
+                        </div>
+                        <div class="blog-card-content">
+
+                            <h3 class="blog-card-title"><a href="blog/e-khata-online-bangalore-karnataka-complete-guide.html">Complete Guide to E-Khata Online in Bangalore & Karnataka – Digital Property Records Explained</a></h3>
+                             <a href="blog/e-khata-online-bangalore-karnataka-complete-guide.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+  </div>
+</section>
+<section class="blog-topic" id="khata-transfer" aria-labelledby="khata-transfer-h">
+  <header class="blog-topic-head"><h2 id="khata-transfer-h">Khata transfer</h2><p>Moving the khata to a new owner after a sale, gift, release deed or death, across BBMP, BDA and panchayat.</p></header>
+  <div class="blog-grid">
+<div class="blog-card">
+    <div class="blog-card-image">
+        <span class="blog-category">Property and Khata Guides</span>
+        <img src="assets/image/khata-transfer-consultants-bangalore-bbmp-panchayat-bda.webp" alt="Khata transfer consultants across BBMP, Panchayat and BDA jurisdictions">
+    </div>
+    <div class="blog-card-content">
+        <h3 class="blog-card-title"><a href="blog/khata-transfer-consultants-bangalore-bbmp-panchayat-bda/">Khata Transfer Consultants in Bangalore — BBMP, Panchayat & BDA</a></h3>
+        <a href="blog/khata-transfer-consultants-bangalore-bbmp-panchayat-bda/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+    </div>
+</div>
+<div class="blog-card">
+    <div class="blog-card-image">
+        <span class="blog-category">Property and Khata Guides</span>
+        <img src="assets/image/bbmp-khata-documentation-checklist-verification.png"
+             alt="BBMP khata documentation checklist and verification">
+    </div>
+    <div class="blog-card-content">
+
+        <h3 class="blog-card-title"><a href="blog/bbmp-khata-documentation-consultants-bangalore/">BBMP Khata Documentation Consultants in Bangalore: Documents Checklist and Verification</a></h3>
+        <a href="blog/bbmp-khata-documentation-consultants-bangalore/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+    </div>
+</div>
+<div class="blog-card">
+    <div class="blog-card-image">
+        <span class="blog-category">Khata Guide</span>
+        <img src="assets/image/khata-transfer-after-death-bangalore.webp" alt="Khata transfer after the owner's death in Bangalore">
+    </div>
+    <div class="blog-card-content">
+
+        <h3 class="blog-card-title"><a href="blog/khata-transfer-after-death-bangalore.html">Khata Transfer After Death in Bangalore: Documents and Steps</a></h3>
+        <a href="blog/khata-transfer-after-death-bangalore.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+    </div>
+</div>
+<div class="blog-card">
+  <div class="blog-card-image">
+    <span class="blog-category">Khata Guide</span>
+    <img src="assets/image/khata-transfer-after-release-deed-bangalore.webp" alt="Khata transfer after a release deed in Bangalore">
+  </div>
+  <div class="blog-card-content">
+
+    <h3 class="blog-card-title"><a href="blog/khata-transfer-after-release-deed-bangalore.html">Khata Transfer After Release Deed in Bangalore: Documents, Steps and Common Problems</a></h3>
+    <a href="blog/khata-transfer-after-release-deed-bangalore.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+  </div>
+</div>
+<div class="blog-card">
     <div class="blog-card-image">
         <span class="blog-category">Property and Khata Guides</span>
         <img src="assets/image/khata-transfer-after-sale-deed-bangalore.webp"
@@ -412,10 +518,7 @@
         <a href="/blog/khata-transfer-after-sale-deed-bangalore.html">Read More</a>
     </div>
 </div>
-
-
-
-                    <div class="blog-card">
+<div class="blog-card">
                         <div class="blog-card-image">
                             <span class="blog-category">Khata Guide</span>
                             <img src="assets/image/khata-transfer-after-gift-deed-bangalore.webp" alt="Khata transfer after a gift deed in Bangalore: registered gift deed to khata in the new owner's name">
@@ -426,94 +529,7 @@
                             <a href="blog/khata-transfer-after-gift-deed-bangalore.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
                         </div>
                     </div>
-
-
-
-                    <div class="blog-card">
-                        <div class="blog-card-image">
-                            <span class="blog-category">E-Khata Guide</span>
-                            <img src="assets/image/bbmp-eaasthi-portal-bengaluru.jpg" alt="How to Apply for BBMP E Khata Online in Bangalore — Step-by-Step Guide for Property Owners - Marvel Consultants Blog">
-                        </div>
-                        <div class="blog-card-content">
-
-                            <h3 class="blog-card-title"><a href="blog/e-khata-online-in-bangalore.html">How to Apply for BBMP E Khata Online in Bangalore — Step-by-Step Guide for Property Owners</a></h3>
-                             <a href="blog/e-khata-online-in-bangalore.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-
-                    <div class="blog-card">
-                        <div class="blog-card-image">
-                            <span class="blog-category">E-Khata Guide</span>
-                            <img src="assets/image/bbmp-ekhata-documents-required.jpg" alt="BBMP E Khata: Complete Guide to E Aasthi, A Khata, B Khata &amp; Conversion - Marvel Consultants Blog">
-                        </div>
-                        <div class="blog-card-content">
-
-                            <h3 class="blog-card-title"><a href="blog/e-aasthi-a-khata-b-khata-conversion.html">BBMP E Khata: Complete Guide to E Aasthi, A Khata, B Khata &amp; Conversion</a></h3>
-                             <a href="blog/e-aasthi-a-khata-b-khata-conversion.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-
-                    <div class="blog-card">
-                        <div class="blog-card-image">
-                            <span class="blog-category">Business Compliance</span>
-                            <img src="assets/image/ekhata-property-documents.jpg" alt="e-Khata Errors That Delay Business Transactions - Marvel Consultants Blog">
-                        </div>
-                        <div class="blog-card-content">
-
-                            <h3 class="blog-card-title"><a href="blog/e-khata-errors-that-delay-business-transactions.html">e-Khata Errors That Delay Business Transactions</a></h3>
-                             <a href="blog/e-khata-errors-that-delay-business-transactions.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-
-                    <div class="blog-card">
-                        <div class="blog-card-image">
-                            <span class="blog-category">Business Compliance</span>
-                            <img src="assets/image/ekhata-home-keys.jpg" alt="Why Businesses Should Outsource e-Khata Compliance to Experts - Marvel Consultants Blog">
-                        </div>
-                        <div class="blog-card-content">
-
-                            <h3 class="blog-card-title"><a href="blog/why-businesses-should-outsource-e-khata.html">Why Businesses Should Outsource e-Khata Compliance to Experts</a></h3>
-                             <a href="blog/why-businesses-should-outsource-e-khata.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-
-                    <div class="blog-card">
-                        <div class="blog-card-image">
-                            <span class="blog-category">Khata Guide</span>
-                            <img src="assets/image/panchayat-khata-vs-e-khata-comparison.webp" alt="Panchayat Khata vs E-Khata comparison for Bangalore properties - Marvel Consultants Blog">
-                        </div>
-                        <div class="blog-card-content">
-
-                            <h3 class="blog-card-title"><a href="blog/panchayat-khata-vs-e-khata.html">Panchayat Khata vs E-Khata: Which One Do You Need?</a></h3>
-                             <a href="blog/panchayat-khata-vs-e-khata.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-
-                    <div class="blog-card">
-                        <div class="blog-card-image">
-                            <span class="blog-category">Khata Conversion</span>
-                            <img src="assets/image/b-khata-to-a-khata-conversion.jpg" alt="BBMP B-Khata to A-Khata Conversion Bangalore 2026 - Marvel Consultants Blog">
-                        </div>
-                        <div class="blog-card-content">
-
-                            <h3 class="blog-card-title"><a href="blog/bbmp-b-khata-to-a-khata-conversion-bangalore-2026.html">BBMP B-Khata to A-Khata Conversion in Bangalore: 2026 Complete Guide</a></h3>
-                             <a href="blog/bbmp-b-khata-to-a-khata-conversion-bangalore-2026.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-
-                    <div class="blog-card">
-                        <div class="blog-card-image">
-                            <span class="blog-category">Khata Conversion</span>
-                            <img src="assets/image/b-khata-to-a-khata-conversion.jpg" alt="B Khata to A Khata Conversion in Bangalore - Marvel Consultants Blog">
-                        </div>
-                        <div class="blog-card-content">
-
-                            <h3 class="blog-card-title"><a href="blog/b-khata-to-a-khata-conversion-bangalore-fees-documents-process.html">How to Convert B Khata to A Khata in Bangalore: Fees, Documents &amp; Complete Process (2026)</a></h3>
-                             <a href="blog/b-khata-to-a-khata-conversion-bangalore-fees-documents-process.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-
-                    <div class="blog-card">
+<div class="blog-card">
                         <div class="blog-card-image">
                             <span class="blog-category">BBMP Khata</span>
                             <img src="assets/image/Blogimg1.webp" alt="Blog Post">
@@ -524,8 +540,7 @@
                              <a href="blog/khata-transfer-guide.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
                         </div>
                     </div>
-
-                    <div class="blog-card">
+<div class="blog-card">
                         <div class="blog-card-image">
                             <span class="blog-category">Panchayat Khata</span>
                             <img src="assets/image/Blogimg2.webp" alt="Panchayat Khata Guide - Marvel Consultants Blog">
@@ -536,8 +551,7 @@
                              <a href="blog/panchayat-khata-guide.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
                         </div>
                     </div>
-
-                    <div class="blog-card">
+<div class="blog-card">
                         <div class="blog-card-image">
                             <span class="blog-category">BDA Khata</span>
                             <img src="assets/image/Blogimg4.webp" alt="BDA Khata Transfer Guide - Marvel Consultants Blog">
@@ -548,20 +562,12 @@
                              <a href="blog/bda-khata-transfer-guide.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
                         </div>
                     </div>
-
-                    <div class="blog-card">
-                        <div class="blog-card-image">
-                            <span class="blog-category">E-Khata</span>
-                            <img src="assets/image/Blogimg5.jpg" alt="E-Khata Online Bangalore Karnataka Guide - Marvel Consultants Blog">
-                        </div>
-                        <div class="blog-card-content">
-
-                            <h3 class="blog-card-title"><a href="blog/e-khata-online-bangalore-karnataka-complete-guide.html">Complete Guide to E-Khata Online in Bangalore & Karnataka – Digital Property Records Explained</a></h3>
-                             <a href="blog/e-khata-online-bangalore-karnataka-complete-guide.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-
-                    <div class="blog-card">
+  </div>
+</section>
+<section class="blog-topic" id="gst" aria-labelledby="gst-h">
+  <header class="blog-topic-head"><h2 id="gst-h">GST</h2><p>Older articles from our GST practice.</p></header>
+  <div class="blog-grid">
+<div class="blog-card">
                         <div class="blog-card-image">
                             <span class="blog-category">GST Late Filing</span>
                             <img src="assets/image/Blogimg3.webp" alt="GST Late Filing Fee Guide - Marvel Consultants Blog">
@@ -572,7 +578,8 @@
                              <a href="blog/gst-late-filing-fee.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
                         </div>
                     </div>
-                </div>
+  </div>
+</section>
             </div>
         </section>
 
