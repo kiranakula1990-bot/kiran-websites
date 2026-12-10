@@ -357,8 +357,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url>
-    <loc>https://www.marvelconsultants.co.in/blog/change-of-land-use-karnataka/</loc>
+    <url>
+    <loc>https://www.marvelconsultants.co.in/blog/dc-conversion-land-use-change-consultants-bangalore/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url><loc>https://www.marvelconsultants.co.in/blog/change-of-land-use-karnataka/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
