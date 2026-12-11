@@ -216,7 +216,7 @@ body{background:var(--paper);margin:0}
 .legacy-page .related-links a::before{content:none}
 
 @media (max-width:900px){
-  .legacy-page .content-wrapper{grid-template-columns:1fr;gap:2rem}
+  .legacy-page .content-wrapper{grid-template-columns:minmax(0,1fr);gap:2rem}
   .legacy-page main{max-width:none}
 }
 @media (max-width:760px){
@@ -250,3 +250,7 @@ body{background:var(--paper);margin:0}
 .cta-form .cf-note{display:inline-block;margin-left:.6rem;font-size:.85rem;color:#6B7686}
 .cta-form .cta-submit{border:0;cursor:pointer}
 @media (max-width:600px){.cta-form{grid-template-columns:1fr;padding:1rem}.cta-form .cf-note{display:block;margin:.5rem 0 0}.refund-note{margin:1rem 0}}
+/* Phones: the article column never grows past the screen; wide tables scroll inside it instead. */
+.legacy-page .content-wrapper > main, .legacy-page .content-wrapper > aside { min-width: 0; }
+.legacy-page main .table-wrap, .legacy-page main .table-responsive { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.legacy-page main img { max-width: 100%; height: auto; }
