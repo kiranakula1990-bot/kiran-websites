@@ -70,3 +70,10 @@
   .content-wrapper main .table-wrap, .content-wrapper main .table-responsive, .content-wrapper main .comparison-table{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
   .content-wrapper main img{max-width:100%;height:auto}
 }
+/* Phones: bottom bar buttons share the full width however many a page has (2 or 3), and when the website
+   assistant is on, its button docks into a slot reserved at the right end of the bar. */
+@media (max-width:899px){
+  .mobile-bar{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+  .mobile-bar a{text-align:center!important;line-height:1.2!important}
+  html.gsa-on .mobile-bar{padding-right:68px!important}
+}
