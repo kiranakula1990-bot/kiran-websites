@@ -53,6 +53,17 @@ async function contact(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    // Consolidate EFCS custom-domain URLs to HTTPS on www.
+    if (url.hostname === 'efcs.co.in' ||
+        (url.hostname === 'www.efcs.co.in' && url.protocol === 'http:')) {
+      url.protocol = 'https:';
+      url.hostname = 'www.efcs.co.in';
+      return Response.redirect(
+        url.toString(),
+        request.method === 'GET' || request.method === 'HEAD' ? 301 : 308
+      );
+    }
     const path = url.pathname;
     const last = path.slice(path.lastIndexOf('/') + 1);
     const asset = (p) => env.ASSETS.fetch(new Request(new URL(p + url.search, url), request));
