@@ -147,6 +147,8 @@
 /resources/open-plant-cleaning-opc-buyers-guide
 /resources/what-food-safe-cleaning-chemicals-means-for-industrial-buyers
 /resources/food-factory-hygiene-chemicals-buyers-guide
+/resources/cip-chemical-selection-dairy-processing
+/resources/foaming-alkaline-detergent-burnt-baked-on-residue
 /resources/liquid-detergent-manufacturers-india
 /resources/healthcare-cleaning-protocols
 /resources/deep-cleaning-reset-protocols

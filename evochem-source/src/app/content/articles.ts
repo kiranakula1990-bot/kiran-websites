@@ -2244,5 +2244,928 @@ export const ARTICLES: ContentPage[] = [
       { "path": "/products/food-processing-hygiene-chemicals/", "label": "Food processing hygiene chemicals", "eyebrow": "Products" },
       { "path": "/resources/food-contact-surface-sanitizers-guide/", "label": "Food contact surface sanitiser types compared", "eyebrow": "Guide" }
     ]
+  },
+  {
+    "kind": "article",
+    "slug": "cip-chemical-selection-dairy-processing",
+    "name": "CIP chemical selection for dairy",
+    "date": "2026-12-21",
+    "readTime": 9,
+    "title": "CIP Chemicals for Dairy: Alkaline, Acid & Sanitiser | Evochem",
+    "description": "How to choose CIP chemicals for a dairy plant, phase by phase: the alkaline wash, the acid step, the sanitiser and the rinses, with a selection checklist.",
+    "h1": "CIP Chemical Selection for Dairy Processing: Alkaline, Acid and Sanitiser Phases",
+    "tagline": "Dairy and CIP",
+    "banner": "assets/image/dairy.jpg",
+    "bannerAlt": "CIP chemical selection for dairy processing: alkaline, acid and sanitiser phases",
+    "primaryKeyword": "cip chemicals for dairy",
+    "summary": "Which CIP chemicals a dairy plant needs, phase by phase: the alkaline wash, the acid step, the sanitiser and the rinses, and how to choose each one.",
+    "opening": "A dairy CIP cycle uses chemicals in sequence: a water pre-rinse, an alkaline wash for milk fat and protein, an acid step for milkstone and mineral scale where it builds up, and a sanitiser before production. Choose each chemical for the soil and the equipment, and rinse between them.",
+    "quickFacts": [
+      {
+        "label": "Question",
+        "value": "Which CIP chemicals does a dairy plant need?"
+      },
+      {
+        "label": "Alkaline phase",
+        "value": "Removes milk fat and protein. Must be low-foaming. Needs sequestering agents in hard water."
+      },
+      {
+        "label": "Acid phase",
+        "value": "Removes milkstone and mineral scale. Runs after the alkaline wash and rinse, as the soil and water require."
+      },
+      {
+        "label": "Sanitiser phase",
+        "value": "Reduces microorganisms on a clean surface before production. Peracetic acid and chlorine are common."
+      },
+      {
+        "label": "Rinses",
+        "value": "Between every chemical step, so the next one is not diluted or neutralised."
+      },
+      {
+        "label": "Provider",
+        "value": "Evochem, a brand of Ennwin Industries. Manufacturer in Anekal, Bengaluru. Phone +91 74838 37722. Email info@ennwin.in."
+      }
+    ],
+    "ctaTop": {
+      "buttons": [
+        {
+          "label": "Get a CIP Chemical Recommendation for Your Line",
+          "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20CIP%20chemical%20selection%20guide%20for%20dairy.%20Please%20recommend%20chemicals%20and%20dilutions%20for%20our%20plant.%20Equipment%3A%20___%20%20Water%20hardness%3A%20___%20%20City%3A%20___",
+          "style": "primary"
+        },
+        {
+          "label": "Call our technical team: +91 74838 37722",
+          "url": "tel:+917483837722",
+          "style": "secondary"
+        },
+        {
+          "label": "Email: info@ennwin.in",
+          "url": "mailto:info@ennwin.in?subject=CIP%20chemicals%20for%20our%20dairy%20plant&body=Hello%20Evochem%2C%0A%0APlease%20recommend%20CIP%20chemicals%20for%20our%20dairy%20plant.%0AEquipment%20(tanks%2C%20pasteuriser%2C%20pipelines",
+          "style": "secondary"
+        }
+      ],
+      "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+    },
+    "intro": [
+      "This guide is for dairy plant managers, QA teams and procurement staff who need to choose CIP chemicals. It covers what each phase does and how to choose for it. For the range, see our [CIP cleaning chemicals](/solutions/cip-cleaning-chemicals/). To cut chemical and water use once the chemistry is right, read our [dairy CIP optimisation guide](/resources/dairy-cip-optimization-guide/)."
+    ],
+    "sections": [
+      {
+        "heading": "1. What clean-in-place means in a dairy plant",
+        "paragraphs": [
+          "Clean-in-place (CIP) cleans tanks, pipelines, pasteurisers and other closed equipment without taking it apart. Cleaning solutions are pumped or sprayed through the equipment, and the chemicals, temperature, flow and time do the work. In dairy this matters because milk leaves fat, protein and, on heated surfaces, mineral scale.",
+          "Milk protein is a hard soil. Casein, the main milk protein, is used for its adhesive properties in glues and paints, which gives an idea of how well it sticks. Cleaning chemistry is chosen to dissolve it, not to wipe it off."
+        ]
+      },
+      {
+        "heading": "2. The phases of a dairy CIP cycle",
+        "table": {
+          "headers": [
+            "Phase",
+            "What it does",
+            "Chemistry",
+            "Watch for"
+          ],
+          "rows": [
+            [
+              "Pre-rinse",
+              "Pushes out residual milk and loose soil",
+              "Water",
+              "Do not skip it. It reduces the load on the detergent"
+            ],
+            [
+              "Alkaline wash",
+              "Dissolves milk fat and protein",
+              "Alkaline detergent, low-foaming",
+              "Concentration, temperature and time. Sequestering agents in hard water"
+            ],
+            [
+              "Intermediate rinse",
+              "Removes detergent and loosened soil",
+              "Water",
+              "Rinse until the water runs clear and meets your check"
+            ],
+            [
+              "Acid step",
+              "Dissolves milkstone and mineral scale",
+              "Acid detergent",
+              "Needed where scale builds up. Not always in every cycle"
+            ],
+            [
+              "Rinse",
+              "Removes acid",
+              "Water",
+              "Acid left behind can affect the next step"
+            ],
+            [
+              "Sanitiser",
+              "Reduces microorganisms on the clean surface",
+              "Peracetic acid, chlorine or similar",
+              "Use on a clean surface at the label dilution and contact time"
+            ],
+            [
+              "Final rinse",
+              "Removes sanitiser where the label requires it",
+              "Potable water",
+              "Follow the product label"
+            ]
+          ]
+        },
+        "closing": [
+          "Published guides describe the same pattern: a pre-rinse, a detergent cycle, a rinse, a disinfectant cycle and a potable water rinse. Some plants combine detergent and disinfectant in one cycle. Your validated procedure and your equipment supplier set the exact order."
+        ],
+        "cta": {
+          "buttons": [
+            {
+              "label": "Get a CIP Chemical Recommendation for Your Line",
+              "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20CIP%20chemical%20selection%20guide%20for%20dairy.%20Please%20recommend%20chemicals%20and%20dilutions%20for%20our%20plant.%20Equipment%3A%20___%20%20Water%20hardness%3A%20___%20%20City%3A%20___",
+              "style": "primary"
+            },
+            {
+              "label": "Request a Quote",
+              "url": "https://evochem.co.in/contactus/",
+              "style": "secondary"
+            }
+          ],
+          "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+        }
+      },
+      {
+        "heading": "3. The alkaline phase: how to choose",
+        "paragraphs": [
+          "The alkaline wash does most of the cleaning in dairy CIP. It dissolves milk fat and protein. Choose it on four points:"
+        ],
+        "steps": [
+          "Low foam. The solution recirculates, so foam must not build. Foaming products belong in open plant cleaning.",
+          "Soil load. Heavily soiled or heat-treated surfaces need a stronger detergent or a longer contact time than light, raw-milk film.",
+          "Water hardness. In hard-water areas, look for sequestering agents so scale does not form during the wash.",
+          "Compatibility. Check the product against the stainless steel, seals and gaskets in your circuit."
+        ],
+        "closing": [
+          "Evochem makes Clastox 50 and Clastox Plus for this phase. Both are alkaline detergents for CIP. The right dilution depends on your soil, so follow the label and the dilution guidance we send. For the foam question in detail, read [foaming vs non-foaming alkaline detergents](/resources/foaming-vs-non-foaming-alkaline-detergents/)."
+        ]
+      },
+      {
+        "heading": "4. The acid phase: when you need it",
+        "paragraphs": [
+          "Heating milk deposits calcium and phosphate salts on equipment. These deposits, often called milkstone, are not removed well by an alkaline wash. An acid detergent dissolves them. The usual products are nitric-acid or phosphoric-acid based.",
+          "Three rules apply to the acid step:"
+        ],
+        "steps": [
+          "Run it after the alkaline wash and a rinse. Acid applied to unremoved milk soil can set protein and make it harder to clean.",
+          "Run it when scale builds up, not necessarily in every cycle. The frequency depends on the soil, the water hardness and the equipment, mainly heated surfaces.",
+          "Use an acid made for recirculating CIP. A foaming acid for open surfaces is the wrong product."
+        ],
+        "closing": [
+          "To be clear about our range: Evochem does not have an acid CIP detergent. Acidox Foam is a foaming acid for open surfaces and is not intended for recirculating CIP. If your circuit needs an acid step, tell our technical team about your equipment and water, and we will advise on a suitable product.",
+          "The choice between the two chemistries is covered in [alkaline vs acidic cleaners for food plants](/resources/alkaline-vs-acidic-cleaners-food-industry/)."
+        ]
+      },
+      {
+        "heading": "5. The sanitiser phase",
+        "paragraphs": [
+          "A sanitiser reduces microorganisms on a surface that is already clean. It does not clean. On a dirty surface it works poorly, which is why it comes last."
+        ],
+        "table": {
+          "headers": [
+            "Sanitiser",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Peracetic acid (PAA)",
+              "Widely used in food and dairy plants. Check the label for dilution, contact time and whether a rinse is needed. Check material compatibility"
+            ],
+            [
+              "Chlorine-based",
+              "Effective and low-cost, but corrosive to some metals at higher strengths. Never mix with acid. Check the label"
+            ],
+            [
+              "Quaternary ammonium",
+              "Used on surfaces. Not usually the first choice for recirculating CIP. Check the label for the method it is made for"
+            ]
+          ]
+        },
+        "closing": [
+          "Evochem's Sanix Peraxy is a peracetic acid sanitiser. Our guide to [food contact surface sanitisers](/resources/food-contact-surface-sanitizers-guide/) compares the main families in more detail."
+        ]
+      },
+      {
+        "heading": "6. Match the chemistry to the equipment",
+        "table": {
+          "headers": [
+            "Equipment",
+            "Typical soil",
+            "What to consider"
+          ],
+          "rows": [
+            [
+              "Silos, balance tanks and tankers",
+              "Milk film, fat and protein",
+              "Alkaline wash first. Acid as scale or water hardness requires"
+            ],
+            [
+              "Pasteurisers and heat exchangers",
+              "Baked-on protein and mineral scale on heated surfaces",
+              "Stronger alkaline wash and a regular acid step"
+            ],
+            [
+              "Separators and pipelines",
+              "Fat and protein",
+              "Low-foam alkaline. Check flow and contact time"
+            ],
+            [
+              "Filling lines",
+              "Milk film",
+              "Alkaline wash, acid on a schedule, then sanitiser before production"
+            ]
+          ]
+        },
+        "closing": [
+          "Our [dairy processing page](/industries/dairy-processing/) shows how the products fit the plant. If you also clean floors, walls and equipment exteriors, see [CIP vs OPC cleaning](/resources/cip-vs-opc-cleaning/)."
+        ]
+      },
+      {
+        "heading": "7. Ten checks before you choose a CIP chemical",
+        "table": {
+          "headers": [
+            "Check",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Is it made for recirculating CIP and low-foaming?",
+              "Foam disturbs flow and wets surfaces poorly"
+            ],
+            [
+              "Does it suit your soil: milk fat, protein or scale?",
+              "Each phase targets a different soil"
+            ],
+            [
+              "Does it work in your water hardness?",
+              "Hard water causes scale. Sequestering agents help"
+            ],
+            [
+              "Is it compatible with your steel, seals and gaskets?",
+              "Wrong chemistry shortens equipment life"
+            ],
+            [
+              "Is there written dilution guidance?",
+              "Keeps results consistent and the cost in use predictable"
+            ],
+            [
+              "Can the concentration be dosed and checked accurately?",
+              "Too weak cleans poorly. Too strong wastes chemical and water"
+            ],
+            [
+              "Is a current MSDS supplied?",
+              "Needed for safe handling, storage and training"
+            ],
+            [
+              "Does one supplier cover all phases?",
+              "Easier training and records. Ask honestly what the supplier does not make"
+            ],
+            [
+              "Is the cost in use calculated, not only price per litre?",
+              "A concentrate used at a low dilution can cost less per cycle"
+            ],
+            [
+              "Will the supplier help with selection and trials?",
+              "Most problems come from wrong dilution or sequence"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "8. Which Evochem products suit which phase",
+        "table": {
+          "headers": [
+            "Phase",
+            "Products (from the live Evochem pages)"
+          ],
+          "rows": [
+            [
+              "Alkaline wash",
+              "Clastox 50 and Clastox Plus, alkaline detergents for CIP. Clastox Plus is low-foaming and heavy-duty"
+            ],
+            [
+              "Acid step",
+              "No acid CIP detergent in the Evochem range. Ask our technical team for advice on your circuit"
+            ],
+            [
+              "Sanitiser",
+              "Sanix Peraxy (peracetic acid sanitiser)"
+            ],
+            [
+              "Open plant cleaning of floors, walls and equipment exteriors",
+              "Foaming products such as Alkalox Foam and Acidox Foam. Not for recirculating CIP"
+            ]
+          ]
+        },
+        "closing": [
+          "Each product comes with dilution guidance and an MSDS. Tell us your equipment, soils and water hardness, and our technical team will recommend products, dilutions and a trial plan."
+        ],
+        "cta": {
+          "buttons": [
+            {
+              "label": "See CIP Cleaning Chemicals",
+              "url": "https://evochem.co.in/solutions/cip-cleaning-chemicals/",
+              "style": "primary"
+            },
+            {
+              "label": "Get the MSDS and Dilution Guidance",
+              "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20please%20share%20the%20MSDS%20and%20dilution%20guidance%20for%20your%20CIP%20chemicals%20(Clastox%2050%20%2F%20Clastox%20Plus%20%2F%20Sanix%20Peraxy",
+              "style": "secondary"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "9. Common mistakes in dairy CIP chemical selection",
+        "bullets": [
+          "Using a foaming product in a recirculating circuit.",
+          "Skipping the rinse between the alkaline and acid steps.",
+          "Running acid over unremoved milk soil.",
+          "Applying a sanitiser to a surface that is not clean.",
+          "Choosing on price per litre instead of cost in use.",
+          "Changing chemicals without a trial and a check on the result."
+        ],
+        "closing": [
+          "Once the chemistry is right, tune concentration, time and rinsing to cut chemical and water use. That is covered in our dairy CIP optimisation guide."
+        ]
+      },
+      {
+        "heading": "10. Related Evochem guides and pages",
+        "links": [
+          {
+            "path": "/solutions/cip-cleaning-chemicals/",
+            "label": "CIP cleaning chemicals",
+            "eyebrow": "Solution"
+          },
+          {
+            "path": "/industries/dairy-processing/",
+            "label": "Dairy processing cleaning chemicals",
+            "eyebrow": "Industry"
+          },
+          {
+            "path": "/resources/dairy-cip-optimization-guide/",
+            "label": "Dairy CIP optimisation: reduce chemical and water use",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/alkaline-vs-acidic-cleaners-food-industry/",
+            "label": "Alkaline vs acidic cleaner for food plants",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/cip-vs-opc-cleaning/",
+            "label": "CIP vs OPC cleaning",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/foaming-vs-non-foaming-alkaline-detergents/",
+            "label": "Foaming vs non-foaming alkaline detergents",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/food-contact-surface-sanitizers-guide/",
+            "label": "Food contact surface sanitiser types compared",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/food-factory-hygiene-chemicals-buyers-guide/",
+            "label": "Food factory hygiene chemicals: a buyer's guide",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/what-food-safe-cleaning-chemicals-means-for-industrial-buyers/",
+            "label": "What food-safe cleaning chemicals means for industrial buyers",
+            "eyebrow": "Guide"
+          }
+        ]
+      }
+    ],
+    "faqHeading": "Frequently asked questions about CIP chemicals for dairy",
+    "faqs": [
+      {
+        "q": "What chemicals are used for CIP in the dairy industry?",
+        "a": "Most dairy CIP programmes use an alkaline detergent to remove milk fat and protein, an acid detergent to remove milkstone and mineral scale, and a sanitiser such as peracetic acid or chlorine before production. Water rinses separate the steps. Low-foaming products are used because the solution is pumped."
+      },
+      {
+        "q": "What are the steps of CIP in a dairy plant?",
+        "a": "A common sequence is a water pre-rinse, an alkaline wash, an intermediate rinse, an acid step where scale builds up, another rinse, a sanitiser, and a final potable water rinse if the label requires it. Your plant's validated procedure sets the exact steps."
+      },
+      {
+        "q": "Why is an acid step used after the alkaline wash in dairy CIP?",
+        "a": "Heating milk leaves mineral deposits, often called milkstone, that an alkaline wash does not fully remove. An acid step dissolves them. It follows the alkaline wash because acid applied to unremoved milk soil can set protein and make it harder to clean."
+      },
+      {
+        "q": "Does dairy CIP need an acid wash in every cycle?",
+        "a": "Not always. How often depends on the soil, the water hardness and the equipment, particularly heated surfaces. Many plants run the acid step on a schedule or when scale appears. Set the frequency from your own results and your supplier's advice."
+      },
+      {
+        "q": "Why must CIP detergents be low-foaming?",
+        "a": "In CIP the solution is pumped around a closed circuit. Foam traps air, disturbs flow and wets surfaces poorly, so the wash is less effective. Foaming products belong in open plant cleaning. Always check that a product is made for recirculating CIP."
+      },
+      {
+        "q": "How do I choose CIP chemicals for a dairy plant?",
+        "a": "Start with your soil, equipment and water hardness. Then check that each product is low-foaming, compatible with stainless steel and gaskets, supplied with an MSDS and dilution guidance, and can be dosed accurately. Compare cost in use, not only the price per litre."
+      },
+      {
+        "q": "What is the difference between CIP chemical selection and CIP optimisation?",
+        "a": "Selection decides which chemicals suit each phase. Optimisation then tunes concentration, time and rinsing to cut chemical and water use. Choose the chemistry first, then optimise. Our dairy CIP optimisation guide covers the second step."
+      },
+      {
+        "q": "Does Evochem supply CIP chemicals for dairy plants?",
+        "a": "Yes. Evochem manufactures Clastox 50 and Clastox Plus alkaline CIP detergents and Sanix Peraxy peracetic acid sanitiser in Bengaluru. We have no acid CIP detergent in our range, so tell our technical team about your scale and we will advise."
+      }
+    ],
+    "ctaEnd": {
+      "buttons": [
+        {
+          "label": "Request a Quote",
+          "url": "https://evochem.co.in/contactus/",
+          "style": "primary"
+        },
+        {
+          "label": "WhatsApp Evochem",
+          "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20CIP%20chemical%20selection%20guide%20for%20dairy.%20Please%20call%20me.%20Company%3A%20___%20%20City%3A%20___%20%20Best%20time%3A%20___",
+          "style": "secondary"
+        },
+        {
+          "label": "Call +91 74838 37722",
+          "url": "tel:+917483837722",
+          "style": "secondary"
+        },
+        {
+          "label": "Call +91 96635 38037",
+          "url": "tel:+919663538037",
+          "style": "secondary"
+        },
+        {
+          "label": "Email Evochem",
+          "url": "mailto:info@ennwin.in?subject=CIP%20chemicals%20for%20our%20dairy%20plant&body=Hello%20Evochem%2C%0A%0APlease%20recommend%20CIP%20chemicals%20for%20our%20dairy%20plant.%0AEquipment%20(tanks%2C%20pasteuriser%2C%20pipelines",
+          "style": "secondary"
+        }
+      ],
+      "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+    },
+    "sourcesHeading": "Sources, checked on 16 December 2026",
+    "sources": [
+      {
+        "label": "University of Florida IFAS: Cleaning and sanitising in food processing (acid cleaners can precipitate protein; casein is a hard-to-remove milk protein)",
+        "url": "https://edis.ifas.ufl.edu/publication/FS077/pdf"
+      },
+      {
+        "label": "Bureau of Indian Standards (draft): guidelines for cleaning-in-place of dairy factory equipment",
+        "url": "https://services.bis.gov.in/tmp/15015_27052024111917_5.docx"
+      },
+      {
+        "label": "US EPA: Cleaning-in-place fact sheet for dairy and food manufacturing",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2021-01/documents/cip-fact-sheet-fin-3-11-16.pdf"
+      },
+      {
+        "label": "Clean and Hygiene Review: CIP hygiene steps in the dairy industry (pre-rinse, detergent, rinse, disinfectant, potable water rinse)",
+        "url": "https://issuu.com/cleanandhygienereview/docs/chr_pdfjuly_-_aug_11binder1/32"
+      },
+      {
+        "label": "Evochem: CIP cleaning chemicals (live page, checked 16 Dec 2026)",
+        "url": "https://evochem.co.in/solutions/cip-cleaning-chemicals/"
+      },
+      {
+        "label": "Evochem: Dairy processing (live page, checked 16 Dec 2026)",
+        "url": "https://evochem.co.in/industries/dairy-processing/"
+      }
+    ],
+    "disclaimer": "Disclaimer: This guide gives general information. Always follow the product label, the MSDS, your equipment supplier's instructions and your own validated cleaning procedure.",
+    "related": [
+      {
+        "path": "/industries/dairy-processing/",
+        "label": "Dairy processing",
+        "eyebrow": "Industry"
+      },
+      {
+        "path": "/solutions/cip-cleaning-chemicals/",
+        "label": "CIP cleaning",
+        "eyebrow": "Solution"
+      },
+      {
+        "path": "/resources/dairy-cip-optimization-guide/",
+        "label": "Dairy CIP optimisation guide",
+        "eyebrow": "Guide"
+      },
+      {
+        "path": "/resources/alkaline-vs-acidic-cleaners-food-industry/",
+        "label": "Alkaline vs acidic cleaner for food plants",
+        "eyebrow": "Guide"
+      },
+      {
+        "path": "/resources/cip-vs-opc-cleaning/",
+        "label": "CIP vs OPC cleaning",
+        "eyebrow": "Guide"
+      }
+    ]
+  },
+  {
+    "kind": "article",
+    "slug": "foaming-alkaline-detergent-burnt-baked-on-residue",
+    "name": "Foaming alkaline detergents for burnt residue",
+    "date": "2026-12-21",
+    "readTime": 7,
+    "title": "Foaming Alkaline Detergent for Burnt Food Residue | Evochem",
+    "description": "How to choose and use a foaming alkaline detergent for burnt-on grease, sugar and baked food residue: contact time, method, limits and safety.",
+    "h1": "Strong Foaming Alkaline Detergents for Burnt and Baked-On Food Residue",
+    "tagline": "Open plant cleaning",
+    "banner": "assets/image/deep-cleaning.jpg",
+    "bannerAlt": "Foaming alkaline detergent on burnt and baked-on residue in a food plant",
+    "primaryKeyword": "foaming alkaline detergent burnt residue",
+    "summary": "How to choose and use a foaming alkaline detergent on burnt and baked-on food residue: soil matching, an 8-step method and when foam alone is not enough.",
+    "opening": "Burnt-on grease, sugar and baked food residue usually need a stronger foaming alkaline detergent and a longer contact time than daily cleaning. The foam holds the chemical on the surface while the alkali breaks the soil down. Match the product to the soil, then give it time before you scrub.",
+    "quickFacts": [
+      {
+        "label": "Question",
+        "value": "Which detergent removes burnt-on and baked-on food residue?"
+      },
+      {
+        "label": "Usual choice",
+        "value": "A strong foaming alkaline detergent, used at the label dilution."
+      },
+      {
+        "label": "Why foam",
+        "value": "It clings to the surface, so the alkali has time to work."
+      },
+      {
+        "label": "Key variable",
+        "value": "Contact time. Heavy deposits may need a second application or a soak."
+      },
+      {
+        "label": "Limits",
+        "value": "Test first on aluminium, zinc, galvanised and coated surfaces. Never mix with acid or chlorine."
+      },
+      {
+        "label": "Provider",
+        "value": "Evochem, a brand of Ennwin Industries. Manufacturer in Anekal, Bengaluru. Phone +91 74838 37722. Email info@ennwin.in."
+      }
+    ],
+    "ctaTop": {
+      "buttons": [
+        {
+          "label": "Get a Product Recommendation for Baked-On Residue",
+          "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20guide%20on%20foaming%20alkaline%20detergents%20for%20burnt%20and%20baked-on%20residue.%20Please%20recommend%20a%20product%20and%20dilution.%20Soil%3A%20___%20%20Surface%20or%20equipment%3A%20___%20%20City%3A%20___",
+          "style": "primary"
+        },
+        {
+          "label": "Call our technical team: +91 74838 37722",
+          "url": "tel:+917483837722",
+          "style": "secondary"
+        },
+        {
+          "label": "Email: info@ennwin.in",
+          "url": "mailto:info@ennwin.in?subject=Foaming%20alkaline%20detergent%20for%20baked-on%20residue&body=Hello%20Evochem%2C%0A%0APlease%20recommend%20a%20foaming%20alkaline%20detergent%20for%20burnt%20or%20baked-on%20residue.%0ASoil%20(sugar%2C%20fat%2C%20protein",
+          "style": "secondary"
+        }
+      ],
+      "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+    },
+    "intro": [
+      "This guide is for plant, sanitation and QA teams who clean trays, equipment and surfaces with baked-on or burnt residue. It explains how to choose and use a foaming alkaline detergent. For the full range, see our [open plant cleaning chemicals](/solutions/open-plant-cleaning-chemicals/)."
+    ],
+    "sections": [
+      {
+        "heading": "1. Why burnt and baked-on residue is hard to clean",
+        "paragraphs": [
+          "Heat changes food soil. Sugar caramelises, fat polymerises into a sticky film and protein sets onto the surface. The soil then bonds to the metal and builds up over repeated cycles. A detergent that copes with fresh daily soil may not shift it in a single pass.",
+          "Improper detergent use can also make soil harder to remove. For example, acid cleaners can set protein, while alkaline cleaners dissolve food wastes and acid soils (University of Florida IFAS, see the sources). So the first step is to know what the soil is."
+        ]
+      },
+      {
+        "heading": "2. How a foaming alkaline detergent works",
+        "bullets": [
+          "Alkalinity breaks fat down into soluble soap and breaks down protein, which is why alkaline products are the workhorse for food soils.",
+          "Surfactants wet the soil so the chemical can reach it.",
+          "Foam holds the solution on vertical and awkward surfaces, so it stays in contact with the soil instead of running off.",
+          "Chelating agents, where the product has them, help in hard water."
+        ],
+        "closing": [
+          "The difference between foaming and low-foaming products, and where each belongs, is in [foaming vs non-foaming alkaline detergents](/resources/foaming-vs-non-foaming-alkaline-detergents/)."
+        ]
+      },
+      {
+        "heading": "3. Match the product to the soil",
+        "table": {
+          "headers": [
+            "Soil",
+            "What helps",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Burnt-on sugar or caramel",
+              "Stronger alkaline action and contact time",
+              "Warm water helps where the surface allows. Sugar is water-soluble before it burns"
+            ],
+            [
+              "Baked-on fat and grease",
+              "Alkaline foam at the label dilution",
+              "Alkali breaks fat into soluble soap"
+            ],
+            [
+              "Burnt-on protein (milk, egg, meat)",
+              "Alkaline foam, then light mechanical action",
+              "Do not start with acid. It can set protein"
+            ],
+            [
+              "Mixed baked-on soil with a white scale film",
+              "Alkaline foam first. Acid step afterwards if scale remains",
+              "Rinse well between the two. Never mix"
+            ],
+            [
+              "Heavily carbonised deposits",
+              "Repeat the application or soak the part",
+              "Foam alone may not be enough. See Section 5"
+            ]
+          ]
+        },
+        "closing": [
+          "For the choice between the two chemistries, read [alkaline vs acidic cleaners for food plants](/resources/alkaline-vs-acidic-cleaners-food-industry/)."
+        ]
+      },
+      {
+        "heading": "4. A method you can write into a procedure",
+        "steps": [
+          "Remove loose residue by dry scraping or brushing. Do not use tools that scratch the surface.",
+          "Pre-rinse with water to remove loose soil. Use warm water only if the surface and the label allow it.",
+          "Apply the foaming alkaline detergent at the dilution on the label. Cover the whole soiled area.",
+          "Leave it for the label contact time. Keep the foam wet. Do not let it dry on the surface.",
+          "Use light mechanical action with a non-scratching brush or pad on the softened soil.",
+          "Rinse thoroughly with potable water until all detergent and loosened soil are gone.",
+          "Inspect the surface. If residue remains, repeat steps 3 to 6 or use a soak (Section 5).",
+          "Sanitise the clean surface at the label dilution and contact time if it touches food, then record the cleaning."
+        ],
+        "cta": {
+          "buttons": [
+            {
+              "label": "Get a Product Recommendation for Baked-On Residue",
+              "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20guide%20on%20foaming%20alkaline%20detergents%20for%20burnt%20and%20baked-on%20residue.%20Please%20recommend%20a%20product%20and%20dilution.%20Soil%3A%20___%20%20Surface%20or%20equipment%3A%20___%20%20City%3A%20___",
+              "style": "primary"
+            },
+            {
+              "label": "Request a Quote",
+              "url": "https://evochem.co.in/contactus/",
+              "style": "secondary"
+            }
+          ],
+          "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+        }
+      },
+      {
+        "heading": "5. When foam alone is not enough",
+        "bullets": [
+          "Repeat the application. Two shorter applications can work better than one very long one, because the foam stays fresh and wet.",
+          "Soak removable parts, trays and tools in a clean-out-of-place (COP) tank at the label dilution. Our open plant cleaning page explains COP.",
+          "Add mechanical action: a non-scratching pad or brush, or a low-pressure rinse.",
+          "Check the basics: the dilution is measured, the water is the temperature the label expects, and the contact time is really being given.",
+          "Ask the equipment maker if a surface or coating is heat-damaged or fragile."
+        ],
+        "closing": [
+          "The difference between CIP, OPC and COP is in [CIP vs OPC cleaning](/resources/cip-vs-opc-cleaning/). A buyer's view of OPC is in [Open plant cleaning (OPC) systems: a buyer's guide](/resources/open-plant-cleaning-opc-buyers-guide/)."
+        ]
+      },
+      {
+        "heading": "6. Safety and surface compatibility",
+        "bullets": [
+          "Strong alkaline products can burn skin and eyes. Read the MSDS. Wear the gloves, eye protection and clothing it specifies.",
+          "Strong alkalis can dull, darken or etch aluminium, zinc, galvanised metal and some painted or coated surfaces. Test a small hidden area first.",
+          "Never mix an alkaline detergent with an acid or a chlorine product. Rinse between steps.",
+          "Dilute with measured doses. Label every secondary container.",
+          "Do not use a foaming product in a recirculating CIP circuit. Foam disturbs flow. Use a low-foaming CIP detergent."
+        ],
+        "closing": [
+          "For recirculating circuits, see [CIP cleaning chemicals](/solutions/cip-cleaning-chemicals/)."
+        ]
+      },
+      {
+        "heading": "7. Which Evochem products suit baked-on residue",
+        "table": {
+          "headers": [
+            "Product",
+            "What the live Evochem pages say",
+            "Typical use"
+          ],
+          "rows": [
+            [
+              "Alkalox Foam",
+              "High-foaming alkaline detergent for food industry soils. Dilution 2% to 5% depending on soil (OPC page)",
+              "Fat, oil, protein and general food soils on open surfaces and equipment"
+            ],
+            [
+              "Clastox Foam",
+              "High-foaming alkaline detergent with wetting, chelating and degreasing properties. Dilution 2% to 5% depending on soil (OPC page)",
+              "Dairy, meat and preserved-food soils"
+            ],
+            [
+              "Chlorox Foam",
+              "Chlorinated alkaline cleaner for daily cleaning. Cleans and sanitises",
+              "Daily cleaning of lighter soils. Not a substitute for a stronger alkaline foam on heavy burnt deposits"
+            ]
+          ]
+        },
+        "closing": [
+          "Each product comes with dilution guidance and an MSDS. These products are made for food industry soils. Whether one removes a particular burnt deposit depends on the soil, the surface and the method, so tell our technical team what you are cleaning, and we will recommend a product, a dilution and a method. We cannot promise a result without knowing the soil."
+        ],
+        "cta": {
+          "buttons": [
+            {
+              "label": "See Open Plant Cleaning Chemicals",
+              "url": "https://evochem.co.in/solutions/open-plant-cleaning-chemicals/",
+              "style": "primary"
+            },
+            {
+              "label": "Get the MSDS and Dilution Guidance",
+              "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20please%20share%20the%20MSDS%20and%20dilution%20guidance%20for%20Alkalox%20Foam%20and%20Clastox%20Foam.%20Plant%20type%3A%20___%20%20City%3A%20___",
+              "style": "secondary"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "8. Common mistakes with burnt-on residue",
+        "bullets": [
+          "Using a daily-strength cleaner on a heavy deposit and giving it a short contact time.",
+          "Letting the foam dry on the surface.",
+          "Going above the label dilution instead of repeating the application.",
+          "Scraping with tools that scratch, which makes the next layer bond harder.",
+          "Starting with acid on burnt protein.",
+          "Using a foaming product in a CIP circuit.",
+          "Skipping the test patch on aluminium or coated surfaces."
+        ]
+      },
+      {
+        "heading": "9. Related Evochem guides and pages",
+        "links": [
+          {
+            "path": "/solutions/open-plant-cleaning-chemicals/",
+            "label": "Open plant cleaning chemicals",
+            "eyebrow": "Solution"
+          },
+          {
+            "path": "/resources/foaming-vs-non-foaming-alkaline-detergents/",
+            "label": "Foaming vs non-foaming alkaline detergents",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/alkaline-vs-acidic-cleaners-food-industry/",
+            "label": "Alkaline vs acidic cleaner for food plants",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/open-plant-cleaning-opc-buyers-guide/",
+            "label": "Open plant cleaning (OPC): a buyer's guide",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/cip-vs-opc-cleaning/",
+            "label": "CIP vs OPC cleaning",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/products/food-processing-hygiene-chemicals/",
+            "label": "Food industry cleaning and sanitation chemicals (product range)",
+            "eyebrow": "Products"
+          },
+          {
+            "path": "/resources/food-contact-surface-sanitizers-guide/",
+            "label": "Food contact surface sanitiser types compared",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/food-factory-hygiene-chemicals-buyers-guide/",
+            "label": "Food factory hygiene chemicals: a buyer's guide",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/industries/food-processing/",
+            "label": "Food processing cleaning chemicals",
+            "eyebrow": "Industry"
+          }
+        ]
+      }
+    ],
+    "faqHeading": "Frequently asked questions about foaming alkaline detergents for burnt residue",
+    "faqs": [
+      {
+        "q": "What is the best detergent for burnt-on food residue in a food plant?",
+        "a": "No single product suits every soil. For burnt-on fat, sugar and protein, a strong foaming alkaline detergent is the usual choice, because the alkali breaks the soil down and the foam holds it on the surface. Match the product to the soil and the surface."
+      },
+      {
+        "q": "Why use a foaming alkaline detergent for baked-on residue?",
+        "a": "Alkali breaks down fat and protein, and the foam keeps the detergent on vertical and awkward surfaces long enough to work. A thin liquid runs off before it has time to soften burnt deposits. Contact time is the main benefit of foam."
+      },
+      {
+        "q": "How long should a foaming detergent stay on burnt residue?",
+        "a": "Follow the contact time on the product label, and do not let the foam dry on the surface. Heavy burnt deposits may need a second application or a soak instead of a longer single contact. Rinse and inspect before deciding."
+      },
+      {
+        "q": "Can I use a stronger dilution to remove burnt deposits faster?",
+        "a": "Stay within the dilution range on the label. A stronger mix is harder on skin and surfaces and does not always clean better. For stubborn residue, repeat the application, extend the contact time within the label, or soak the part."
+      },
+      {
+        "q": "Is a strong alkaline foam safe on aluminium?",
+        "a": "Not always. Strong alkalis can dull, darken or etch aluminium, zinc, galvanised and some painted or coated surfaces. Check the label and the equipment maker's advice, and test a small hidden area first."
+      },
+      {
+        "q": "Do I need an acid cleaner after an alkaline foam on burnt residue?",
+        "a": "Only if mineral scale is also present. Burnt fat, sugar and protein are organic soils that alkaline products remove. If the surface still shows a white scale film after rinsing, an acid step may be needed. Never mix the two."
+      },
+      {
+        "q": "Can a foaming alkaline detergent be used in CIP?",
+        "a": "Generally no. Clean-in-place circuits recirculate the solution, and foam disturbs the flow. They use low-foaming alkaline detergents. Foaming products are for open plant cleaning of surfaces, trays and equipment exteriors. Check each label for the method it is made for."
+      },
+      {
+        "q": "Does Evochem supply foaming alkaline detergents for food plants?",
+        "a": "Yes. Evochem manufactures Alkalox Foam and Clastox Foam, high-foaming alkaline detergents for food industry soils, in Bengaluru, with pan-India supply. Share your soil, surface and current method, and our technical team will recommend a product and dilution."
+      }
+    ],
+    "ctaEnd": {
+      "buttons": [
+        {
+          "label": "Request a Quote",
+          "url": "https://evochem.co.in/contactus/",
+          "style": "primary"
+        },
+        {
+          "label": "WhatsApp Evochem",
+          "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20guide%20on%20baked-on%20residue%20cleaning.%20Please%20call%20me.%20Company%3A%20___%20%20City%3A%20___%20%20Best%20time%3A%20___",
+          "style": "secondary"
+        },
+        {
+          "label": "Call +91 74838 37722",
+          "url": "tel:+917483837722",
+          "style": "secondary"
+        },
+        {
+          "label": "Call +91 96635 38037",
+          "url": "tel:+919663538037",
+          "style": "secondary"
+        },
+        {
+          "label": "Email Evochem",
+          "url": "mailto:info@ennwin.in?subject=Foaming%20alkaline%20detergent%20for%20baked-on%20residue&body=Hello%20Evochem%2C%0A%0APlease%20recommend%20a%20foaming%20alkaline%20detergent%20for%20burnt%20or%20baked-on%20residue.%0ASoil%20(sugar%2C%20fat%2C%20protein",
+          "style": "secondary"
+        }
+      ],
+      "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+    },
+    "sourcesHeading": "Sources, checked on 16 December 2026",
+    "sources": [
+      {
+        "label": "University of Florida IFAS: Cleaning and sanitising in food processing (alkaline cleaners dissolve acid soils and food wastes; improper detergent use can set soils)",
+        "url": "https://edis.ifas.ufl.edu/publication/FS077/pdf"
+      },
+      {
+        "label": "Evochem: Open plant cleaning chemicals (live page, checked 16 Dec 2026)",
+        "url": "https://evochem.co.in/solutions/open-plant-cleaning-chemicals/"
+      },
+      {
+        "label": "Evochem: Alkaline vs acidic cleaner for food plants (live guide, checked 16 Dec 2026)",
+        "url": "https://evochem.co.in/resources/alkaline-vs-acidic-cleaners-food-industry/"
+      },
+      {
+        "label": "Evochem: Foaming vs non-foaming alkaline detergents (live guide, checked 16 Dec 2026)",
+        "url": "https://evochem.co.in/resources/foaming-vs-non-foaming-alkaline-detergents/"
+      },
+      {
+        "label": "Evochem: Food processing hygiene chemicals (live page, checked 16 Dec 2026)",
+        "url": "https://evochem.co.in/products/food-processing-hygiene-chemicals/"
+      }
+    ],
+    "disclaimer": "Disclaimer: This guide gives general information. Always follow the product label, the MSDS, the equipment maker's instructions and your own validated cleaning procedure.",
+    "related": [
+      {
+        "path": "/solutions/open-plant-cleaning-chemicals/",
+        "label": "Open plant cleaning",
+        "eyebrow": "Solution"
+      },
+      {
+        "path": "/products/food-processing-hygiene-chemicals/",
+        "label": "Food processing hygiene chemicals",
+        "eyebrow": "Products"
+      },
+      {
+        "path": "/resources/foaming-vs-non-foaming-alkaline-detergents/",
+        "label": "Foaming vs non-foaming alkaline detergents",
+        "eyebrow": "Guide"
+      },
+      {
+        "path": "/resources/alkaline-vs-acidic-cleaners-food-industry/",
+        "label": "Alkaline vs acidic cleaner for food plants",
+        "eyebrow": "Guide"
+      },
+      {
+        "path": "/resources/open-plant-cleaning-opc-buyers-guide/",
+        "label": "Open plant cleaning (OPC): a buyer's guide",
+        "eyebrow": "Guide"
+      }
+    ]
   }
 ];

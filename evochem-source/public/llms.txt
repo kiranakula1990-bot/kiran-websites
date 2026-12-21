@@ -92,8 +92,8 @@ Each product has a short URL and a URL inside its category; both show the same p
 
 ## Industries
 
-- [Food and beverage processing](https://evochem.co.in/industries/food-processing/): Food processing cleaning chemicals made in India: foam cleaners, CIP detergents and food-industry sanitisers for dairy, meat, poultry and beverage plants.
-- [Dairy processing](https://evochem.co.in/industries/dairy-processing/): CIP and hygiene chemicals for dairy processing plants â€” milk residue removal, compliance documentation. Evochem. Request a sample.
+- [Food and beverage processing](https://evochem.co.in/industries/food-processing/): Food processing cleaning chemicals made in India: foam cleaners, CIP detergents and sanitisers for dairy, meat, poultry and beverage plants. Bulk supply.
+- [Dairy processing](https://evochem.co.in/industries/dairy-processing/): CIP detergents and sanitisers for dairy processing plants in India: pasteurisers, tanks and milk lines. MSDS and dilution guidance, bulk supply across India.
 - [Poultry and meat processing](https://evochem.co.in/industries/poultry-meat-processing/): Poultry processing cleaning chemicals for meat plants: foam cleaners for fat and blood, chlorinated alkaline daily cleaning, sanitisers, drains and handwash.
 - [Hospitality and commercial kitchens](https://evochem.co.in/industries/hospitality/): Hotel cleaning chemicals supplier for housekeeping, kitchens and laundry: room and washroom cleaners, dishwash, degreasers, linen care and guest handwash.
 - [Healthcare facilities](https://evochem.co.in/industries/healthcare/): Cleaning and hygiene chemicals for hospitals and healthcare facilities, with MSDS documentation and dilution guidance available. Contact Evochem to request a sample.
@@ -135,4 +135,6 @@ Each product has a short URL and a URL inside its category; both show the same p
 - [Open Plant Cleaning (OPC) Buyer's Guide](https://evochem.co.in/resources/open-plant-cleaning-opc-buyers-guide/): What open plant cleaning (OPC) is, how to choose chemicals and application method, and how to audit your programme. Evochem. Talk to our team.
 - [Food-safe cleaning chemicals](https://evochem.co.in/resources/what-food-safe-cleaning-chemicals-means-for-industrial-buyers/): "Food-safe" means one thing on a kitchen spray and another in a food plant. What to check: MSDS, NSF registration, FSSAI hygiene rules, dilution and rinse.
 - [Food factory hygiene chemicals](https://evochem.co.in/resources/food-factory-hygiene-chemicals-buyers-guide/): What a food factory needs for cleaning and sanitising, matched to each soil and area, and what to check before you buy. A guide for plant and QA managers.
+- [CIP chemical selection for dairy](https://evochem.co.in/resources/cip-chemical-selection-dairy-processing/): How to choose CIP chemicals for a dairy plant, phase by phase: the alkaline wash, the acid step, the sanitiser and the rinses, with a selection checklist.
+- [Foaming alkaline detergents for burnt residue](https://evochem.co.in/resources/foaming-alkaline-detergent-burnt-baked-on-residue/): How to choose and use a foaming alkaline detergent for burnt-on grease, sugar and baked food residue: contact time, method, limits and safety.
 - [Best Industrial Sanitizers for Hospitals & Food Plants: What to Look For](https://evochem.co.in/resources/best-industrial-sanitizers-hospitals-food-plants/): How to evaluate an industrial sanitizer for hospital or food-plant use: kill claims, surface compatibility and contact time. Evochem. Talk to our team.
