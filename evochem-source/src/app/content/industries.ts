@@ -117,6 +117,7 @@ export const INDUSTRIES: ContentPage[] = [
       { path: '/solutions/cip-cleaning-chemicals/', label: 'CIP cleaning chemicals for dairy, beverage and food plants', eyebrow: 'Solution' },
       { path: '/industries/dairy-processing/', label: 'Dairy cleaning chemicals and CIP', eyebrow: 'Industry' },
       { path: '/industries/poultry-meat-processing/', label: 'Poultry and meat processing hygiene', eyebrow: 'Industry' },
+      { path: '/resources/meat-poultry-processing-cleaning-chemicals-guide/', label: 'Meat and poultry processing plant cleaning chemicals', eyebrow: 'Buyer guide' },
       { path: '/resources/open-plant-cleaning-opc-buyers-guide/', label: 'Open plant cleaning (OPC): a buyer’s guide', eyebrow: 'Buyer guide' },
     ],
   },
@@ -302,6 +303,7 @@ export const INDUSTRIES: ContentPage[] = [
       { q: 'How do we stop drains from blocking with fat?', a: 'Remove solids before washing down, and use a drain maintainer such as Blaze Drain regularly to break down grease and fat sludge.' },
     ],
     related: [
+      { path: '/resources/meat-poultry-processing-cleaning-chemicals-guide/', label: 'Meat and poultry processing plant cleaning chemicals', eyebrow: 'Buyer guide' },
       { path: '/case-studies/poultry-plant-hygiene-programme/', label: 'Poultry plant hygiene programme', eyebrow: 'Case study' },
       { path: '/solutions/open-plant-cleaning-chemicals/', label: 'Open-plant foam cleaning chemicals', eyebrow: 'Solution' },
       { path: '/resources/open-plant-cleaning-opc-buyers-guide/', label: 'Open plant cleaning: a buyer’s guide', eyebrow: 'Buyer guide' },
