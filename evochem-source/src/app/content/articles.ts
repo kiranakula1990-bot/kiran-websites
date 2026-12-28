@@ -1,7 +1,7 @@
 import { ContentPage } from './content-model';
 
 // Resource articles. Product facts and dilutions come from public/assets/data/evochem-data.json.
-// Rules: no certification claims, no kill claims or contact times, no invented figures, cleaning Ã¢â€°Â  sanitising.
+// Rules: no certification claims, no kill claims or contact times, no invented figures, cleaning ≠ sanitising.
 
 export const ARTICLES: ContentPage[] = [
   {
@@ -172,7 +172,7 @@ export const ARTICLES: ContentPage[] = [
     disclaimer: 'Disclaimer: This article is general information. Always follow the product label, the MSDS and your plant\'s own validated cleaning and food safety procedures. Changes to a validated cleaning cycle should go through your plant\'s change control. What suits your plant depends on your equipment, soils, water and regulator. Evochem is a brand of Ennwin Industries Private Limited.',
     note: 'By the Evochem technical team. Reviewed 18 November 2026. Review this article every six months. Product selection and dilution must follow the current product label, equipment requirements and your plant\'s validated cleaning procedure.'
   },
-  // 1 ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬
+  // 1 ─────────────────────────────────────────────────────────────────────────
   {
     kind: 'article',
     slug: 'cip-vs-opc-cleaning',
@@ -212,7 +212,7 @@ export const ARTICLES: ContentPage[] = [
       {
         heading: 'What open plant cleaning (OPC) means',
         paragraphs: [
-          'OPC covers every surface that can be reached by hand or by a hose: conveyor belts, cutting tables, hoppers, floors, walls and the exterior of machines. Here the challenge is contact time on vertical and complex surfaces, so foam is useful rather than harmful. A foaming detergent applied with a foam lance or foam unit clings to surfaces, shows the operator where product has been applied and keeps the chemistry working on the soil.',
+          '[Open plant cleaning](/resources/open-plant-cleaning-opc-buyers-guide/) (OPC) covers every surface that can be reached by hand or by a hose: conveyor belts, cutting tables, hoppers, floors, walls and the exterior of machines. Here the challenge is contact time on vertical and complex surfaces, so foam is useful rather than harmful. A foaming detergent applied with a foam lance or foam unit clings to surfaces, shows the operator where product has been applied and keeps the chemistry working on the soil.',
         ],
         steps: [
           'Dry clean: remove product scraps and debris by hand or with scrapers.',
@@ -234,7 +234,7 @@ export const ARTICLES: ContentPage[] = [
         heading: 'Chemistry choices for each method',
         bullets: [
           'CIP: low-foam alkaline detergents for organic soil; an acid step for mineral scale. Evochem does not list a dedicated acid CIP detergent, so ask our technical team for the right option for your circuit.',
-          'OPC: high-foaming alkaline detergents for fat and protein, high-foaming acidic detergents for scale and inorganic soil, and chlorinated alkaline foam where the plantÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s hygiene plan calls for it.',
+          'OPC: high-foaming alkaline detergents for fat and protein, high-foaming acidic detergents for scale and inorganic soil, and chlorinated alkaline foam where the plant’s hygiene plan calls for it.',
           'Neutral foam detergent for general areas and for surfaces where a strong alkali is not wanted.',
           'Sanitisers such as peracetic acid or quat, applied only to surfaces that have already been cleaned and rinsed.',
           'Always check that a product is compatible with the materials in your equipment, including soft metals, gaskets and coatings, and read the label before first use.',
@@ -271,10 +271,11 @@ export const ARTICLES: ContentPage[] = [
       { path: '/solutions/open-plant-cleaning-chemicals/', label: 'Open plant cleaning chemicals', eyebrow: 'Solution' },
       { path: '/industries/dairy-processing/', label: 'Dairy processing hygiene', eyebrow: 'Industry' },
       { path: '/resources/foaming-vs-non-foaming-alkaline-detergents/', label: 'Foaming vs low-foaming alkaline detergents', eyebrow: 'Related guide' },
+      { path: '/resources/open-plant-cleaning-opc-buyers-guide/', label: 'Open plant cleaning: a buyer’s guide', eyebrow: 'Buyer guide' },
     ],
   },
 
-  // 2 ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬
+  // 2 ─────────────────────────────────────────────────────────────────────────
   {
     kind: 'article',
     slug: 'alkaline-vs-acidic-cleaners-food-industry',
@@ -290,7 +291,7 @@ export const ARTICLES: ContentPage[] = [
     date: '2026-10-15',
     readTime: 6,
     intro: [
-      'Most cleaning problems in food plants come from a mismatch between the soil and the chemistry. A detergent that removes fat easily may do almost nothing to mineral scale, and an acid that dissolves scale will leave a greasy film behind. The first question is never ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œwhich product is strongestÃƒÂ¢Ã¢â€šÂ¬Ã‚Â but ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œwhat is the soil made ofÃƒÂ¢Ã¢â€šÂ¬Ã‚Â.',
+      'Most cleaning problems in food plants come from a mismatch between the soil and the chemistry. A detergent that removes fat easily may do almost nothing to mineral scale, and an acid that dissolves scale will leave a greasy film behind. The first question is never “which product is strongest” but “what is the soil made of”.',
       'Food soils fall into two broad families. Organic soils such as fats, oils, proteins and sugars respond to alkaline chemistry. Inorganic soils such as hard-water scale, milkstone and mineral deposits respond to acid chemistry. Chlorinated, neutral, foaming and low-foam products are variations that suit particular surfaces, methods and plant schedules.',
       'This guide maps common soils to chemistry, explains where foaming and low-foam products fit, and sets out how to rotate acid and alkaline cleaning safely. It is written for plant managers, QA teams and hygiene supervisors who choose products or set cleaning schedules.',
     ],
@@ -366,7 +367,7 @@ export const ARTICLES: ContentPage[] = [
     ],
   },
 
-  // 3 ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬
+  // 3 ─────────────────────────────────────────────────────────────────────────
   {
     kind: 'article',
     slug: 'commercial-dishwasher-detergent-rinse-aid-guide',
@@ -397,7 +398,7 @@ export const ARTICLES: ContentPage[] = [
       {
         heading: 'What the rinse aid does',
         paragraphs: [
-          'After the wash, the final rinse removes detergent and loosened soil. Without a rinse aid, water forms droplets that dry into spots, particularly in hard water. A rinse aid lowers surface tension so the water sheets off and the ware dries faster. Blaze Rinse is designed to be used with Blaze Auto; it also helps neutralise mineral deposits and remove residue. Its label dilution is 0.2 to 0.5 ml in 1 litre of water at a temperature of 80 to 90 Ãƒâ€šÃ‚Â°C.',
+          'After the wash, the final rinse removes detergent and loosened soil. Without a rinse aid, water forms droplets that dry into spots, particularly in hard water. A rinse aid lowers surface tension so the water sheets off and the ware dries faster. Blaze Rinse is designed to be used with Blaze Auto; it also helps neutralise mineral deposits and remove residue. Its label dilution is 0.2 to 0.5 ml in 1 litre of water at a temperature of 80 to 90 °C.',
         ],
         products: ['dishwasher-rinse-aid-blaze-rinse'],
       },
@@ -406,7 +407,7 @@ export const ARTICLES: ContentPage[] = [
         bullets: [
           'Hard water uses up detergent and leaves scale on ware and inside the machine. Check your water hardness and adjust dosing within the label range.',
           'Scale on heating elements and spray arms reduces wash performance; descale the machine on a schedule your technical adviser recommends.',
-          'Keep wash and rinse temperatures at the machine manufacturerÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s settings. A rinse that is too cool leaves ware wet and spotted.',
+          'Keep wash and rinse temperatures at the machine manufacturer’s settings. A rinse that is too cool leaves ware wet and spotted.',
           'Pre-scrape plates so the wash tank is not overloaded with food soil, and change the tank water as the machine manual specifies.',
         ],
       },
@@ -456,7 +457,7 @@ export const ARTICLES: ContentPage[] = [
     ],
   },
 
-  // 4 ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬
+  // 4 ─────────────────────────────────────────────────────────────────────────
   {
     kind: 'article',
     slug: 'low-foam-floor-cleaner-scrubber-dryer',
@@ -533,7 +534,7 @@ export const ARTICLES: ContentPage[] = [
       { q: 'Can I use my mopping detergent in a scrubber-dryer?', a: 'Only if it is low-foaming and suitable for machine use. High-foam detergents fill the recovery tank with foam and can damage the vacuum motor.' },
       { q: 'Which Evochem floor cleaner is low-foam?', a: 'Novel OGR is a low-foam oil and grease remover. EVO 7 is a neutral floor cleaner suitable for manual and machine cleaning.' },
       { q: 'Why is my floor sticky after machine cleaning?', a: 'Usually the solution is too strong and leaves residue. Measure the chemical for each fill within the label dilution.' },
-      { q: 'Should I use hot water in the solution tank?', a: 'Follow the machine manufacturerÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s guidance. Many machines are designed for cold or warm water only.' },
+      { q: 'Should I use hot water in the solution tank?', a: 'Follow the machine manufacturer’s guidance. Many machines are designed for cold or warm water only.' },
       { q: 'What should I do if the recovery tank is full of foam?', a: 'Stop the machine, empty and rinse the recovery tank, and check the float and filter for moisture. Then check the product and the dilution before restarting.' },
       { q: 'Can one product work across all floors?', a: 'A neutral cleaner suits most daily maintenance, but greasy production and kitchen floors need a degreasing product. Our technical team can help match products to areas.' },
     ],
@@ -547,7 +548,7 @@ export const ARTICLES: ContentPage[] = [
     ],
   },
 
-  // 5 ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬
+  // 5 ─────────────────────────────────────────────────────────────────────────
   {
     kind: 'article',
     slug: 'reduce-housekeeping-chemical-consumption',
@@ -578,7 +579,7 @@ export const ARTICLES: ContentPage[] = [
       {
         heading: 'Measure every dilution',
         paragraphs: [
-          'Free pouring, ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œa splash in the bucketÃƒÂ¢Ã¢â€šÂ¬Ã‚Â, is the main cause of waste. It also tends to over-strength solutions, which leave residue on floors and glass and then need extra rinsing. Cleaning chemical dilution control simply means the same measured quantity goes into the same volume of water every time.',
+          'Free pouring, “a splash in the bucket”, is the main cause of waste. It also tends to over-strength solutions, which leave residue on floors and glass and then need extra rinsing. Cleaning chemical dilution control simply means the same measured quantity goes into the same volume of water every time.',
         ],
         steps: [
           'Fix the bucket, trigger bottle and machine tank sizes used in each area.',
@@ -641,7 +642,7 @@ export const ARTICLES: ContentPage[] = [
     ],
   },
 
-  // 6 ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬
+  // 6 ─────────────────────────────────────────────────────────────────────────
   {
     kind: 'article',
     slug: 'commercial-laundry-wash-process',
@@ -666,7 +667,7 @@ export const ARTICLES: ContentPage[] = [
         heading: 'The wash sequence',
         steps: [
           'Sort linen by colour, fabric and soil level; keep whites separate from coloureds.',
-          'Weigh the load and load to the machineÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s rated dry capacity.',
+          'Weigh the load and load to the machine’s rated dry capacity.',
           'Pre-wash to loosen and emulsify oils and heavy soil, then drain.',
           'Main wash with detergent, and builder for heavy or greasy soil.',
           'Chlorine destaining for white cotton linen only, where stains remain.',
@@ -728,7 +729,7 @@ export const ARTICLES: ContentPage[] = [
     ],
   },
 
-  // 7 ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬
+  // 7 ─────────────────────────────────────────────────────────────────────────
   {
     kind: 'article',
     slug: 'food-contact-surface-sanitizers-guide',
@@ -805,7 +806,7 @@ export const ARTICLES: ContentPage[] = [
       { q: 'Do I need to rinse after sanitising?', a: 'It depends on the product. Check the label: some sanitisers need a potable water rinse on food-contact surfaces and some, such as Sanixol, are described as not requiring one.' },
       { q: 'Which sanitiser is best for CIP?', a: 'Non-foaming sanitisers such as peracetic acid are commonly used in CIP. Ask our technical team to confirm the right product and dilution for your system.' },
       { q: 'How often should chlorine solution be replaced?', a: 'Make it fresh for each shift or task and replace it whenever it looks dirty, because chlorine loses activity in the presence of soil.' },
-      { q: 'Is it safe to store all sanitisers together?', a: 'No. Keep chlorine and peracetic acid products apart, keep alcohol away from heat and oxidisers, and follow each productÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s MSDS.' },
+      { q: 'Is it safe to store all sanitisers together?', a: 'No. Keep chlorine and peracetic acid products apart, keep alcohol away from heat and oxidisers, and follow each product’s MSDS.' },
     ],
     related: [
       { path: '/solutions/sanitization-chemicals/', label: 'Sanitisation chemicals', eyebrow: 'Solution' },
@@ -929,11 +930,11 @@ export const ARTICLES: ContentPage[] = [
         table: {
           headers: ['Product', 'Type and typical application', 'Label dilution'],
           rows: [
-            ['Alkalox Foam', 'High-foaming alkaline detergent for open plant cleaning', '2%Ã¢â‚¬â€œ5%'],
-            ['Clastox Foam', 'High-foaming alkaline detergent for open plant cleaning', '2%Ã¢â‚¬â€œ5%'],
-            ['Chlorox Foam', 'Chlorinated alkaline foam cleaner for open plant cleaning', '1%Ã¢â‚¬â€œ5%'],
-            ['Clastox Plus', 'Low-foaming heavy-duty alkaline detergent for CIP and soak tanks', '0.5%Ã¢â‚¬â€œ5%'],
-            ['Clastox 50', 'High-performance alkaline detergent for CIP and soak tanks', '0.5%Ã¢â‚¬â€œ5%']
+            ['Alkalox Foam', 'High-foaming alkaline detergent for open plant cleaning', '2%–5%'],
+            ['Clastox Foam', 'High-foaming alkaline detergent for open plant cleaning', '2%–5%'],
+            ['Chlorox Foam', 'Chlorinated alkaline foam cleaner for open plant cleaning', '1%–5%'],
+            ['Clastox Plus', 'Low-foaming heavy-duty alkaline detergent for CIP and soak tanks', '0.5%–5%'],
+            ['Clastox 50', 'High-performance alkaline detergent for CIP and soak tanks', '0.5%–5%']
           ]
         },
         products: [
@@ -946,7 +947,7 @@ export const ARTICLES: ContentPage[] = [
       }
     ],
     faqs: [
-      { q: 'Do foaming and low-foaming detergents need different contact times?', a: 'Contact time depends on the soil, the temperature, the concentration and the product, not on foam alone. The difference is how the contact is achieved. Foam clings to open surfaces and stays wet, so it can hold the product on the soil. In a CIP circuit, contact comes from flow, temperature and time. Follow the label and your plantÃ¢â‚¬â„¢s validated cleaning cycle.' },
+      { q: 'Do foaming and low-foaming detergents need different contact times?', a: 'Contact time depends on the soil, the temperature, the concentration and the product, not on foam alone. The difference is how the contact is achieved. Foam clings to open surfaces and stays wet, so it can hold the product on the soil. In a CIP circuit, contact comes from flow, temperature and time. Follow the label and your plant’s validated cleaning cycle.' },
       { q: 'Do they need different rinsing?', a: 'Both need a thorough rinse before sanitising, and you should always follow the label. Foam generally takes more rinse water and time to clear from drains and surfaces. Low-foaming products suit circuits and lines where rinse time and water are limited. Check the rinse until no detergent remains.' },
       { q: 'Which is cheaper?', a: 'Compare cost per use, not price per litre. The main drivers are the dilution used, the soil load, the rinse water and time, labour and the downtime of the line. A product that needs a lower dilution or a shorter rinse can cost less to use. We do not quote prices here. Ask our technical team for a quote based on your plant.' },
       { q: 'Which should I use on which equipment?', a: 'Foaming alkaline detergent suits open plant cleaning: conveyors, tables, hoppers, floors, walls and the outside of machines. Low-foaming alkaline detergent suits CIP pipework and tanks, clean-out-of-place (COP) tanks, soak baths and tray washers. Send us your equipment list and we will match products to each item.' },
@@ -960,7 +961,7 @@ export const ARTICLES: ContentPage[] = [
       { path: '/solutions/cip-cleaning-chemicals/', label: 'CIP cleaning chemicals', eyebrow: 'Solution' },
       { path: '/products/food-processing-hygiene-chemicals/', label: 'Food processing hygiene chemicals', eyebrow: 'Products' }
     ],
-    note: 'Product selection and dilution must follow the current product label, equipment requirements and your plantÃ¢â‚¬â„¢s validated cleaning procedure. Review this guide every six months.'
+    note: 'Product selection and dilution must follow the current product label, equipment requirements and your plant’s validated cleaning procedure. Review this guide every six months.'
   },
   {
     kind: 'article',
@@ -1036,9 +1037,9 @@ export const ARTICLES: ContentPage[] = [
     ],
     sections: [
       {
-        heading: '1. What does Ã¢â‚¬Å“cleanroom-validated disinfectantÃ¢â‚¬Â mean?',
+        heading: '1. What does “cleanroom-validated disinfectant” mean?',
         paragraphs: [
-          'A disinfectant is cleanroom-validated when there is documented evidence that it works in the way you use it. A supplierÃ¢â‚¬â„¢s label claim, such as Ã¢â‚¬Å“kills 99.9% of germsÃ¢â‚¬Â, is a starting point. Validation goes further and answers five questions:'
+          'A disinfectant is cleanroom-validated when there is documented evidence that it works in the way you use it. A supplier’s label claim, such as “kills 99.9% of germs”, is a starting point. Validation goes further and answers five questions:'
         ],
         bullets: [
           'Which organisms were tested, including spores where relevant?',
@@ -1069,7 +1070,7 @@ export const ARTICLES: ContentPage[] = [
             ['EN 16615', 'Surface test with mechanical action (wiping)', 'Closer to real wiping or mopping practice.'],
             ['USP <1072>', 'Guidance on disinfectants and antiseptics', 'Often used to design spore and surface studies.'],
             ['ISO 14644-1', 'Classification of cleanroom air cleanliness by particles', 'Not a disinfectant test.'],
-            ['Revised Schedule M (India)', 'Good manufacturing practice for Indian pharmaceutical manufacturers', 'Check the current text and your regulatorÃ¢â‚¬â„¢s expectations for your product type.']
+            ['Revised Schedule M (India)', 'Good manufacturing practice for Indian pharmaceutical manufacturers', 'Check the current text and your regulator’s expectations for your product type.']
           ]
         }
       },
@@ -1609,6 +1610,7 @@ export const ARTICLES: ContentPage[] = [
     "slug": "open-plant-cleaning-opc-buyers-guide",
     "name": "Open Plant Cleaning (OPC) Buyer's Guide",
     "date": "2026-11-27",
+    "updated": "2026-12-28",
     "readTime": 9,
     "title": "Open Plant Cleaning (OPC) Systems: A Buyer's Guide | Evochem",
     "description": "What open plant cleaning (OPC) is, how to choose chemicals and application method, and how to audit your programme. Evochem. Talk to our team.",
@@ -1624,6 +1626,38 @@ export const ARTICLES: ContentPage[] = [
     "intro": [
       "This guide is for buying and running OPC. For the full comparison of the cleaning methods, read CIP vs OPC cleaning. For our foam cleaners and dilutions, see open plant cleaning chemicals."
     ],
+    "introSection": {
+      "heading": "What is open plant cleaning (OPC)?",
+      "paragraphs": [
+        "Open plant cleaning (OPC) is the manual or semi-automated cleaning and sanitising of exposed surfaces that a Clean-in-Place system cannot reach: floors, walls, drains, conveyors, machine frames and equipment exteriors. It usually uses foam or spray application of an alkaline, acidic, chlorinated or neutral cleaner, followed by rinsing and sanitising.",
+        "It sits alongside [Clean-in-Place (CIP)](/solutions/cip-cleaning-chemicals/), which cleans closed pipelines and tanks, and clean-out-of-place (COP), which soaks dismantled parts. Most plants use all three. This guide is about buying and running the OPC part."
+      ],
+      "cta": {
+        "buttons": [
+          {
+            "label": "Get an OPC Chemical Recommendation",
+            "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20open%20plant%20cleaning%20(OPC)%20guide.%20Please%20recommend%20a%20chemical%20and%20method.%20Plant%20type%3A%20___%20%20Surfaces%20and%20soils%3A%20___%20%20Water%20(hard%20or%20soft)%3A%20___%20%20City%3A%20___",
+            "style": "primary"
+          },
+          {
+            "label": "See Open Plant Cleaning Chemicals",
+            "url": "https://evochem.co.in/solutions/open-plant-cleaning-chemicals/",
+            "style": "secondary"
+          },
+          {
+            "label": "Call our technical team: +91 74838 37722",
+            "url": "tel:+917483837722",
+            "style": "secondary"
+          },
+          {
+            "label": "Email: info@ennwin.in",
+            "url": "mailto:info@ennwin.in?subject=Open%20plant%20cleaning%20chemicals%20for%20our%20plant&body=Hello%20Evochem%2C%0A%0APlease%20recommend%20an%20open%20plant%20cleaning%20(OPC)%20chemical%20and%20method.%0A%0APlant%20type%3A%20%0ASurfaces%20and%20soils%3A%20%0AWater%20(hard%20or%20soft)%3A%20%0ACity%3A%20%0AName%20and%20phone%3A%20",
+            "style": "secondary"
+          }
+        ],
+        "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+      }
+    },
     "quickFacts": [
       { "label": "What it covers", "value": "Every surface your team can reach by hand or hose, such as floors, walls, drains, conveyors, machine frames and the outside of tanks and fillers." },
       { "label": "Usual method", "value": "Foam cleaning, with a pre-rinse, a foam application, contact time, a top-down rinse and then sanitising." },
@@ -1658,11 +1692,33 @@ export const ARTICLES: ContentPage[] = [
       {
         "heading": "Discuss your OPC programme with Evochem",
         "buttons": [
-          { "label": "Discuss Your OPC Programme", "url": "https://evochem.co.in/contactus/", "style": "primary" },
-          { "label": "WhatsApp Evochem", "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20would%20like%20an%20open%20plant%20cleaning%20(OPC)%20programme%20review%20for%20our%20plant.", "style": "secondary" },
-          { "label": "Call +91 74838 37722", "url": "tel:+917483837722", "style": "secondary" },
-          { "label": "Email info@ennwin.in", "url": "mailto:info@ennwin.in?subject=Open%20plant%20cleaning%20programme%20review%20request", "style": "secondary" }
-        ]
+          {
+            "label": "Request a Quote",
+            "url": "https://evochem.co.in/contactus/",
+            "style": "primary"
+          },
+          {
+            "label": "WhatsApp Evochem",
+            "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20OPC%20guide.%20Please%20call%20me%20about%20my%20open%20plant%20cleaning%20programme.%20Company%3A%20___%20%20City%3A%20___%20%20Best%20time%3A%20___",
+            "style": "secondary"
+          },
+          {
+            "label": "Call +91 74838 37722",
+            "url": "tel:+917483837722",
+            "style": "secondary"
+          },
+          {
+            "label": "Call +91 96635 38037",
+            "url": "tel:+919663538037",
+            "style": "secondary"
+          },
+          {
+            "label": "Email Evochem",
+            "url": "mailto:info@ennwin.in?subject=Open%20plant%20cleaning%20chemicals%20for%20our%20plant&body=Hello%20Evochem%2C%0A%0APlease%20recommend%20an%20open%20plant%20cleaning%20(OPC)%20chemical%20and%20method.%0A%0APlant%20type%3A%20%0ASurfaces%20and%20soils%3A%20%0AWater%20(hard%20or%20soft)%3A%20%0ACity%3A%20%0AName%20and%20phone%3A%20",
+            "style": "secondary"
+          }
+        ],
+        "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
       }
     ],
     "sections": [
@@ -1681,6 +1737,44 @@ export const ARTICLES: ContentPage[] = [
             ["Rinse", "Carries the soil to the drain, top down.", "Water use, drains and the floor under equipment."],
             ["Sanitiser", "Reduces microorganisms on food-contact surfaces that are already clean.", "The product and where it is used (Section 3)."],
             ["People and records", "Trained staff, PPE, a safety data sheet (MSDS) at hand, and a signed record.", "Training, supervision and sign-off."]
+          ]
+        }
+      },
+      {
+        "heading": "The four factors that decide an OPC result",
+        "paragraphs": [
+          "Cleaning depends on four linked factors: the cleaning agent, mechanical action, temperature and time. A shortfall in one usually has to be made up by another, so a weak foam may need more contact time or more scrubbing. Engineers often draw this as the Sinner's Circle, a pie that all four slices must fill."
+        ],
+        "closing": [
+          "For the choice of chemistry, see [alkaline vs acidic cleaners for food plants](/resources/alkaline-vs-acidic-cleaners-food-industry/) and [foaming vs non-foaming alkaline detergents](/resources/foaming-vs-non-foaming-alkaline-detergents/)."
+        ],
+        "table": {
+          "headers": [
+            "Factor",
+            "What it means in open plant cleaning",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Chemistry (cleaning agent)",
+              "The cleaner category and dilution chosen for the soil: alkaline for fat and protein, acid for scale, chlorinated for daily cleaning, neutral for light soil",
+              "Label dilution and compatibility. Never mix acidic and chlorinated products"
+            ],
+            [
+              "Mechanical action",
+              "Brushing, scrubbing and water pressure. In open plant cleaning it is often the hardest factor to control, because cracks, crevices and sharp angles are hard to reach",
+              "Tools, hose pressure, access to hard spots such as drains and conveyor undersides"
+            ],
+            [
+              "Temperature",
+              "Water temperature that suits the product and the surface",
+              "The label, and what the surface and the equipment maker allow"
+            ],
+            [
+              "Time (contact time)",
+              "How long the foam stays on the soil before rinsing",
+              "The label contact time. Do not let the foam dry on the surface"
+            ]
           ]
         }
       },
@@ -1733,6 +1827,54 @@ export const ARTICLES: ContentPage[] = [
           ]
         },
 
+      },
+      {
+        "heading": "OPC, COP and CIP at a glance",
+        "closing": [
+          "The full comparison is in [CIP vs OPC cleaning](/resources/cip-vs-opc-cleaning/). For our foam cleaners and dilutions, see [open plant cleaning chemicals](/solutions/open-plant-cleaning-chemicals/)."
+        ],
+        "cta": {
+          "buttons": [
+            {
+              "label": "Get the MSDS and Dilution Guidance",
+              "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20please%20share%20the%20MSDS%20and%20dilution%20guidance%20for%20your%20OPC%20foam%20cleaners.%20Plant%20type%3A%20___%20%20City%3A%20___",
+              "style": "primary"
+            },
+            {
+              "label": "Request a Quote",
+              "url": "https://evochem.co.in/contactus/",
+              "style": "secondary"
+            }
+          ]
+        },
+        "table": {
+          "headers": [
+            "Method",
+            "What it cleans",
+            "How it works",
+            "Typical chemistry"
+          ],
+          "rows": [
+            [
+              "OPC (open plant cleaning)",
+              "Accessible open surfaces: floors, walls, drains, conveyors, machine frames and equipment exteriors",
+              "Manual or semi-automated. Foam or spray, contact time, rinse, sanitise",
+              "Alkaline, acidic, chlorinated or neutral foam, chosen by soil"
+            ],
+            [
+              "COP (clean-out-of-place)",
+              "Dismantled parts, trays, crates and tools",
+              "Soaked or washed in a tank or wash station, then rinsed",
+              "Heavy-duty, often low-foam alkaline detergent"
+            ],
+            [
+              "CIP (clean-in-place)",
+              "Closed pipelines, tanks and equipment",
+              "Solutions are circulated through closed equipment without dismantling it",
+              "Low-foaming alkaline and acid products, then a sanitiser"
+            ]
+          ]
+        }
       },
       {
         "heading": "5. Labour versus chemical cost: how to compare",
@@ -1809,6 +1951,22 @@ export const ARTICLES: ContentPage[] = [
     ],
     "faqs": [
       {
+        "q": "What is open plant cleaning (OPC)?",
+        "a": "Open plant cleaning is the manual or semi-automated cleaning and sanitising of exposed surfaces that a Clean-in-Place system cannot reach, such as floors, walls, drains, conveyors and equipment exteriors. It usually uses foam or spray cleaners, then rinsing and sanitising."
+      },
+      {
+        "q": "What is an open plant cleaning system?",
+        "a": "An OPC system is more than a detergent. It is the chemistry, the way it is applied, the people who apply it and the records that prove it was done. When you buy or review an OPC programme, check each part."
+      },
+      {
+        "q": "What are the four factors in open plant cleaning?",
+        "a": "Cleaning depends on four linked factors: the cleaning agent (chemistry), mechanical action, temperature and time. A shortfall in one usually has to be made up by another. Follow the product label for dilution, temperature and contact time."
+      },
+      {
+        "q": "What is the difference between OPC and CIP?",
+        "a": "OPC cleans accessible open surfaces by hand or with foam lances. CIP circulates low-foaming solutions through closed pipelines and tanks without dismantling them. Foaming OPC products are generally not used in CIP circuits, because foam disturbs the flow."
+      },
+      {
         "q": "When is open plant cleaning required by regulation?",
         "a": "Food safety rules do not name OPC as a required method. In India, Schedule 4 of the FSSAI licensing regulations requires food businesses to follow good manufacturing and hygiene practices, and FSSAI inspection checklists ask whether equipment and premises are cleaned to a cleaning schedule and programme. Any open surface you can reach by hand or hose is cleaned in practice by OPC, so you need a written, followed programme. Check your licence category and your customers' audit standards."
       },
@@ -1839,15 +1997,38 @@ export const ARTICLES: ContentPage[] = [
       { "path": "/solutions/cip-cleaning-chemicals/", "label": "CIP cleaning chemicals", "eyebrow": "Solution" },
       { "path": "/resources/foaming-vs-non-foaming-alkaline-detergents/", "label": "Foaming vs non-foaming alkaline detergents", "eyebrow": "Article" },
       { "path": "/resources/alkaline-vs-acidic-cleaners-food-industry/", "label": "Alkaline vs acidic cleaners in the food industry", "eyebrow": "Article" },
-      { "path": "/resources/food-contact-surface-sanitisers/", "label": "Food-contact surface sanitisers guide", "eyebrow": "Article" },
+      { "path": "/resources/food-contact-surface-sanitizers-guide/", "label": "Food-contact surface sanitisers guide", "eyebrow": "Article" },
       { "path": "/resources/dairy-cip-optimization-guide/", "label": "Dairy CIP optimisation guide", "eyebrow": "Article" }
     ],
     "inlineLinks": [
       { "path": "/resources/cip-vs-opc-cleaning/", "label": "CIP vs OPC cleaning", "eyebrow": "Related guide" },
       { "path": "/solutions/open-plant-cleaning-chemicals/", "label": "Open plant cleaning chemicals", "eyebrow": "Solution" },
       { "path": "/solutions/cip-cleaning-chemicals/", "label": "CIP cleaning chemicals", "eyebrow": "Solution" },
-      { "path": "/resources/food-contact-surface-sanitisers/", "label": "Food-contact surface sanitisers", "eyebrow": "Guide" },
+      { "path": "/resources/food-contact-surface-sanitizers-guide/", "label": "Food-contact surface sanitisers", "eyebrow": "Guide" },
       { "path": "/resources/foaming-vs-non-foaming-alkaline-detergents/", "label": "Foaming vs non-foaming alkaline detergents", "eyebrow": "Guide" }
+    ],
+    "sourcesHeading": "Sources, checked on 21 December 2026",
+    "sources": [
+      {
+        "label": "Evochem: Open plant cleaning (OPC) chemicals (live solutions page, checked 21 Dec 2026)",
+        "url": "https://evochem.co.in/solutions/open-plant-cleaning-chemicals/"
+      },
+      {
+        "label": "Evochem: Open plant cleaning (OPC) systems, a buyer's guide (live page, checked 21 Dec 2026)",
+        "url": "https://evochem.co.in/resources/open-plant-cleaning-opc-buyers-guide/"
+      },
+      {
+        "label": "Evochem: CIP vs OPC cleaning (live guide, checked 21 Dec 2026)",
+        "url": "https://evochem.co.in/resources/cip-vs-opc-cleaning/"
+      },
+      {
+        "label": "FORCE Technology: Is your cleaning process optimised? (four cleaning parameters, Sinner's Circle)",
+        "url": "https://forcetechnology.com/en/insights/articles/is-your-cleaning-process-optimised"
+      },
+      {
+        "label": "Ecolab: The forgotten spots of open plant cleaning (OPC programme and validation)",
+        "url": "https://en-ie.ecolab.com/articles/2022/01/forgotten-spots-of-open-plant-cleaning"
+      }
     ],
     "disclaimer": "Disclaimer: This article is general information. Always follow the product label, the MSDS and your plant's own safety procedures. Dilutions, contact times and the right product depend on your soils, surfaces, water and equipment. Regulations and standards change, so check the current requirements for your licence. Evochem is not affiliated with FSSAI or any regulator."
   },

@@ -68,6 +68,7 @@ function contentSeo(page: ContentPage): PageSeo {
     description: page.description,
     image,
     datePublished: page.date,
+    ...(page.updated ? { dateModified: page.updated } : {}),
     author: { '@type': 'Organization', name: 'Evochem', url: SITE_URL },
     publisher: { '@id': ORG_ID },
     mainEntityOfPage: SITE_URL + p,

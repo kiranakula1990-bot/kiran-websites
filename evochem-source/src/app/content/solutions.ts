@@ -10,8 +10,8 @@ export const SOLUTIONS: ContentPage[] = [
     kind: 'solution',
     slug: 'cip-cleaning-chemicals',
     name: 'CIP cleaning',
-    title: 'CIP Cleaning Chemicals Manufacturer in India | Evochem',
-    description: 'Low-foaming alkaline CIP detergents and peracetic acid sanitiser for dairy, beverage and food plants, made in Bengaluru with dilution guidance and support.',
+    title: 'CIP Cleaning Chemicals for Food & Dairy Processing | Evochem',
+    description: 'Clean-in-Place chemicals for food and dairy plants: low-foaming alkaline detergents and sanitiser for closed-loop systems, with advice on the acid step.',
     h1: 'CIP Cleaning Chemicals Manufacturer in India',
     tagline: 'Low-foaming alkaline detergents and sanitiser for clean-in-place circuits in dairy, beverage and food plants',
     banner: 'assets/image/dairy.jpg',
@@ -183,6 +183,7 @@ export const SOLUTIONS: ContentPage[] = [
     ],
     related: [
       { path: '/resources/foaming-vs-non-foaming-alkaline-detergents/', label: 'Foaming vs non-foaming alkaline detergents: the selection guide', eyebrow: 'Buyer guide' },
+      { path: '/resources/open-plant-cleaning-opc-buyers-guide/', label: 'OPC buyer’s guide', eyebrow: 'Buyer guide' },
       { path: '/resources/cip-vs-opc-cleaning/', label: 'CIP vs OPC cleaning: methods and differences', eyebrow: 'Guide' },
       { path: '/solutions/cip-cleaning-chemicals/', label: 'CIP cleaning chemicals for closed circuits', eyebrow: 'Solution' },
       { path: '/industries/poultry-meat-processing/', label: 'Cleaning and hygiene for poultry and meat processing', eyebrow: 'Industry' },

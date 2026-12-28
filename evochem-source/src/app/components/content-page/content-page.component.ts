@@ -109,8 +109,11 @@ export class ContentPageComponent implements OnInit {
   }
 
   get dateFormatted(): string {
-    if (!this.page?.date) return '';
-    const d = new Date(this.page.date + 'T00:00:00Z');
+    return this.page?.date ? this.formatDate(this.page.date) : '';
+  }
+
+  formatDate(iso: string): string {
+    const d = new Date(iso + 'T00:00:00Z');
     return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
   }
 
