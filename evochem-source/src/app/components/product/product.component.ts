@@ -9,6 +9,14 @@ import { productHeading } from '../../content/product-keywords';
 import { pagePath, pagesUsingProduct } from '../../content/site-content';
 
 
+/** Foam cleaners that link to the open plant cleaning (OPC) buyer's guide. */
+const OPC_FOAM_PRODUCTS = [
+  'alkaline-foam-cleaner-alkalox-foam',
+  'high-foaming-alkaline-detergent-clastox-foam',
+  'chlorinated-alkaline-foam-cleaner-chlorox-foam',
+  'acidic-foam-cleaner-acidox-foam',
+];
+
 @Component({
   selector: 'app-product',
   templateUrl: './product.component.html',
@@ -53,6 +61,7 @@ export class ProductComponent implements OnInit, AfterViewInit {
 
   get heading(): string { return this.selectedProduct ? productHeading(this.selectedProduct) : ''; }
   get industries() { return this.usedIn.filter(u => u.kind === 'industry'); }
+  get isOpcFoam(): boolean { return OPC_FOAM_PRODUCTS.includes(this.selectedProduct?.slug || ''); }
   get solutions() { return this.usedIn.filter(u => u.kind === 'solution'); }
 
   initializeSwiper() {

@@ -16,6 +16,8 @@ export interface ContentTable {
 export interface ContentSection {
   table?: ContentTable;
   heading: string;
+  /** Renders the heading as an H3 under the previous section. */
+  sub?: boolean;
   paragraphs?: string[];
   bullets?: string[];
   /** Ordered steps, rendered as a numbered list. */
@@ -79,6 +81,8 @@ export interface ContentPage {
   /** One-line summary for listing cards. */
   summary: string;
   intro: string[];
+  /** Section shown directly after the intro, above the Quick Facts box. */
+  introSection?: ContentSection;
   /** Ordered decision framework shown before the article body. */
   decisionSteps?: string[];
   sections: ContentSection[];
@@ -86,6 +90,8 @@ export interface ContentPage {
   related: ContentLink[];
   /** Articles and case studies: ISO publication date. */
   date?: string;
+  /** ISO date of the last content update, shown next to the publication date. */
+  updated?: string;
   readTime?: number;
   /** Visible note shown above the content (e.g. that a case study is an illustrative programme). */
   note?: string;

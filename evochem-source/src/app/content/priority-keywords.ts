@@ -44,7 +44,7 @@ export const PRIORITY_SECTIONS: Record<string, ContentSection[]> = {
 
   'industry:poultry-meat-processing': [
     {
-      heading: 'Poultry equipment cleaning chemicals and meat plant sanitation',
+      heading: 'Meat and poultry factory cleaning chemicals and plant sanitation',
       paragraphs: [
         'Meat processing cleaning chemicals have to remove animal fat, blood and protein before any sanitiser can work. Alkalox Foam and Chlorox Foam are the poultry equipment cleaning chemicals most plants start with, for evisceration lines, chillers, conveyors and crates. Poultry plant sanitation chemicals then finish the job: Sanix Quat or Sanix Peraxy as the processing equipment sanitiser on cleaned food-contact surfaces.',
       ],

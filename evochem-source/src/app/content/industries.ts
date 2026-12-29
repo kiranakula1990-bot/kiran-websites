@@ -117,6 +117,7 @@ export const INDUSTRIES: ContentPage[] = [
       { path: '/solutions/cip-cleaning-chemicals/', label: 'CIP cleaning chemicals for dairy, beverage and food plants', eyebrow: 'Solution' },
       { path: '/industries/dairy-processing/', label: 'Dairy cleaning chemicals and CIP', eyebrow: 'Industry' },
       { path: '/industries/poultry-meat-processing/', label: 'Poultry and meat processing hygiene', eyebrow: 'Industry' },
+      { path: '/resources/open-plant-cleaning-opc-buyers-guide/', label: 'Open plant cleaning (OPC): a buyer’s guide', eyebrow: 'Buyer guide' },
     ],
   },
 
@@ -226,8 +227,8 @@ export const INDUSTRIES: ContentPage[] = [
     kind: 'industry',
     slug: 'poultry-meat-processing',
     name: 'Poultry and meat processing',
-    title: 'Poultry Processing Cleaning Chemicals | Evochem',
-    description: 'Poultry processing cleaning chemicals for meat plants: foam cleaners for fat and blood, chlorinated alkaline daily cleaning, sanitisers, drains and handwash.',
+    title: 'Meat & Poultry Processing Plant Cleaning Chemicals | Evochem',
+    description: 'Cleaning and sanitizing chemicals for meat and poultry processing plants, built for heavy protein and fat residue and higher microbial-risk areas.',
     h1: 'Poultry Processing Cleaning Chemicals for Meat Plants',
     tagline: 'Foam cleaners, sanitisers and hand hygiene for poultry, meat and seafood processing plants',
     banner: 'assets/image/close-up-floor-wiper-mop-cleaning-industrial-plant-scaled.webp',
@@ -294,6 +295,7 @@ export const INDUSTRIES: ContentPage[] = [
       },
     ],
     faqs: [
+      { q: 'What chemicals are used for cleaning meat and poultry factories?', a: 'Most plants use an alkaline foam cleaner for fat, blood and protein, an acid cleaner for scale, a sanitiser for cleaned surfaces, a drain maintainer, and hand wash and sanitiser for staff. Evochem lists products for each step on this page.' },
       { q: 'What is the usual cleaning sequence in a poultry processing plant?', a: 'Dry clean-up to remove solids, pre-rinse, foam with an alkaline or chlorinated alkaline cleaner, rinse, then sanitise the cleaned surfaces. Acid cleaning is added periodically where scale builds up.' },
       { q: 'Is Chlorox Foam a sanitiser as well as a cleaner?', a: 'Chlorox Foam is a chlorinated alkaline cleaner that functions as a 2-in-1 cleaner and sanitiser for daily cleaning. Many plants still apply a separate sanitiser on food-contact surfaces after cleaning.' },
       { q: 'Do you supply chemicals for poultry farms?', a: 'This range is for processing plants: slaughter, cutting, packing and cold rooms. For farm or livestock applications, contact our team before ordering.' },
@@ -302,6 +304,7 @@ export const INDUSTRIES: ContentPage[] = [
     related: [
       { path: '/case-studies/poultry-plant-hygiene-programme/', label: 'Poultry plant hygiene programme', eyebrow: 'Case study' },
       { path: '/solutions/open-plant-cleaning-chemicals/', label: 'Open-plant foam cleaning chemicals', eyebrow: 'Solution' },
+      { path: '/resources/open-plant-cleaning-opc-buyers-guide/', label: 'Open plant cleaning: a buyer’s guide', eyebrow: 'Buyer guide' },
       { path: '/solutions/sanitization-chemicals/', label: 'Sanitisation chemicals', eyebrow: 'Solution' },
     ],
   },
@@ -492,7 +495,7 @@ export const INDUSTRIES: ContentPage[] = [
       { q: 'How should healthcare facilities manage chemical use during audits?', a: 'Maintain current product MSDS, approved housekeeping SOPs, dilution instructions, staff training records and the cleaning records required by your facility.' },
     ],
     related: [
-      { path: '/blogs/cleanroom-disinfectant-validation-guide/', label: 'Cleanroom disinfectant validation guide', eyebrow: 'Guide' },
+      { path: '/resources/cleanroom-disinfectant-validation-guide/', label: 'Cleanroom disinfectant validation guide', eyebrow: 'Guide' },
       { path: '/resources/healthcare-cleaning-protocols/', label: 'Healthcare cleaning protocols', eyebrow: 'Guide' },
       { path: '/solutions/washroom-cleaning-chemicals/', label: 'Washroom cleaning chemicals', eyebrow: 'Solution' },
       { path: '/solutions/hand-hygiene/', label: 'Hand hygiene products', eyebrow: 'Solution' },

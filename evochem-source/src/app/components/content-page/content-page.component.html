@@ -23,6 +23,7 @@
 
           <p *ngIf="isArticle && page.date" class="post-meta">
             <time [attr.datetime]="page.date">{{ dateFormatted }}</time>
+            <ng-container *ngIf="page.updated">&#183; Updated <time [attr.datetime]="page.updated">{{ formatDate(page.updated) }}</time></ng-container>
             <ng-container *ngIf="page.readTime">&#183; {{ page.readTime }} min read</ng-container>
           </p>
           <p *ngIf="page.note" class="cp-note" role="note">{{ page.note }}</p>
@@ -42,6 +43,14 @@
           </ng-container>
 
           <p class="p2-text" *ngFor="let para of page.intro"><ng-container *ngTemplateOutlet="rich; context: { $implicit: para }"></ng-container></p>
+
+          <ng-container *ngIf="page.introSection as section">
+            <h2 class="h2-heading">{{ section.heading }}</h2>
+            <p class="p2-text" *ngFor="let para of section.paragraphs"><ng-container *ngTemplateOutlet="rich; context: { $implicit: para }"></ng-container></p>
+            <ng-container *ngIf="section.cta">
+              <ng-container *ngTemplateOutlet="ctaBlock; context: { $implicit: section.cta }"></ng-container>
+            </ng-container>
+          </ng-container>
 
           <ol *ngIf="page.decisionSteps?.length" class="cp-steps n004-decision-steps">
             <li *ngFor="let step of page.decisionSteps"><p class="p2-text">{{ step }}</p></li>
@@ -110,7 +119,8 @@
           </ng-container>
 
           <ng-container *ngFor="let section of page.sections">
-            <h2 class="h2-heading">{{ section.heading }}</h2>
+            <h2 *ngIf="!section.sub" class="h2-heading">{{ section.heading }}</h2>
+            <h3 *ngIf="section.sub" class="h3-heading">{{ section.heading }}</h3>
             <p class="p2-text" *ngFor="let para of section.paragraphs"><ng-container *ngTemplateOutlet="rich; context: { $implicit: para }"></ng-container></p>
             <div *ngIf="section.table as table" class="table-responsive cp-table-wrap">
               <table class="table table-bordered cp-table">
@@ -266,6 +276,7 @@
          [attr.data-cta]="button.url.startsWith('https://wa.me/') ? 'whatsapp' : button.url.startsWith('tel:') ? 'call' : button.url.startsWith('mailto:') ? 'email' : 'form'"
          data-cta-block="4" (click)="trackCta(button.url, 4)">{{ button.label }}</a>
     </div>
+    <p *ngIf="group.note" class="cp-cta-note">{{ group.note }}</p>
   </section>
 </div>
 <div *ngIf="isN011 && n011CtaGroup1 as group" class="blog-section">

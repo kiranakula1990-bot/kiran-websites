@@ -78,6 +78,7 @@
                             <ul class="cp-uses">
                                 <li *ngFor="let u of industries"><a [routerLink]="u.path">{{u.name}}</a></li>
                                 <li *ngFor="let u of solutions"><a [routerLink]="u.path">{{u.name}}</a></li>
+                                <li *ngIf="isOpcFoam"><a routerLink="/resources/open-plant-cleaning-opc-buyers-guide/">Open plant cleaning guide</a></li>
                             </ul>
                         </div>
                     </div>
