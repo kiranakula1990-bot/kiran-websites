@@ -133,6 +133,7 @@ export const CASE_STUDIES: ContentPage[] = [
     ],
     related: [
       { path: '/industries/poultry-meat-processing/', label: 'Poultry and meat processing', eyebrow: 'Industry' },
+      { path: '/resources/meat-poultry-processing-cleaning-chemicals-guide/', label: 'Meat and poultry processing plant cleaning chemicals', eyebrow: 'Buyer guide' },
       { path: '/solutions/open-plant-cleaning-chemicals/', label: 'Open plant cleaning chemicals', eyebrow: 'Solution' },
       { path: '/products/food-processing-hygiene-chemicals/', label: 'Food processing hygiene chemicals', eyebrow: 'Products' },
     ],

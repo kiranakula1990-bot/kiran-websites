@@ -149,6 +149,7 @@
 /resources/food-factory-hygiene-chemicals-buyers-guide
 /resources/cip-chemical-selection-dairy-processing
 /resources/foaming-alkaline-detergent-burnt-baked-on-residue
+/resources/meat-poultry-processing-cleaning-chemicals-guide
 /resources/liquid-detergent-manufacturers-india
 /resources/healthcare-cleaning-protocols
 /resources/deep-cleaning-reset-protocols

@@ -811,6 +811,7 @@ export const ARTICLES: ContentPage[] = [
     related: [
       { path: '/solutions/sanitization-chemicals/', label: 'Sanitisation chemicals', eyebrow: 'Solution' },
       { path: '/industries/food-processing/', label: 'Food processing hygiene', eyebrow: 'Industry' },
+      { path: '/resources/meat-poultry-processing-cleaning-chemicals-guide/', label: 'Cleaning chemicals for meat and poultry plants', eyebrow: 'Buyer guide' },
       { path: '/products/food-processing-hygiene-chemicals/', label: 'Food processing hygiene chemicals', eyebrow: 'Products' },
       { path: '/resources/foaming-vs-non-foaming-alkaline-detergents/', label: 'Foaming vs low-foaming alkaline detergents', eyebrow: 'Related guide' },
     ],
@@ -3348,5 +3349,555 @@ export const ARTICLES: ContentPage[] = [
         "eyebrow": "Guide"
       }
     ]
-  }
+  },
+  {
+    "kind": "article",
+    "slug": "meat-poultry-processing-cleaning-chemicals-guide",
+    "name": "Meat and poultry plant cleaning chemicals",
+    "date": "2026-12-28",
+    "readTime": 9,
+    "title": "Meat & Poultry Plant Cleaning Chemicals Guide | Evochem",
+    "description": "Which cleaning chemicals do meat and poultry plants need? Foam cleaners, descalers, sanitisers, drains and hand hygiene, in the right order. By Evochem.",
+    "h1": "Meat and Poultry Processing Plant Cleaning Chemicals: A Complete Guide",
+    "tagline": "Food processing",
+    "banner": "assets/image/cateback5.webp",
+    "bannerAlt": "Worker in protective clothing washing down a food processing line with a hose",
+    "primaryKeyword": "meat and poultry factory cleaning chemicals",
+    "summary": "How to build a meat or poultry plant cleaning programme: foam cleaning, descaling, sanitising, drains and hand hygiene, in the right order.",
+    "opening": "Meat and poultry plants need a cleaning programme built in order: an alkaline foam cleaner to remove fat, blood and protein, a descaler where hard water leaves scale, then a sanitiser on cleaned food-contact surfaces. Drains and hand hygiene need their own products. Evochem is a Bengaluru manufacturer that supplies processing plants.",
+    "quickFacts": [
+      {
+        "label": "Question",
+        "value": "Which cleaning chemicals do meat and poultry processing plants need?"
+      },
+      {
+        "label": "Core programme",
+        "value": "foam clean, rinse, descale where needed, rinse, sanitise."
+      },
+      {
+        "label": "Also needed",
+        "value": "drain maintainer, floor cleaner and hand and boot hygiene."
+      },
+      {
+        "label": "Key rule",
+        "value": "sanitise only after cleaning. Soil protects microorganisms from a sanitiser."
+      },
+      {
+        "label": "Safety",
+        "value": "do not mix chlorinated and acidic products. Rinse thoroughly between them. Follow the label and MSDS."
+      },
+      {
+        "label": "Provider",
+        "value": "Evochem, a brand of Ennwin Industries. Manufacturer in Anekal, Bengaluru. Phone +91 74838 37722. Email info@ennwin.in."
+      }
+    ],
+    "ctaTop": {
+      "buttons": [
+        {
+          "label": "Get a Meat & Poultry Plant Chemical Recommendation",
+          "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20guide%20on%20meat%20and%20poultry%20plant%20cleaning%20chemicals.%20Please%20recommend%20a%20programme.%20Plant%20type%3A%20___%20%20Soils%20and%20equipment%3A%20___%20%20Water%20(hard%20or%20soft)%3A%20___%20%20City%3A%20___",
+          "style": "primary"
+        },
+        {
+          "label": "See Poultry and Meat Processing Chemicals",
+          "url": "https://evochem.co.in/industries/poultry-meat-processing/",
+          "style": "secondary"
+        },
+        {
+          "label": "Call our technical team: +91 74838 37722",
+          "url": "tel:+917483837722",
+          "style": "secondary"
+        },
+        {
+          "label": "Email: info@ennwin.in",
+          "url": "mailto:info@ennwin.in?subject=Cleaning%20chemicals%20for%20our%20meat%20or%20poultry%20plant&body=Hello%20Evochem%2C%0A%0APlease%20recommend%20a%20cleaning%20and%20sanitising%20programme.%0A%0APlant%20type%20(poultry%2C%20meat%2C%20seafood)%3A%20%0ASoils%20and%20equipment%3A%20%0AWater%20(hard%20or%20soft)%3A%20%0ACity%3A%20%0AName%20and%20phone%3A%20",
+          "style": "secondary"
+        }
+      ],
+      "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+    },
+    "intro": [
+      "This guide is for plant managers, QA teams and sanitation supervisors at poultry, meat and seafood processing plants. It explains each step of a cleaning chemical programme and how to choose the product for it. For the full product list, see our [poultry and meat processing chemicals](/industries/poultry-meat-processing/)."
+    ],
+    "sections": [
+      {
+        "heading": "1. What makes meat and poultry plants different?",
+        "paragraphs": [
+          "Poultry and meat plants produce some of the heaviest soils in the food industry: animal fat, protein, blood and tissue on conveyors, shackle lines, evisceration equipment, cutting tables, chillers and floors. The soil load is high every shift, and floors stay wet for most of the day. Wash-down water carries fat into the drains.",
+          "Raw meat and poultry carry microorganisms, so cleaning must be followed by sanitising. Sanitation windows between shifts are also short, so the programme has to be fast, repeatable and easy for the crew to follow.",
+          "In India, FSSAI sets hygiene and sanitary requirements for meat businesses in Schedule 4, and publishes a guidance document for poultry. Your buyers and auditors may add their own requirements. Always check what applies to your plant. Evochem's [poultry plant hygiene programme](/case-studies/poultry-plant-hygiene-programme/) example shows how a typical site is assessed."
+        ]
+      },
+      {
+        "heading": "2. The cleaning chemical programme at a glance",
+        "table": {
+          "headers": [
+            "Step",
+            "What it does",
+            "Product type",
+            "Evochem examples (live range)"
+          ],
+          "rows": [
+            [
+              "1",
+              "Dry clean-up and pre-rinse remove loose solids",
+              "None, plus water",
+              "-"
+            ],
+            [
+              "2",
+              "Foam cleaning breaks down fat, protein and blood on equipment and structures",
+              "Alkaline foam cleaner",
+              "[Clastox Foam](/products/high-foaming-alkaline-detergent-clastox-foam/), [Alkalox Foam](/products/alkaline-foam-cleaner-alkalox-foam/). [Chlorox Foam](/products/chlorinated-alkaline-foam-cleaner-chlorox-foam/) for daily cleaning. [Neutrox Foam](/products/multipurpose-foam-detergent-neutrox-foam/) (alkali-free) for utensils, walls and less soiled areas"
+            ],
+            [
+              "3",
+              "Soaking for crates, trays, hooks and dismantled parts",
+              "Low-foam heavy-duty alkaline",
+              "[Clastox Plus](/products/low-foam-alkaline-detergent-clastox-plus/)"
+            ],
+            [
+              "4",
+              "Descaling where hard water or scalding leaves scale",
+              "Acidic foam cleaner",
+              "[Acidox Foam](/products/acidic-foam-cleaner-acidox-foam/)"
+            ],
+            [
+              "5",
+              "Rinse well. Never mix chlorinated and acidic products",
+              "Water",
+              "-"
+            ],
+            [
+              "6",
+              "Sanitising on cleaned food-contact surfaces",
+              "Sanitiser",
+              "[Sanix Peraxy](/products/peracetic-acid-sanitizer-sanix-peraxy/) (peracetic acid), [Sanix Quat](/products/quat-sanitizer-sanix-quat/) (quaternary ammonium), [Sanixol](/products/alcohol-surface-sanitizer-sanixol/) (ready to use, no rinse), [Sanix Duo](/products/cleaner-sanitizer-sanix-duo/) (cleaner cum sanitiser for light soil)"
+            ],
+            [
+              "7",
+              "Floors, drains and loading areas",
+              "Drain maintainer and floor cleaner",
+              "[Blaze Drain](/products/drain-cleaner-blaze-drain/), [Novel OGR](/products/oil-grease-remover-novel-ogr/)"
+            ],
+            [
+              "8",
+              "Hand and boot hygiene",
+              "Hand wash, sanitiser, boot-wash set-up",
+              "[Lush Care Plus](/products/antibacterial-hand-wash-lush-care-plus/), [Lush Care](/products/perfume-free-hand-wash-lush-care/), [Lush Care Gel](/products/gel-hand-sanitizer-lush-care-gel/). Ask us about boot-wash products"
+            ]
+          ]
+        },
+        "closing": [
+          "Source: Evochem's live poultry and meat processing page, checked on 21 December 2026. Your own programme may differ with your equipment, water and audit requirements."
+        ],
+        "cta": {
+          "buttons": [
+            {
+              "label": "Get a Meat & Poultry Plant Chemical Recommendation",
+              "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20guide%20on%20meat%20and%20poultry%20plant%20cleaning%20chemicals.%20Please%20recommend%20a%20programme.%20Plant%20type%3A%20___%20%20Soils%20and%20equipment%3A%20___%20%20Water%20(hard%20or%20soft)%3A%20___%20%20City%3A%20___",
+              "style": "primary"
+            },
+            {
+              "label": "Request a Quote",
+              "url": "https://evochem.co.in/contactus/",
+              "style": "secondary"
+            }
+          ],
+          "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+        }
+      },
+      {
+        "heading": "3. A cleaning sequence you can write into a procedure",
+        "steps": [
+          "Stop production and remove product, packaging and loose waste. Dry clean-up first: scrape and brush solids into waste, not down the drain.",
+          "Cover or protect electrical parts as your procedure requires. Pre-rinse with water to remove loose soil.",
+          "Apply the foam cleaner at the dilution on the label. Cover conveyors, shackle lines, machine frames, walls and floors from the top down.",
+          "Leave it for the contact time on the label. Do not let the foam dry on the surface.",
+          "Soak crates, trays, hooks and dismantled parts in a heavy-duty alkaline detergent. Brush or scrub as needed.",
+          "Rinse thoroughly with water.",
+          "If scale remains on stainless steel or tiles, apply an acid cleaner, then rinse thoroughly. Never mix it with a chlorinated product.",
+          "Inspect. Re-clean anything that is not visibly clean.",
+          "Apply the sanitiser to the cleaned food-contact surfaces at the label dilution, and rinse only if the label says so.",
+          "Record what was done, the product, the dilution and who did it."
+        ],
+        "closing": [
+          "This is a general method. Your validated procedure, the equipment maker's advice and the product label always come first."
+        ]
+      },
+      {
+        "heading": "4. Why cleaning must come before sanitising",
+        "paragraphs": [
+          "A sanitiser reduces microorganisms on a surface that has already been cleaned. Fat, protein and blood left on a surface can shield microorganisms and use up the sanitiser. Sanitising a dirty surface is therefore one of the most common mistakes in a programme.",
+          "This is also how regulators think about it. For example, US meat and poultry rules require food-contact surfaces to be cleaned and sanitised as often as needed to prevent insanitary conditions (USDA FSIS, 9 CFR 416). In India, FSSAI's inspection checklists ask whether equipment and premises are cleaned to a cleaning schedule and programme."
+        ]
+      },
+      {
+        "heading": "5. How to choose the product for each step"
+      },
+      {
+        "heading": "Foam cleaner: alkaline, chlorinated or alkali-free?",
+        "sub": true,
+        "bullets": [
+          "Alkaline foam (Clastox Foam, Alkalox Foam) is the usual choice for fat and protein on equipment, walls and floors. The foam clings to vertical and overhead surfaces and gives the alkali time to work.",
+          "Chlorinated alkaline foam (Chlorox Foam) is used for daily cleaning where blood and protein stains build up. Evochem describes it as a 2-in-1 cleaner and sanitiser. For heavy soil, many plants clean first and sanitise separately.",
+          "Alkali-free foam (Neutrox Foam) suits utensils, walls and less soiled areas where a strong alkali is not needed."
+        ],
+        "closing": [
+          "For the foaming and non-foaming choice, read [foaming vs non-foaming alkaline detergents](/resources/foaming-vs-non-foaming-alkaline-detergents/). For alkaline and acid chemistry, read [alkaline vs acidic cleaners for food plants](/resources/alkaline-vs-acidic-cleaners-food-industry/)."
+        ]
+      },
+      {
+        "heading": "Soaking: low-foam heavy-duty alkaline",
+        "sub": true,
+        "paragraphs": [
+          "Crates, trays, hooks and dismantled parts can be soaked or washed in a heavy-duty alkaline detergent such as Clastox Plus, which penetrates animal fats. Low-foam products suit tanks and washers where foam is a problem."
+        ]
+      },
+      {
+        "heading": "Acid: only where scale is the problem",
+        "sub": true,
+        "paragraphs": [
+          "Hard water and scalding leave mineral deposits on stainless steel and tiles. Acidox Foam removes scale and inorganic soils on open surfaces. Use it only where scale is present, and rinse thoroughly before and after. Do not mix chlorinated and acidic products."
+        ]
+      },
+      {
+        "heading": "Sanitiser: peracetic acid, quat or alcohol-based?",
+        "sub": true,
+        "table": {
+          "headers": [
+            "Sanitiser",
+            "Based on",
+            "What Evochem says",
+            "Typical use"
+          ],
+          "rows": [
+            [
+              "Sanix Peraxy",
+              "Peracetic acid, hydrogen peroxide, acetic acid",
+              "Oxidising sanitiser for the food industry, for pre-cleaned surfaces",
+              "Pre-cleaned food-contact surfaces and equipment"
+            ],
+            [
+              "Sanix Quat",
+              "Quaternary ammonium",
+              "Broad-spectrum liquid sanitiser for pre-cleaned surfaces",
+              "Pre-cleaned equipment and surfaces"
+            ],
+            [
+              "Sanixol",
+              "Alcohol with a quaternary ammonium compound",
+              "Ready to use, fast-acting, no rinse",
+              "Knives, small tools and touch points between cleans"
+            ],
+            [
+              "Sanix Duo",
+              "Quaternary ammonium with surfactants",
+              "Cleans and sanitises lightly soiled surfaces in one step",
+              "Lightly soiled surfaces only"
+            ]
+          ]
+        },
+        "closing": [
+          "The right sanitiser depends on the surface, the contact time you can give it, rinsing, your water and your audit requirements. Our technical team can help you compare them. Always follow the label for dilution and contact time.",
+          "More on sanitiser choice: [food-contact surface sanitisers guide](/resources/food-contact-surface-sanitizers-guide/) and our [sanitisation chemicals](/solutions/sanitization-chemicals/) page."
+        ],
+        "cta": {
+          "buttons": [
+            {
+              "label": "See Poultry and Meat Processing Chemicals",
+              "url": "https://evochem.co.in/industries/poultry-meat-processing/",
+              "style": "primary"
+            },
+            {
+              "label": "Get the MSDS and Dilution Guidance",
+              "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20please%20share%20the%20MSDS%20and%20dilution%20guidance%20for%20the%20foam%20cleaner%20and%20sanitiser%20for%20a%20meat%20or%20poultry%20plant.%20Plant%20type%3A%20___%20%20City%3A%20___",
+              "style": "secondary"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "6. Floors, drains and loading areas",
+        "paragraphs": [
+          "Fat that reaches the drains hardens into sludge and causes odour and slow drainage. Blaze Drain is a non-acidic drain maintainer that breaks down grease and fat build-up, and a regular schedule works better than waiting for a blockage. Removing solids before wash-down helps too.",
+          "For dispatch bays, loading docks and plant-room floors with oil and grease from vehicles and machinery, Novel OGR is a low-foam floor cleaner. See our [floor care chemicals](/solutions/floor-care-chemicals/) and the [industrial floor cleaner guide](/resources/industrial-floor-cleaner-chemicals-guide/)."
+        ]
+      },
+      {
+        "heading": "7. Hand hygiene and boot-wash stations",
+        "paragraphs": [
+          "Staff entering production should wash their hands with a colourless, perfume-free hand wash and then use a hand sanitiser. At boot-wash points, boots should be cleaned of fat and debris before any sanitising step. Ask our technical team which product and dilution suits your boot-wash or foot-dip set-up.",
+          "Evochem's range includes Lush Care Plus (antibacterial hand wash for food plants), Lush Care (general hand wash) and Lush Care Gel (waterless hand sanitiser). See [hand hygiene solutions](/solutions/hand-hygiene/)."
+        ]
+      },
+      {
+        "heading": "8. Common mistakes in meat and poultry plant cleaning",
+        "bullets": [
+          "Sanitising a surface that has not been cleaned first.",
+          "Mixing chlorinated and acidic products, or not rinsing between them. Follow the MSDS.",
+          "Mixing chemicals by eye. Concentrations then vary from one cleaner to the next. Use measured dilution or dosing equipment.",
+          "Letting the foam dry on the surface.",
+          "Skipping descaling where hard water builds scale.",
+          "Ignoring drains, hooks, conveyor undersides and chiller areas, which hold soil in places that are hard to reach.",
+          "Using a farm disinfectant as a processing plant sanitiser.",
+          "Skipping records of products, dilutions and checks."
+        ]
+      },
+      {
+        "heading": "9. Poultry farm disinfectant or processing plant sanitation?",
+        "paragraphs": [
+          "Searches for a poultry farm disinfectant often come from processors. Farm disinfectants are for sheds and biosecurity. Processing plants need cleaners and sanitisers for slaughter, evisceration, chilling and packing areas, equipment and crates. Evochem's poultry range is for processing plants. We do not list a farm biosecurity disinfectant for sheds, but our team can talk to you about crate, equipment and processing-room hygiene."
+        ]
+      },
+      {
+        "heading": "10. Ten questions to ask any cleaning chemical supplier",
+        "table": {
+          "headers": [
+            "Question",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Do you supply an MSDS for every product?",
+              "Needed for safe handling and for audits"
+            ],
+            [
+              "What dilution and contact time do you recommend for each soil?",
+              "Wrong dilution wastes chemical or fails to clean"
+            ],
+            [
+              "Is the product compatible with our stainless steel, belts, plastics and seals?",
+              "Prevents damage and corrosion"
+            ],
+            [
+              "How does the product work in our water, hard or soft?",
+              "Hard water changes scale and detergent performance"
+            ],
+            [
+              "Which products need rinsing, and which do not?",
+              "Affects wash time and residue checks"
+            ],
+            [
+              "Can the foam work with our foaming equipment and dosing?",
+              "Poor equipment can ruin a good product"
+            ],
+            [
+              "What pack sizes and lead times do you offer?",
+              "Avoids stock-outs between shifts"
+            ],
+            [
+              "Who supports us on site if something is not working?",
+              "Technical support is part of the product"
+            ],
+            [
+              "Which of your claims are for our type of plant?",
+              "A farm product is not a processing plant product"
+            ],
+            [
+              "What do our buyers or auditors require?",
+              "Ask the supplier to help you map the programme to those requirements"
+            ]
+          ]
+        },
+        "closing": [
+          "Evochem is happy to answer all ten. Message us on WhatsApp or call our technical team."
+        ]
+      },
+      {
+        "heading": "Related Evochem pages and guides",
+        "links": [
+          {
+            "path": "/industries/poultry-meat-processing/",
+            "label": "Poultry and meat processing cleaning chemicals (industry page)",
+            "eyebrow": "Industry"
+          },
+          {
+            "path": "/case-studies/poultry-plant-hygiene-programme/",
+            "label": "Poultry plant hygiene programme: case study example",
+            "eyebrow": "Case study"
+          },
+          {
+            "path": "/solutions/open-plant-cleaning-chemicals/",
+            "label": "Open plant cleaning chemicals",
+            "eyebrow": "Solution"
+          },
+          {
+            "path": "/solutions/sanitization-chemicals/",
+            "label": "Sanitisation chemicals",
+            "eyebrow": "Solution"
+          },
+          {
+            "path": "/solutions/hand-hygiene/",
+            "label": "Hand hygiene solutions",
+            "eyebrow": "Solution"
+          },
+          {
+            "path": "/solutions/floor-care-chemicals/",
+            "label": "Floor care chemicals",
+            "eyebrow": "Solution"
+          },
+          {
+            "path": "/resources/alkaline-vs-acidic-cleaners-food-industry/",
+            "label": "Alkaline vs acidic cleaners for food plants",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/foaming-vs-non-foaming-alkaline-detergents/",
+            "label": "Foaming vs non-foaming alkaline detergents",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/food-contact-surface-sanitizers-guide/",
+            "label": "Food-contact surface sanitisers guide",
+            "eyebrow": "Contact"
+          },
+          {
+            "path": "/resources/open-plant-cleaning-opc-buyers-guide/",
+            "label": "Open plant cleaning (OPC): a buyer's guide",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/resources/food-factory-hygiene-chemicals-buyers-guide/",
+            "label": "Food factory hygiene chemicals: a buyer's guide",
+            "eyebrow": "Guide"
+          },
+          {
+            "path": "/products/food-processing-hygiene-chemicals/",
+            "label": "Food processing hygiene chemicals (product range)",
+            "eyebrow": "Products"
+          },
+          {
+            "path": "/contactus/",
+            "label": "Contact Evochem",
+            "eyebrow": "Contact"
+          }
+        ]
+      }
+    ],
+    "faqHeading": "Frequently asked questions about meat and poultry plant cleaning chemicals",
+    "faqs": [
+      {
+        "q": "What chemicals are used for cleaning meat and poultry plants?",
+        "a": "Most plants use an alkaline foam cleaner for fat, blood and protein, an acid cleaner for scale, a sanitiser for cleaned surfaces, a drain maintainer, and hand wash and sanitiser for staff. Evochem lists products for each step on its poultry and meat processing page."
+      },
+      {
+        "q": "What is the right order for cleaning a meat or poultry plant?",
+        "a": "Dry clean-up, pre-rinse, foam cleaning, rinse, an acid step only where scale remains, rinse again, then sanitising on cleaned food-contact surfaces. Sanitisers work on clean surfaces, so do not skip cleaning. Follow each label and your validated procedure."
+      },
+      {
+        "q": "Do I need both a cleaner and a sanitiser?",
+        "a": "Yes, in most programmes. A cleaner removes fat, protein and blood. A sanitiser then reduces microorganisms on the cleaned surface. Combined cleaner-sanitisers suit lightly soiled areas, but heavy soils need a separate cleaning step first."
+      },
+      {
+        "q": "Is a chlorinated foam cleaner also a sanitiser?",
+        "a": "Evochem describes Chlorox Foam as a chlorinated alkaline cleaner that works as a 2-in-1 cleaner and sanitiser for daily cleaning. Where soil is heavy, many plants clean first and sanitise separately. Check the label and your audit requirements."
+      },
+      {
+        "q": "When does a meat plant need an acid cleaner?",
+        "a": "Use an acid cleaner where hard water or scalding leaves mineral scale on stainless steel and tiles. Evochem's Acidox Foam is for scale and inorganic soils. Do not mix acidic and chlorinated products, and rinse thoroughly between them."
+      },
+      {
+        "q": "Can I use a poultry farm disinfectant in a processing plant?",
+        "a": "Not as a substitute. Farm disinfectants are for sheds and biosecurity. Processing plants need cleaners and sanitisers for food-contact surfaces, floors and drains. Evochem's range is for processing plants and does not include a farm biosecurity disinfectant."
+      },
+      {
+        "q": "Which sanitiser suits knives and small tools?",
+        "a": "A ready-to-use, no-rinse sanitiser is often chosen for knives, small tools and touch points between cleans. Evochem lists Sanixol for this use. Check the label and your procedure, and clean the tool first."
+      },
+      {
+        "q": "How do I stop drains blocking with fat?",
+        "a": "Fat that reaches drains hardens into sludge, causing odour and slow drainage. A regular non-acidic drain maintainer such as Evochem's Blaze Drain breaks down grease and fat build-up. Also remove solids before wash-down."
+      },
+      {
+        "q": "What do hand-wash and boot-wash stations need?",
+        "a": "Staff entering production should use a colourless, perfume-free hand wash and then a hand sanitiser. Boots should be cleaned of fat and debris before any sanitising step. Ask our technical team which product and dilution suits your boot-wash set-up."
+      },
+      {
+        "q": "Does Evochem supply cleaning chemicals for meat and poultry plants?",
+        "a": "Yes. Evochem is a brand of Ennwin Industries, made in Bengaluru, and supplies foam cleaners, sanitisers, drain and hand hygiene products to poultry, meat and seafood processing plants. Tell us your soils, equipment and volumes for a recommendation."
+      }
+    ],
+    "ctaEnd": {
+      "buttons": [
+        {
+          "label": "Request a Quote",
+          "url": "https://evochem.co.in/contactus/",
+          "style": "primary"
+        },
+        {
+          "label": "WhatsApp Evochem",
+          "url": "https://wa.me/917483837722?text=Hello%20Evochem%2C%20I%20read%20your%20meat%20and%20poultry%20plant%20guide.%20Please%20call%20me.%20Company%3A%20___%20%20City%3A%20___%20%20Best%20time%3A%20___",
+          "style": "secondary"
+        },
+        {
+          "label": "Call +91 74838 37722",
+          "url": "tel:+917483837722",
+          "style": "secondary"
+        },
+        {
+          "label": "Call +91 96635 38037",
+          "url": "tel:+919663538037",
+          "style": "secondary"
+        },
+        {
+          "label": "Email Evochem",
+          "url": "mailto:info@ennwin.in?subject=Cleaning%20chemicals%20for%20our%20meat%20or%20poultry%20plant&body=Hello%20Evochem%2C%0A%0APlease%20recommend%20a%20cleaning%20and%20sanitising%20programme.%0A%0APlant%20type%20(poultry%2C%20meat%2C%20seafood)%3A%20%0ASoils%20and%20equipment%3A%20%0AWater%20(hard%20or%20soft)%3A%20%0ACity%3A%20%0AName%20and%20phone%3A%20",
+          "style": "secondary"
+        }
+      ],
+      "note": "✓ Manufacturer in Anekal, Bengaluru. MSDS for every product. Pan-India bulk supply in 5 L, 20 L, 50 L and 200 L packs."
+    },
+    "sourcesHeading": "Sources, checked on 21 December 2026",
+    "sources": [
+      {
+        "label": "Evochem: Poultry processing cleaning chemicals (live page, checked 21 Dec 2026)",
+        "url": "https://evochem.co.in/industries/poultry-meat-processing/"
+      },
+      {
+        "label": "Evochem: Poultry plant hygiene programme, a programme example (live page, checked 21 Dec 2026)",
+        "url": "https://evochem.co.in/case-studies/poultry-plant-hygiene-programme/"
+      },
+      {
+        "label": "FSSAI: Guidance document, food safety management system for meat and meat products (poultry)",
+        "url": "https://mail.fssai.gov.in/upload/uploadfiles/files/Guidance_Document_Poultry_06_01_2020.pdf"
+      },
+      {
+        "label": "FSSAI: Hygiene requirements, Schedule 4 (general and meat-specific parts)",
+        "url": "https://fssai.gov.in/cms/hygiene-requirements.php"
+      },
+      {
+        "label": "USDA FSIS: 9 CFR 416, Sanitation SOPs and sanitary operations (food-contact surfaces cleaned and sanitised)",
+        "url": "https://www.fsis.usda.gov/policy/fsis-directives/5000.4"
+      }
+    ],
+    "disclaimer": "Disclaimer: This guide gives general information. Always follow the product label, the MSDS, the equipment maker's instructions, your buyers' and auditors' requirements and your own validated cleaning procedure.",
+    "related": [
+      {
+        "path": "/industries/poultry-meat-processing/",
+        "label": "Poultry and meat processing",
+        "eyebrow": "Industry"
+      },
+      {
+        "path": "/case-studies/poultry-plant-hygiene-programme/",
+        "label": "Poultry plant hygiene programme",
+        "eyebrow": "Case study"
+      },
+      {
+        "path": "/solutions/open-plant-cleaning-chemicals/",
+        "label": "Open plant cleaning",
+        "eyebrow": "Solution"
+      },
+      {
+        "path": "/resources/food-contact-surface-sanitizers-guide/",
+        "label": "Food contact surface sanitiser types compared",
+        "eyebrow": "Guide"
+      },
+      {
+        "path": "/resources/foaming-vs-non-foaming-alkaline-detergents/",
+        "label": "Foaming vs non-foaming alkaline detergents",
+        "eyebrow": "Guide"
+      }
+    ]
+  },
 ];
